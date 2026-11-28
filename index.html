@@ -1,1 +1,329 @@
-<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Vistas previas</title></head><body style="font-family:system-ui;display:grid;place-items:center;height:100vh;margin:0;color:#555">Vistas previas privadas.</body></html>
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OgasDigital · Páginas web y sistemas para negocios de La Calera</title>
+<meta name="description" content="Mauricio Ogas, de OgasDigital: páginas web y software de automatización para negocios de La Calera, Quillota, La Cruz, Hijuelas y Nogales. Reunión en su local sin costo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://skrflow.github.io/prototipos/">
+<meta property="og:title" content="OgasDigital · Páginas web y sistemas para negocios del valle">
+<meta property="og:description" content="Páginas web desde $119.990 con dominio, hosting y ficha de Google. Atención en persona en La Calera y alrededores.">
+<meta property="og:image" content="https://skrflow.github.io/prototipos/og-ogasdigital.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14181F">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --tinta:#14181F; --tinta-2:#232A35; --papel:#F6F4EF; --blanco:#FFFFFF;
+  --suave:#5B6470; --suave-osc:#A9B3BF; --borde:rgba(20,24,31,.10);
+  --acento:#1F6F5C; --acento-claro:#2F8F6F; --acento-fondo:#E3EFEA;
+  --titulo:'Bricolage Grotesque',Inter,system-ui,sans-serif; --radio:18px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--papel);line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);letter-spacing:-.025em;margin:0;line-height:1.08;font-weight:800}
+h3{font-weight:600;letter-spacing:-.01em}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--acento);margin-bottom:14px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 26px;border-radius:999px;font-weight:600;font-size:15.5px;text-decoration:none;border:1.5px solid transparent;transition:transform .15s ease,background-color .15s ease}
+.btn svg{width:19px;height:19px}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--acento-claro);outline-offset:3px;border-radius:12px}
+.btn-primario{background:var(--acento);color:#fff}
+.btn-primario:hover{background:#185948}
+.btn-borde{border-color:var(--borde);background:var(--blanco)}
+
+/* Navegación */
+nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--papel) 92%,transparent);backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid var(--borde)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:20px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;font:800 1.2rem var(--titulo);letter-spacing:-.02em}
+.logo i{width:38px;height:38px;border-radius:11px;background:var(--tinta);color:#fff;display:grid;place-items:center;font-style:normal;font-size:1.1rem}
+.logo b{color:var(--acento);font-weight:800}
+.menu{display:flex;gap:28px;font-size:15px}
+.menu a{text-decoration:none;color:var(--suave)}
+.menu a:hover{color:var(--tinta)}
+nav .btn{min-height:42px;padding:0 18px;font-size:14px}
+
+/* Portada */
+.hero{padding:72px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+h1{font-size:clamp(2.45rem,5.2vw,4.25rem)}
+h1 em{font-style:normal;color:var(--acento)}
+.bajada{font-size:1.15rem;color:var(--suave);max-width:31em;margin:22px 0 32px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.hechos{list-style:none;padding:28px 0 0;margin:40px 0 0;border-top:1px solid var(--borde);display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.hechos strong{display:block;font:800 1.45rem var(--titulo);letter-spacing:-.02em}
+.hechos span{font-size:13.5px;color:var(--suave)}
+.escena{position:relative;aspect-ratio:1/1.02}
+.escena .ventana{position:absolute;inset:0 8% 18% 0}
+.telefono{position:absolute;right:0;bottom:0;width:36%;aspect-ratio:9/18.5;border-radius:30px;background:var(--tinta);padding:9px;box-shadow:0 30px 60px -24px rgba(20,24,31,.55)}
+.telefono .ventana-marco{border-radius:22px;height:100%;aspect-ratio:auto}
+
+/* Ventana de navegador con sitio en vivo */
+.ventana{display:block;background:var(--blanco);border:1px solid var(--borde);border-radius:14px;overflow:hidden;text-decoration:none;box-shadow:0 24px 50px -28px rgba(20,24,31,.35)}
+.ventana-barra{display:flex;align-items:center;gap:6px;height:32px;padding:0 12px;background:#EFEDE8;border-bottom:1px solid var(--borde)}
+.ventana-barra i{width:9px;height:9px;border-radius:50%;background:#D5D1C8}
+.ventana-barra span{margin-left:10px;font-size:11.5px;color:var(--suave);background:var(--blanco);border-radius:6px;padding:2px 10px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ventana-marco{position:relative;overflow:hidden;aspect-ratio:16/10;background:#f1efea}
+.escena .ventana{display:flex;flex-direction:column}
+.escena .ventana .ventana-marco{flex:1;aspect-ratio:auto}
+.ventana-marco iframe{position:absolute;top:0;left:0;border:0;width:1280px;height:2400px;transform-origin:0 0;pointer-events:none}
+.telefono iframe{width:390px}
+
+/* Secciones */
+.seccion{padding:96px 0}
+.seccion.blanca{background:var(--blanco)}
+.cabecera{max-width:640px;margin-bottom:48px}
+.cabecera h2{font-size:clamp(2rem,3.8vw,2.9rem)}
+.cabecera p{color:var(--suave);font-size:1.08rem;margin:16px 0 0}
+
+/* Servicios */
+.servicios{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.servicio{border:1px solid var(--borde);border-radius:var(--radio);padding:36px;background:var(--papel);display:flex;flex-direction:column}
+.servicio.oscuro{background:var(--tinta);color:#fff;border-color:var(--tinta)}
+.servicio .para{font-size:14px;color:var(--suave);margin:10px 0 24px}
+.servicio.oscuro .para,.servicio.oscuro .precio small{color:var(--suave-osc)}
+.servicio h3{font-size:1.75rem;font-weight:800}
+.precio{margin:0 0 26px;padding-bottom:24px;border-bottom:1px solid var(--borde)}
+.servicio.oscuro .precio{border-color:rgba(255,255,255,.12)}
+.precio small{display:block;font-size:13px;color:var(--suave)}
+.precio strong{font:800 2.4rem var(--titulo);letter-spacing:-.03em}
+.incluye{list-style:none;margin:0 0 30px;padding:0;display:grid;gap:12px;flex:1}
+.incluye li{display:flex;gap:12px;align-items:flex-start;font-size:15px}
+.incluye svg{flex:none;width:20px;height:20px;margin-top:2px;color:var(--acento);background:var(--acento-fondo);border-radius:50%;padding:3px}
+.servicio.oscuro .incluye svg{color:#fff;background:var(--acento)}
+.servicio .btn{align-self:flex-start}
+.servicio.oscuro .btn-borde{background:transparent;border-color:rgba(255,255,255,.3);color:#fff}
+
+/* Trabajos */
+.trabajos{display:grid;grid-template-columns:1fr 1fr;gap:40px 32px}
+.trabajo .ventana{transition:transform .2s ease,box-shadow .2s ease}
+.trabajo .ventana:hover{transform:translateY(-3px);box-shadow:0 30px 60px -28px rgba(20,24,31,.45)}
+.trabajo-info{padding:22px 4px 0}
+.etiqueta{font-size:12.5px;font-weight:600;color:var(--acento);letter-spacing:.04em}
+.trabajo h3{font-size:1.45rem;margin:6px 0 6px}
+.trabajo p{margin:0 0 12px;color:var(--suave)}
+.enlace{display:inline-flex;align-items:center;gap:8px;font-weight:600;text-decoration:none;color:var(--tinta);border-bottom:1.5px solid var(--acento);padding-bottom:2px}
+.enlace svg{width:16px;height:16px}
+.nota{margin-top:40px;font-size:14px;color:var(--suave);border-left:3px solid var(--acento);padding:4px 0 4px 14px;max-width:640px}
+
+/* Proceso */
+.pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:20px;counter-reset:paso}
+.pasos li{background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio);padding:28px}
+.num{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:var(--tinta);color:#fff;font:800 1rem var(--titulo);margin-bottom:22px}
+.pasos h3{font-size:1.2rem;margin-bottom:8px}
+.pasos p{margin:0;color:var(--suave);font-size:15px}
+
+/* Sobre mí */
+.sobre{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:center}
+.retrato{aspect-ratio:4/5;border-radius:var(--radio);background:linear-gradient(160deg,var(--acento) 0%,var(--tinta) 85%);display:grid;place-items:center;color:#fff;position:relative;overflow:hidden}
+.retrato span{font:800 clamp(5rem,12vw,9rem) var(--titulo);letter-spacing:-.05em;opacity:.95}
+.retrato small{position:absolute;left:22px;bottom:20px;font-size:13px;color:rgba(255,255,255,.75)}
+.sobre h2{font-size:clamp(2rem,3.6vw,2.7rem);margin-bottom:20px}
+.sobre p{color:var(--suave);font-size:1.07rem;margin:0 0 16px}
+.zonas{list-style:none;padding:0;margin:26px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.zonas li{font-size:13.5px;font-weight:500;padding:7px 14px;border-radius:999px;background:var(--acento-fondo);color:#174F41}
+
+/* Preguntas */
+.faq{max-width:760px}
+details{border-bottom:1px solid var(--borde)}
+summary{cursor:pointer;list-style:none;padding:22px 40px 22px 0;font:600 1.12rem var(--titulo);position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";position:absolute;right:4px;top:18px;font:400 1.6rem Inter,sans-serif;color:var(--acento)}
+details[open] summary::after{content:"–"}
+details p{margin:0 0 22px;color:var(--suave);max-width:640px}
+
+/* Contacto */
+.contacto{background:var(--tinta);color:#fff;border-radius:28px;padding:64px;display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.contacto h2{font-size:clamp(2rem,4vw,3rem)}
+.contacto p{color:var(--suave-osc);font-size:1.08rem;margin:18px 0 0}
+.canales{display:grid;gap:12px}
+.canal{display:flex;align-items:center;gap:16px;padding:18px 20px;border-radius:16px;background:var(--tinta-2);text-decoration:none;border:1px solid rgba(255,255,255,.08);transition:background-color .15s ease}
+a.canal:hover{background:#2C3542}
+.canal svg{flex:none;width:24px;height:24px;color:#7FD1B3}
+.canal small{display:block;font-size:12.5px;color:var(--suave-osc)}
+.canal span{font-weight:600;overflow-wrap:anywhere}
+
+footer{padding:40px 0 56px;color:var(--suave);font-size:14px}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+.flotante{position:fixed;right:18px;bottom:18px;z-index:50;width:58px;height:58px;border-radius:50%;background:#25D366;color:#fff;display:grid;place-items:center;box-shadow:0 14px 30px -10px rgba(0,0,0,.4)}
+.flotante svg{width:28px;height:28px}
+
+@media (max-width:960px){
+  .hero .wrap,.sobre,.contacto{grid-template-columns:1fr}
+  .escena{max-width:560px}
+  .pasos{grid-template-columns:1fr 1fr}
+  .menu{display:none}
+}
+@media (max-width:720px){
+  .hero{padding:44px 0 40px}
+  .servicios,.trabajos,.pasos{grid-template-columns:1fr}
+  .seccion{padding:72px 0}
+  .servicio{padding:28px 24px}
+  .contacto{padding:40px 24px;border-radius:22px}
+  .hechos{grid-template-columns:1fr 1fr 1fr;gap:12px}
+  .hechos strong{font-size:1.15rem}
+  .wrap{padding:0 16px}
+  .sobre{gap:32px}
+  .retrato{aspect-ratio:16/10}
+}
+@media (max-width:420px){ nav .btn span{display:none} .hechos{grid-template-columns:1fr} }
+</style>
+</head>
+<body>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i>O</i><span>OgasDigital</span></a>
+    <div class="menu"><a href="#servicios">Servicios</a><a href="#trabajos">Trabajos</a><a href="#como-trabajo">Cómo trabajo</a><a href="#preguntas">Preguntas</a></div>
+    <a class="btn btn-primario" href="#contacto"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Contactar</span></a>
+  </div>
+</nav>
+
+<main id="inicio">
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">La Calera y alrededores</span>
+      <h1>Su negocio, fácil de <em>encontrar</em> y más fácil de administrar.</h1>
+      <p class="bajada">Soy Mauricio Ogas. Hago páginas web y sistemas a medida para negocios del valle del Aconcagua, para que más clientes lo encuentren en Google y usted pierda menos tiempo en tareas repetitivas.</p>
+      <div class="acciones">
+        <a class="btn btn-primario" href="mailto:ogasdigital@gmail.com?subject=Consulta%20para%20OgasDigital"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg> Escríbeme</a>
+        <a class="btn btn-borde" href="#trabajos">Ver trabajos</a>
+      </div>
+      <ul class="hechos">
+        <li><strong>$119.990</strong><span>Página web, desde</span></li>
+        <li><strong>7 días</strong><span>Entrega aproximada</span></li>
+        <li><strong>Sin costo</strong><span>Reunión y vista previa</span></li>
+      </ul>
+    </div>
+    <div class="escena" aria-hidden="true">
+      <div class="ventana">
+        <div class="ventana-barra"><i></i><i></i><i></i><span>picadaelcopihue.cl</span></div>
+        <div class="ventana-marco"><iframe src="demo-picada-el-copihue/" title="Ejemplo de página" loading="eager" tabindex="-1" scrolling="no"></iframe></div>
+      </div>
+      <div class="telefono"><div class="ventana-marco"><iframe src="demo-estudio-aurora/" title="Ejemplo en celular" loading="eager" tabindex="-1" scrolling="no"></iframe></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="servicios">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Servicios</span>
+      <h2>Dos formas de ayudar a su negocio</h2>
+      <p>Precio cerrado antes de empezar, sin letra chica. Usted solo revisa y aprueba.</p>
+    </div>
+    <div class="servicios">
+      <div class="servicio">
+        <h3>Página web</h3>
+        <p class="para">Para negocios que todavía no tienen sitio propio y quieren aparecer en Google.</p>
+        <div class="precio"><small>Desde</small><strong>$119.990</strong></div>
+        <ul class="incluye"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Diseño adaptado a celular, tablet y computador</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Botón directo a WhatsApp y llamada</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Mapa, horario y cómo llegar</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Configuración de su ficha de Google para aparecer en búsquedas locales</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Dominio .cl y hosting el primer año</span></li></ul>
+        <a class="btn btn-primario" href="#contacto">Cotizar mi página</a>
+      </div>
+      <div class="servicio oscuro">
+        <h3>Automatización y software a medida</h3>
+        <p class="para">Para negocios y empresas que pierden horas en agendas, planillas o mensajes.</p>
+        <div class="precio"><small>Desde</small><strong>$249.990</strong></div>
+        <ul class="incluye"><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Reunión inicial para entender cómo trabaja hoy su negocio</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Sistema a medida (agenda, inventario, cotizaciones, ventas o lo que más tiempo le quite)</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Mensajes automáticos por WhatsApp o correo a sus clientes</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Reportes simples para ver cómo va el negocio</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span>Capacitación y soporte el primer mes</span></li></ul>
+        <a class="btn btn-borde" href="#contacto">Conversar mi caso</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="trabajos">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Trabajos</span>
+      <h2>Así se ve lo que hago</h2>
+      <p>Cada sitio se adapta al rubro: colores, textos y botones pensados para que el cliente agende, pida o llegue.</p>
+    </div>
+    <div class="trabajos"><article class="trabajo"><a class="ventana" href="demo-picada-el-copihue/" aria-label="Ver demo de Picada El Copihue"><div class="ventana-barra"><i></i><i></i><i></i><span>picadaelcopihue.cl</span></div><div class="ventana-marco"><iframe src="demo-picada-el-copihue/" title="Vista de Picada El Copihue" loading="lazy" tabindex="-1" scrolling="no" aria-hidden="true"></iframe></div></a><div class="trabajo-info"><span class="etiqueta">Página web · Gastronomía</span><h3>Picada El Copihue</h3><p>Carta, horario, mapa y botón para pedir por WhatsApp.</p><a class="enlace" href="demo-picada-el-copihue/">Ver demo completa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="trabajo"><a class="ventana" href="demo-estudio-aurora/" aria-label="Ver demo de Estudio Aurora"><div class="ventana-barra"><i></i><i></i><i></i><span>estudioaurora.cl</span></div><div class="ventana-marco"><iframe src="demo-estudio-aurora/" title="Vista de Estudio Aurora" loading="lazy" tabindex="-1" scrolling="no" aria-hidden="true"></iframe></div></a><div class="trabajo-info"><span class="etiqueta">Página web · Belleza y estética</span><h3>Estudio Aurora</h3><p>Servicios, lista de precios y agenda de horas por WhatsApp.</p><a class="enlace" href="demo-estudio-aurora/">Ver demo completa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="trabajo"><a class="ventana" href="demo-taller-piston/" aria-label="Ver demo de Taller Pistón"><div class="ventana-barra"><i></i><i></i><i></i><span>tallerpistón.cl</span></div><div class="ventana-marco"><iframe src="demo-taller-piston/" title="Vista de Taller Pistón" loading="lazy" tabindex="-1" scrolling="no" aria-hidden="true"></iframe></div></a><div class="trabajo-info"><span class="etiqueta">Página web · Automotriz</span><h3>Taller Pistón</h3><p>Servicios, cotización rápida y cómo llegar al taller.</p><a class="enlace" href="demo-taller-piston/">Ver demo completa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article><article class="trabajo"><a class="ventana" href="demo-veterinaria-patitas/" aria-label="Ver demo de Veterinaria Patitas"><div class="ventana-barra"><i></i><i></i><i></i><span>veterinariapatitas.cl</span></div><div class="ventana-marco"><iframe src="demo-veterinaria-patitas/" title="Vista de Veterinaria Patitas" loading="lazy" tabindex="-1" scrolling="no" aria-hidden="true"></iframe></div></a><div class="trabajo-info"><span class="etiqueta">Sistema de automatización · Mascotas</span><h3>Veterinaria Patitas</h3><p>Agenda, ficha de cada mascota y aviso automático de vacunas.</p><a class="enlace" href="demo-veterinaria-patitas/">Ver demo completa <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div></article></div>
+    <p class="nota">Estos son proyectos de demostración con negocios ficticios, hechos para mostrar el estilo de trabajo. Su página se arma con sus fotos, precios y datos reales.</p>
+  </div>
+</section>
+
+<section class="seccion blanca" id="como-trabajo">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Cómo trabajo</span>
+      <h2>De la primera conversación a su página en línea</h2>
+    </div>
+    <ol class="pasos"><li><span class="num">1</span><h3>Conversamos</h3><p>Visito su local en La Calera o alrededores y vemos qué necesita. Sin costo.</p></li><li><span class="num">2</span><h3>Vista previa gratis</h3><p>Le preparo un ejemplo de cómo se vería, para que decida con algo concreto en la mano.</p></li><li><span class="num">3</span><h3>Ajustamos juntos</h3><p>Cambiamos textos, fotos y colores hasta que quede como usted quiere.</p></li><li><span class="num">4</span><h3>Publicado y en Google</h3><p>En unos 7 días su página queda en línea, con dominio propio y su ficha de Google lista.</p></li></ol>
+  </div>
+</section>
+
+<section class="seccion" id="sobre-mi">
+  <div class="wrap sobre">
+    <div class="retrato" aria-hidden="true"><span>O</span><small>OgasDigital · La Calera</small></div>
+    <div>
+      <span class="eyebrow">Sobre mí</span>
+      <h2>Alguien de la zona, que responde el teléfono</h2>
+      <p>Soy Mauricio Ogas y creé OgasDigital para que los negocios de La Calera y alrededores tengan una presencia en internet a la altura de su trabajo, sin depender de agencias de Santiago ni de plantillas que nadie mantiene.</p>
+      <p>Trabajo en persona: voy a su local, conversamos y le muestro avances en su propio celular. Si algo falla o necesita un cambio, me escribe y lo vemos.</p>
+      <ul class="zonas" aria-label="Zonas de atención"><li>La Calera</li><li>Artificio</li><li>La Cruz</li><li>Quillota</li><li>Hijuelas</li><li>Nogales</li><li>El Melón</li></ul>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="preguntas">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que suelen preguntarme</h2>
+    </div>
+    <div class="faq"><details><summary>¿Cuánto cuesta una página web?</summary><p>Desde $119.990. Ese valor incluye dominio .cl y hosting el primer año, y la configuración de su ficha de Google. Antes de empezar le entrego un precio cerrado según lo que necesite su negocio.</p></details><details><summary>¿Cuánto se demora?</summary><p>Alrededor de 7 días desde que tengo sus fotos, textos y datos. Si no tiene fotos o textos, le ayudo a prepararlos.</p></details><details><summary>¿Tengo que saber de computación?</summary><p>No. Yo me encargo del diseño, el dominio, la publicación y Google. Usted solo revisa y me dice qué cambiar.</p></details><details><summary>¿Qué es la automatización?</summary><p>Es un sistema hecho para su negocio que hace solo las tareas repetitivas: agendar horas, recordar citas por WhatsApp, llevar el inventario o armar cotizaciones. Parte desde $249.990.</p></details><details><summary>¿Cómo partimos?</summary><p>Me escribe y coordinamos una visita a su local, sin costo. Le muestro una vista previa de cómo podría verse su página antes de que decida.</p></details></div>
+  </div>
+</section>
+
+<section class="seccion" id="contacto">
+  <div class="wrap">
+    <div class="contacto">
+      <div>
+        <h2>Conversemos sobre su negocio</h2>
+        <p>Cuénteme qué hace y le preparo una vista previa sin costo ni compromiso.</p>
+      </div>
+      <div class="canales">
+        
+        <a class="canal" href="mailto:ogasdigital@gmail.com?subject=Consulta%20para%20OgasDigital"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span><small>Correo</small>ogasdigital@gmail.com</span></a>
+        <div class="canal"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><span><small>Atención</small>La Calera y alrededores</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap"><span>© 2026 OgasDigital · Mauricio Ogas</span><span>Páginas web y automatización · La Calera, Chile</span></div>
+</footer>
+
+
+
+<script>
+(function(){
+  // Escala cada sitio en vivo al ancho de su marco
+  function ajustar(){
+    document.querySelectorAll(".ventana-marco iframe").forEach(function(f){
+      var base = f.offsetWidth || 1280;
+      f.style.transform = "scale(" + (f.parentElement.clientWidth / base) + ")";
+    });
+  }
+  ajustar();
+  window.addEventListener("resize", ajustar);
+  if (window.ResizeObserver) { var ro = new ResizeObserver(ajustar); document.querySelectorAll(".ventana-marco").forEach(function(m){ ro.observe(m); }); }
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Propuesta de automatización para Lubricentro Iscamatt</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--acento:#C2410C;--acento-osc:#1F2937;--fondo:#F6F7F8;--tinta:#16181b;--suave:#5c6470;--borde:rgba(16,24,40,.10)}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;letter-spacing:-.02em;margin:0}
+.top{background:var(--tinta);color:#fff;padding:64px 0 120px}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#cbd5e1}
+.top h1{font-size:clamp(2.1rem,4.6vw,3.4rem);line-height:1.08;margin:14px 0 18px;max-width:18em}
+.top p{color:#cbd5e1;font-size:1.1rem;max-width:36em;margin:0}
+.mock{margin-top:-80px;background:#fff;border:1px solid var(--borde);border-radius:18px;box-shadow:0 24px 60px -24px rgba(0,0,0,.25);overflow:hidden}
+.mock-barra{display:flex;align-items:center;gap:8px;padding:12px 18px;border-bottom:1px solid var(--borde);font-size:13px;color:var(--suave)}
+.punto{width:10px;height:10px;border-radius:50%;background:#e2e8f0}
+.mock-cuerpo{display:grid;grid-template-columns:200px 1fr;min-height:340px}
+.mock-menu{border-right:1px solid var(--borde);padding:20px;font-size:14px}
+.mock-menu b{display:block;font-family:Manrope;margin-bottom:16px}
+.mock-menu div{padding:8px 10px;border-radius:8px;color:var(--suave)}
+.mock-menu .activo{background:color-mix(in srgb,var(--acento) 12%,#fff);color:var(--acento-osc);font-weight:600}
+.mock-main{padding:24px}
+.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-bottom:20px}
+.kpi{border:1px solid var(--borde);border-radius:12px;padding:16px}
+.kpi small{color:var(--suave);font-size:12px}
+.kpi strong{display:block;font-family:Manrope;font-size:1.6rem}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th{text-align:left;color:var(--suave);font-weight:500;font-size:12px;text-transform:uppercase;letter-spacing:.05em;padding:8px;border-bottom:1px solid var(--borde)}
+td{padding:10px 8px;border-bottom:1px solid var(--borde)}
+.chip{display:inline-block;padding:2px 10px;border-radius:999px;font-size:12px;font-weight:600;background:#ecfdf5;color:#047857}
+.chip.esp{background:#fef3c7;color:#92400e}
+.aviso-mock{font-size:12px;color:var(--suave);text-align:center;padding:10px;border-top:1px solid var(--borde)}
+.seccion{padding:72px 0}
+h2{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:12px}
+.lead{color:var(--suave);max-width:40em;margin:0 0 36px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.tarjeta{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:24px}
+.tarjeta .n{font-family:Manrope;font-weight:800;color:var(--acento)}
+.tarjeta h3{font-size:1.1rem;margin:10px 0 6px}
+.tarjeta p{margin:0;color:var(--suave);font-size:15px}
+.dolor{background:#fff;border-left:4px solid var(--acento);border-radius:0 14px 14px 0;padding:22px 26px;font-size:1.1rem;max-width:44em}
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;counter-reset:p}
+.paso{padding-top:16px;border-top:2px solid var(--acento)}
+.paso h3{font-size:1rem;margin-bottom:4px}
+.paso p{margin:0;color:var(--suave);font-size:14px}
+ul.incluye{padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:10px 28px}
+ul.incluye li{padding-left:26px;position:relative}
+ul.incluye li:before{content:"";position:absolute;left:0;top:.55em;width:12px;height:7px;border-left:2px solid var(--acento);border-bottom:2px solid var(--acento);transform:rotate(-45deg)}
+.cierre{background:var(--acento-osc);color:#fff;border-radius:20px;padding:48px;display:flex;justify-content:space-between;align-items:center;gap:28px;flex-wrap:wrap}
+.cierre p{margin:8px 0 0;opacity:.85}
+.precio{font-family:Manrope;font-size:1.05rem;opacity:.9}
+.btn{display:inline-block;padding:14px 24px;border-radius:999px;background:#fff;color:var(--acento-osc);font-weight:700;text-decoration:none}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+footer{padding:32px 0;color:var(--suave);font-size:14px;text-align:center}
+@media (max-width:820px){
+  .mock-cuerpo{grid-template-columns:1fr}.mock-menu{display:none}
+  .kpis,.grid3,.pasos,ul.incluye{grid-template-columns:1fr}
+  .cierre{padding:32px}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <span class="eyebrow">Propuesta preparada para Lubricentro Iscamatt · Hijuelas</span>
+    <h1>Menos tiempo en tareas repetitivas, más tiempo para su negocio</h1>
+    <p>Un sistema hecho a la medida de cómo trabaja Lubricentro Iscamatt. Abajo puede ver un ejemplo de cómo se vería.</p>
+  </div>
+</header>
+
+<div class="wrap">
+  <div class="mock" aria-label="Ejemplo de sistema">
+    <div class="mock-barra"><span class="punto"></span><span class="punto"></span><span class="punto"></span>&nbsp; sistema.lubricentro.cl</div>
+    <div class="mock-cuerpo">
+      <div class="mock-menu">
+        <b>Lubricentro Iscamatt</b>
+        <div class="activo">Órdenes</div><div class="">Presupuestos</div><div class="">Clientes</div><div class="">Repuestos</div>
+      </div>
+      <div class="mock-main">
+        <div class="kpis"><div class="kpi"><small>Autos en taller</small><strong>9</strong></div><div class="kpi"><small>Listos para entregar</small><strong>3</strong></div><div class="kpi"><small>Presupuestos enviados</small><strong>12</strong></div></div>
+        <table>
+          <thead><tr><th>Vehículo</th><th>Trabajo</th><th>Estado</th></tr></thead>
+          <tbody><tr><td>Toyota Yaris · KX-1234</td><td>Frenos</td><td><span class="chip">Listo</span></td></tr><tr><td>Chevrolet Sail · LP-5521</td><td>Mantención</td><td><span class="chip esp">En proceso</span></td></tr><tr><td>Nissan V16 · BB-9087</td><td>Diagnóstico</td><td><span class="chip esp">Esperando</span></td></tr></tbody>
+        </table>
+      </div>
+    </div>
+    <div class="aviso-mock">Ejemplo ilustrativo con datos ficticios. El sistema final se diseña junto a usted.</div>
+  </div>
+</div>
+
+<section class="seccion">
+  <div class="wrap">
+    <h2>Lo que hoy le quita tiempo</h2>
+    <p class="dolor">En negocios como el suyo es común perder horas en las órdenes de trabajo en papel, los presupuestos hechos a mano y avisar al cliente cuando el auto está listo.</p>
+  </div>
+</section>
+
+<section class="seccion" style="padding-top:0">
+  <div class="wrap">
+    <h2>Lo que podemos automatizar</h2>
+    <p class="lead">Partimos por lo que más impacto tiene y crecemos desde ahí.</p>
+    <div class="grid3"><div class="tarjeta"><span class="n">01</span><h3>Ahorro de tiempo</h3><p>Órdenes de trabajo digitales con estado del auto.</p></div><div class="tarjeta"><span class="n">02</span><h3>Menos errores</h3><p>Presupuestos en PDF en un minuto.</p></div><div class="tarjeta"><span class="n">03</span><h3>Información al día</h3><p>Aviso automático al cliente cuando su auto está listo y recordatorio de próxima mantención.</p></div></div>
+  </div>
+</section>
+
+<section class="seccion" style="padding-top:0">
+  <div class="wrap">
+    <h2>Qué incluye</h2>
+    <ul class="incluye"><li>Reunión inicial para entender cómo trabaja hoy su negocio</li><li>Sistema a medida (agenda, inventario, cotizaciones, ventas o lo que más tiempo le quite)</li><li>Mensajes automáticos por WhatsApp o correo a sus clientes</li><li>Reportes simples para ver cómo va el negocio</li><li>Capacitación y soporte el primer mes</li></ul>
+  </div>
+</section>
+
+<section class="seccion" style="padding-top:0">
+  <div class="wrap">
+    <div class="cierre">
+      <div>
+        <h2 style="margin:0">¿Lo vemos juntos?</h2>
+        <p>Estoy en La Calera y puedo pasar a mostrárselo en persona, sin compromiso.</p>
+        <p class="precio">Proyectos desde $249.990</p>
+      </div>
+      <a class="btn" href="https://wa.me/56972693476?text=Hola%20Mauricio%20Ogas%2C%20vi%20la%20propuesta%20para%20Lubricentro%20Iscamatt%20y%20quiero%20agendar%20una%20reuni%C3%B3n.">Agendar reunión</a>
+    </div>
+  </div>
+</section>
+
+<footer>Propuesta de Mauricio Ogas · OgasDigital · +56 9 7269 3476 · ogasdigital@gmail.com</footer>
+</body>
+</html>

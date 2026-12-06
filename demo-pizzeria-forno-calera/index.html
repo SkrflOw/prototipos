@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forno Calera · Pizzería a la piedra en La Calera</title>
+<meta name="description" content="Forno Calera: pizza a la piedra con masa madre de 48 horas, horno a leña a 400 °C. Promos de la semana, delivery y retiro. Pide por WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Karla:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#C4351F; --acento-osc:#8F2414; --fuego:#F39A4A; --albahaca:#3E6B3A;
+  --carbon:#1B1310; --carbon-2:#271B16; --fondo:#FAF3E6; --crema:#F3E7D1;
+  --tinta:#211814; --suave:#5E5148; --borde:rgba(33,24,20,.12); --blanco:#fff;
+  --titulo:'Young Serif',Georgia,serif; --texto:'Karla',system-ui,-apple-system,sans-serif;
+  --radio:20px; --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--texto);font-size:17px;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);font-weight:400;letter-spacing:-.01em;margin:0;line-height:1.05}
+h2{font-size:clamp(2.1rem,4.4vw,3.6rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:13px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--acento);margin-bottom:18px}
+.eyebrow:before{content:"";width:28px;height:2px;background:currentColor}
+.oscuro .eyebrow,.hero .eyebrow{color:var(--fuego)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--fuego);outline-offset:3px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+.aviso{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:var(--tinta);color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font-size:13px;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)}
+.aviso b{font-weight:600}
+.aviso a{background:#fff;color:var(--tinta);text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font:700 16px var(--texto);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--ease),background-color .25s ease,box-shadow .25s ease;background:none;color:inherit}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px;flex:none}
+.btn-primario{background:var(--acento);color:#fff;box-shadow:0 14px 30px -14px rgba(196,53,31,.8)}
+.btn-primario:hover{background:var(--acento-osc)}
+.btn-claro{border-color:rgba(255,255,255,.35);color:#fff}
+.btn-claro:hover{background:rgba(255,255,255,.08)}
+.btn-chico{padding:11px 18px;font-size:15px}
+
+/* Barra y navegación */
+.barra-sup{background:var(--acento);color:#fff;font-size:14px;font-weight:500}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:40px;align-items:center;overflow:hidden;white-space:nowrap}
+.barra-sup b{font-weight:700}
+nav{position:sticky;top:0;z-index:40;background:rgba(27,19,16,.94);color:#fff;border-bottom:1px solid rgba(255,255,255,.08);backdrop-filter:saturate(1.2)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo svg{width:44px;height:44px;flex:none}
+.logo span{font:400 1.35rem var(--titulo);white-space:nowrap;line-height:1}
+.logo small{display:block;font:600 11px var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--fuego);margin-top:4px}
+.menu{display:flex;gap:30px;font-size:16px;font-weight:500}
+.menu a{text-decoration:none;color:rgba(255,255,255,.78);transition:color .2s}
+.menu a:hover{color:#fff}
+.nav-der{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;width:46px;height:46px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:none;color:#fff;cursor:pointer;place-items:center}
+.menu-btn svg{width:22px;height:22px}
+
+/* Portada */
+.hero{position:relative;background:var(--carbon);color:#fff;overflow:hidden;min-height:calc(100vh - 116px);display:flex;align-items:center;padding:56px 0 72px}
+.hero:before{content:"";position:absolute;right:-10%;top:-20%;width:70%;height:140%;background:radial-gradient(closest-side,rgba(243,154,74,.22),transparent 70%)}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;width:100%}
+.hero h1{font-size:clamp(3rem,7.2vw,6.2rem);line-height:.98}
+.hero h1 em{font-style:normal;color:var(--fuego)}
+.bajada{font-size:1.2rem;color:rgba(255,255,255,.78);max-width:30em;margin:26px 0 36px}
+.acciones{display:flex;flex-wrap:wrap;gap:14px}
+.sellos{display:flex;gap:34px;margin-top:48px;padding-top:28px;border-top:1px solid rgba(255,255,255,.12);flex-wrap:wrap}
+.sellos div{font-size:14px;color:rgba(255,255,255,.66)}
+.sellos strong{display:block;font:400 1.9rem var(--titulo);color:#fff;line-height:1.1}
+.horno{position:relative;width:100%;max-width:560px;margin-left:auto}
+.horno .tag{position:absolute;background:#fff;color:var(--tinta);border-radius:16px;padding:12px 16px;font-size:14px;line-height:1.3;box-shadow:0 18px 40px -16px rgba(0,0,0,.6)}
+.horno .tag small{display:block;color:var(--suave);font-size:12px}
+.horno .tag b{font:400 1.2rem var(--titulo)}
+.tag.t1{left:-6px;top:22%}
+.tag.t2{right:0;top:6%}
+
+/* Animaciones del horno */
+.llama{transform-box:fill-box;transform-origin:50% 100%;animation:llama 1.6s ease-in-out infinite alternate}
+.llama.b{animation-duration:1.25s;animation-delay:-.4s}
+.llama.c{animation-duration:1.9s;animation-delay:-.9s}
+@keyframes llama{0%{transform:scale(1,1)}50%{transform:scale(.92,1.12)}100%{transform:scale(1.05,.9)}}
+.brillo{animation:brillo 2.4s ease-in-out infinite alternate}
+@keyframes brillo{from{opacity:.55}to{opacity:1}}
+.humo{transform-box:fill-box;transform-origin:center;animation:humo 5s ease-out infinite;opacity:0}
+.humo.h2{animation-delay:1.6s}.humo.h3{animation-delay:3.2s}
+@keyframes humo{0%{transform:translate(0,0) scale(.6);opacity:0}15%{opacity:.5}100%{transform:translate(-26px,-120px) scale(1.8);opacity:0}}
+.chispa{transform-box:fill-box;animation:chispa 3s ease-out infinite;opacity:0}
+.chispa:nth-of-type(2){animation-delay:.8s}.chispa:nth-of-type(3){animation-delay:1.7s}.chispa:nth-of-type(4){animation-delay:2.3s}
+@keyframes chispa{0%{transform:translate(0,0);opacity:0}10%{opacity:1}100%{transform:translate(14px,-110px);opacity:0}}
+.flota{animation:flota 6s ease-in-out infinite}
+@keyframes flota{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-10px) rotate(-2deg)}}
+.flota-suave{animation:flota 8s ease-in-out infinite}
+
+/* Marquesina */
+.cinta{background:var(--fuego);color:var(--carbon);overflow:hidden;border-block:1px solid rgba(0,0,0,.1)}
+.cinta-pista{display:flex;width:max-content;animation:cinta 38s linear infinite}
+.cinta:hover .cinta-pista{animation-play-state:paused}
+.cinta ul{display:flex;list-style:none;margin:0;padding:18px 0;gap:0}
+.cinta li{display:flex;align-items:center;gap:22px;padding-right:22px;font:400 1.35rem var(--titulo);white-space:nowrap}
+.cinta li:after{content:"";width:10px;height:10px;border-radius:50%;background:var(--acento)}
+@keyframes cinta{to{transform:translateX(-50%)}}
+
+/* Secciones */
+.seccion{padding:120px 0}
+.cab{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:52px;flex-wrap:wrap}
+.cab p{max-width:30em;color:var(--suave);font-size:1.1rem;margin:0}
+.oscuro{background:var(--carbon);color:#fff}
+.oscuro .cab p{color:rgba(255,255,255,.7)}
+
+/* Cómo pedir */
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;counter-reset:paso;position:relative}
+.paso{position:relative;background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio);padding:34px 30px 30px;transition:transform .35s var(--ease),box-shadow .35s ease}
+.paso:hover{transform:translateY(-6px);box-shadow:0 26px 50px -28px rgba(60,30,10,.45)}
+.paso .num{font:400 4.4rem/1 var(--titulo);color:var(--crema);position:absolute;right:24px;top:18px}
+.paso .ic{width:58px;height:58px;border-radius:16px;background:#FBE3D9;color:var(--acento);display:grid;place-items:center}
+.paso .ic svg{width:30px;height:30px}
+.paso h3{font-size:1.55rem;margin:22px 0 10px}
+.paso p{margin:0;color:var(--suave)}
+.paso .dato{margin-top:20px;padding-top:16px;border-top:1px dashed var(--borde);font-weight:700;font-size:15px;color:var(--albahaca)}
+
+/* Carta */
+.controles{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap;margin-bottom:34px}
+.tabs,.tamanos{display:inline-flex;padding:5px;border-radius:999px;background:var(--carbon-2);border:1px solid rgba(255,255,255,.08);gap:4px}
+.tabs button,.tamanos button{border:0;background:none;color:rgba(255,255,255,.74);font:700 15px var(--texto);padding:11px 20px;border-radius:999px;cursor:pointer;transition:background-color .25s ease,color .25s ease}
+.tabs button[aria-selected="true"]{background:var(--fondo);color:var(--carbon)}
+.tamanos button[aria-pressed="true"]{background:var(--fuego);color:var(--carbon)}
+.tamanos span{display:block;font-weight:500;font-size:12px;opacity:.85;line-height:1.1}
+.grid-carta{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.grid-carta[hidden]{display:none}
+.pizza{display:grid;grid-template-columns:112px 1fr auto;gap:22px;align-items:center;padding:22px 24px;border-radius:var(--radio);background:var(--carbon-2);border:1px solid rgba(255,255,255,.07);transition:transform .35s var(--ease),border-color .3s ease,background-color .3s ease}
+.pizza:hover{transform:translateY(-4px);border-color:rgba(243,154,74,.45);background:#2E211B}
+.pizza svg{width:112px;height:112px;transition:transform .7s var(--ease)}
+.pizza:hover svg{transform:rotate(35deg)}
+.pizza h3{font-size:1.45rem;margin-bottom:6px}
+.pizza p{margin:0;color:rgba(255,255,255,.66);font-size:15px;line-height:1.5}
+.pizza .etq{display:inline-block;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--carbon);background:var(--fuego);padding:3px 8px;border-radius:6px;margin-left:8px;vertical-align:middle}
+.precio{text-align:right}
+.precio strong{display:block;font:400 1.6rem var(--titulo);color:#fff;white-space:nowrap}
+.precio small{display:block;font-size:12px;color:rgba(255,255,255,.55);margin-bottom:8px}
+.pedir{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:14px;color:var(--fuego);text-decoration:none;white-space:nowrap}
+.pedir:hover{text-decoration:underline}
+.nota-carta{margin:28px 0 0;color:rgba(255,255,255,.6);font-size:15px}
+
+/* Promos semanales */
+.semana{display:grid;grid-template-columns:repeat(7,1fr);gap:14px}
+.dia{position:relative;background:var(--blanco);border:1px solid var(--borde);border-radius:18px;padding:22px 18px 20px;display:flex;flex-direction:column;gap:10px;min-height:236px;transition:transform .35s var(--ease),box-shadow .35s ease}
+.dia:hover{transform:translateY(-6px);box-shadow:0 24px 44px -26px rgba(60,30,10,.45)}
+.dia .d{font:700 13px var(--texto);letter-spacing:.14em;text-transform:uppercase;color:var(--suave)}
+.dia h3{font-size:1.25rem;line-height:1.15}
+.dia p{margin:0;font-size:14px;color:var(--suave);line-height:1.45}
+.dia .p{margin-top:auto;font:400 1.5rem var(--titulo);color:var(--acento)}
+.dia.hoy{background:var(--acento);color:#fff;border-color:var(--acento);box-shadow:0 26px 50px -24px rgba(196,53,31,.7)}
+.dia.hoy .d,.dia.hoy p{color:rgba(255,255,255,.85)}
+.dia.hoy .p{color:#fff}
+.dia .hoy-tag{display:none;position:absolute;top:-12px;right:14px;background:var(--carbon);color:#fff;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px}
+.dia.hoy .hoy-tag{display:block}
+.envios{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:40px}
+.envio{display:flex;gap:18px;align-items:center;padding:22px 24px;border-radius:18px;background:var(--crema)}
+.envio svg{width:40px;height:40px;flex:none;color:var(--acento)}
+.envio b{display:block;font:400 1.3rem var(--titulo)}
+.envio span{font-size:15px;color:var(--suave)}
+
+/* Contadores */
+.cifras{background:var(--acento);color:#fff;padding:84px 0;position:relative;overflow:hidden}
+.cifras:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 120% at 100% 0,rgba(255,255,255,.14),transparent 60%)}
+.cifras .wrap{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.cifra strong{display:block;font:400 clamp(2.8rem,5vw,4.4rem)/1 var(--titulo)}
+.cifra > span{display:block;margin-top:10px;font-size:16px;color:rgba(255,255,255,.86);max-width:15em}
+
+/* Nosotros zigzag */
+.zz{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.zz + .zz{margin-top:100px}
+.zz.inv .zz-arte{order:2}
+.zz-arte{border-radius:28px;overflow:hidden;background:var(--crema);box-shadow:0 40px 70px -46px rgba(60,30,10,.6)}
+.zz h2{margin-bottom:20px}
+.zz p{color:var(--suave);font-size:1.1rem;margin:0 0 16px}
+.check{list-style:none;padding:0;margin:26px 0 0;display:grid;gap:12px}
+.check li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.check svg{width:22px;height:22px;flex:none;color:var(--albahaca);margin-top:2px}
+
+/* Galería bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:260px 260px;gap:18px}
+.bento figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:var(--carbon-2)}
+.bento figure svg{width:100%;height:100%;transition:transform .7s var(--ease)}
+.bento figure:hover svg{transform:scale(1.04)}
+.bento figcaption{position:absolute;left:16px;bottom:16px;background:rgba(27,19,16,.82);color:#fff;font-weight:600;font-size:14px;padding:7px 14px;border-radius:999px}
+.b1{grid-column:span 2;grid-row:span 2}
+.b4{grid-column:span 2}
+
+/* Reseñas carrusel */
+.resenas{position:relative}
+.carrusel{overflow:hidden}
+.pista{display:flex;transition:transform .7s var(--ease)}
+.resena{flex:0 0 calc(100% / 3);padding:0 10px}
+.resena article{height:100%;background:var(--carbon-2);border:1px solid rgba(255,255,255,.08);border-radius:var(--radio);padding:32px 30px;display:flex;flex-direction:column;gap:18px}
+.estrellas{color:#F6B24A;letter-spacing:3px;font-size:18px}
+.resena blockquote{margin:0;font:400 1.25rem/1.45 var(--titulo);color:#fff}
+.resena footer{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:15px;color:rgba(255,255,255,.7);background:none;padding:0}
+.ini{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:var(--fuego);color:var(--carbon);font-weight:700}
+.resena footer b{display:block;color:#fff}
+.carr-ctrl{display:flex;align-items:center;gap:12px}
+.carr-ctrl button{width:50px;height:50px;border-radius:50%;border:1px solid rgba(255,255,255,.25);background:none;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background-color .2s,transform .2s}
+.carr-ctrl button:hover{background:rgba(255,255,255,.08);transform:translateY(-2px)}
+.carr-ctrl svg{width:20px;height:20px}
+.puntos{display:flex;gap:8px;justify-content:center;margin-top:30px}
+.puntos button{width:10px;height:10px;border-radius:50%;border:0;padding:0;background:rgba(255,255,255,.28);cursor:pointer;transition:transform .3s,background-color .3s}
+.puntos button[aria-current="true"]{background:var(--fuego);transform:scale(1.35)}
+
+/* Preguntas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px}
+details{border-bottom:1px solid var(--borde);padding:24px 0}
+details:first-child{border-top:1px solid var(--borde)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font:400 1.3rem var(--titulo)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:34px;height:34px;border-radius:50%;background:#FBE3D9 url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C4351F' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s var(--ease)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--suave);max-width:40em}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:1.1fr .9fr;gap:28px}
+.mapa{border-radius:var(--radio);overflow:hidden;background:#EFE4CF;border:1px solid var(--borde);position:relative}
+.mapa svg{width:100%;height:100%;min-height:420px}
+.leyenda{position:absolute;left:16px;top:16px;background:#fff;border-radius:14px;padding:12px 16px;font-size:14px;box-shadow:0 12px 30px -16px rgba(0,0,0,.35)}
+.leyenda div{display:flex;align-items:center;gap:10px}
+.leyenda i{width:14px;height:14px;border-radius:50%;display:inline-block}
+.pulso{transform-box:fill-box;transform-origin:center;animation:pulso 2.4s ease-out infinite}
+@keyframes pulso{from{transform:scale(.6);opacity:.7}to{transform:scale(2.4);opacity:0}}
+.form{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:34px}
+.form h3{font-size:1.7rem;margin-bottom:6px}
+.form > p{margin:0 0 10px;color:var(--suave);font-size:15px}
+.form label{display:block;font-size:14px;font-weight:700;margin:16px 0 6px}
+.form input,.form textarea{width:100%;font:inherit;padding:13px 15px;border:1px solid var(--borde);border-radius:12px;background:var(--fondo);color:var(--suave)}
+.form textarea{min-height:92px;resize:none}
+.form .btn{width:100%;margin-top:20px}
+.datos{margin-top:24px;padding-top:8px;border-top:1px solid var(--borde)}
+.dato-c{display:flex;gap:14px;padding:12px 0;font-size:16px}
+.dato-c svg{flex:none;width:22px;height:22px;color:var(--acento);margin-top:2px}
+.dato-c small{display:block;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+
+/* CTA final */
+.cta-final{background:var(--carbon);color:#fff;padding:110px 0;text-align:center;position:relative;overflow:hidden}
+.cta-final:before{content:"";position:absolute;left:50%;top:100%;width:900px;height:900px;transform:translate(-50%,-50%);background:radial-gradient(closest-side,rgba(243,154,74,.28),transparent)}
+.cta-final .wrap{position:relative}
+.cta-final h2{font-size:clamp(2.4rem,6vw,5rem);max-width:13em;margin:0 auto 22px}
+.cta-final p{color:rgba(255,255,255,.75);font-size:1.15rem;margin:0 auto 36px;max-width:32em}
+
+/* Pie */
+footer.pie{background:#120C0A;color:rgba(255,255,255,.72);padding:64px 0 120px;font-size:15px}
+footer.pie .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer.pie h4{color:#fff;font:400 1.2rem var(--titulo);margin:0 0 14px}
+footer.pie p{margin:0 0 6px}
+footer.pie a{text-decoration:none}
+footer.pie a:hover{color:#fff}
+footer.pie .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;box-shadow:0 14px 30px -10px rgba(0,0,0,.5)}
+
+/* Aparición al hacer scroll */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:var(--d,0ms)}
+.js .rv.on{opacity:1;transform:none}
+
+@media (max-width:1060px){
+  .semana{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(200px,1fr);overflow-x:auto;scroll-snap-type:x mandatory;padding:14px 2px 10px}
+  .dia{scroll-snap-align:start}
+  .pizza{grid-template-columns:84px 1fr;gap:16px}
+  .pizza svg{width:84px;height:84px}
+  .precio{grid-column:2;text-align:left;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+  .precio small{display:none}
+  .resena{flex-basis:50%}
+}
+@media (max-width:900px){
+  body{font-size:16px}
+  .menu{display:none;position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--carbon);border-bottom:1px solid rgba(255,255,255,.1);padding:8px 24px 20px}
+  .menu.abierto{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08);font-size:17px}
+  .menu-btn{display:grid}
+  .nav-der .btn{display:none}
+  .barra-sup .ocultar{display:none}
+  .hero{min-height:0;padding:40px 0 64px}
+  .hero .wrap{grid-template-columns:1fr;gap:24px}
+  .horno{max-width:440px;margin:0 auto}
+  .tag.t1{left:0;top:auto;bottom:22%}
+  .sellos{gap:24px;margin-top:36px}
+  .seccion{padding:84px 0}
+  .pasos,.grid-carta,.envios,.zz,.faq-grid,.contacto{grid-template-columns:1fr}
+  .zz{gap:36px}
+  .zz.inv .zz-arte{order:0}
+  .zz + .zz{margin-top:72px}
+  .cifras .wrap{grid-template-columns:1fr 1fr;gap:36px 20px}
+  .bento{grid-template-columns:1fr 1fr;grid-template-rows:repeat(3,190px)}
+  .b1{grid-column:span 2;grid-row:auto}
+  .b4{grid-column:span 2}
+  .faq-grid{gap:28px}
+  .resena{flex-basis:100%}
+  footer.pie .wrap{grid-template-columns:1fr}
+  .flotante span{display:none}
+  .flotante{width:58px;height:58px;padding:0}
+}
+@media (max-width:480px){
+  .wrap{padding:0 20px}
+  .controles{flex-direction:column;align-items:stretch}
+  .tabs,.tamanos{display:flex}
+  .tabs button,.tamanos button{flex:1;padding:11px 8px}
+  .pizza{padding:18px}
+  .mapa svg{min-height:460px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .humo,.chispa{opacity:0}
+}
+</style>
+</head>
+<body>
+
+<div class="barra-sup"><div class="wrap"><span><b>Hoy:</b> <span id="promo-barra">revisa la promo del día</span></span><span class="ocultar">Delivery y retiro · La Calera</span></div></div>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Forno Calera, inicio">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="12" fill="#C4351F"/><path d="M9 33V24a13 13 0 0 1 26 0v9z" fill="#F3E7D1"/><path d="M16 33v-6a6 6 0 0 1 12 0v6z" fill="#1B1310"/><path d="M22 32c-2.6 0-3.6-2-2.6-4 .5 1 1.4 1.3 1.6.3.3-1.4 1.4-2.3 2-3.3.3 1.6 2 2.6 1.8 4.5-.1 1.5-1.2 2.5-2.8 2.5z" fill="#F39A4A"/></svg>
+      <span>Forno Calera<small>Pizza a la piedra</small></span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#carta">Carta</a>
+      <a href="#precios">Promos</a>
+      <a href="#servicios">Delivery</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#galeria">Galería</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-der">
+      <a class="btn btn-primario btn-chico" href="https://wa.me/56912345678?text=Hola%20Forno%20Calera%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener">Pedir ahora</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Horno a leña · La Calera</span>
+      <h1 class="rv" style="--d:80ms">Pizza a la piedra, <em>como debe ser.</em></h1>
+      <p class="bajada rv" style="--d:160ms">Masa madre fermentada 48 horas, horno a leña a 400 °C y ingredientes de la zona. Pide por WhatsApp y recíbela caliente en tu casa o retírala en 20 minutos.</p>
+      <div class="acciones rv" style="--d:240ms">
+        <a class="btn btn-primario" href="https://wa.me/56912345678?text=Hola%20Forno%20Calera%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Pedir por WhatsApp</a>
+        <a class="btn btn-claro" href="#carta">Ver la carta</a>
+      </div>
+      <div class="sellos rv" style="--d:320ms">
+        <div><strong>90 seg</strong>de horneado</div>
+        <div><strong>35–50 min</strong>delivery en La Calera</div>
+        <div><strong>4,8 ★</strong>opiniones de clientes</div>
+      </div>
+    </div>
+
+    <div class="horno rv" style="--d:200ms">
+      <svg viewBox="0 0 520 600" role="img" aria-label="Ilustración de un horno de barro encendido con una pizza recién salida">
+        <defs>
+          <pattern id="ladrillo" width="44" height="22" patternUnits="userSpaceOnUse">
+            <rect width="44" height="22" fill="#9A3F22"/>
+            <path d="M0 21.5h44M22 0v11M0 11h44M11 11v11M33 11v11" stroke="#7A2E17" stroke-width="2"/>
+          </pattern>
+          <radialGradient id="boca" cx="50%" cy="85%" r="70%"><stop offset="0" stop-color="#FFD27A"/><stop offset=".35" stop-color="#F08A3A"/><stop offset=".75" stop-color="#7A2410"/><stop offset="1" stop-color="#2A120A"/></radialGradient>
+          <linearGradient id="sombraDomo" x1="0" x2="1"><stop offset="0" stop-color="#000" stop-opacity=".35"/><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".45"/></linearGradient>
+          <radialGradient id="luzDomo" cx="40%" cy="20%" r="60%"><stop offset="0" stop-color="#FFB36B" stop-opacity=".35"/><stop offset="1" stop-color="#FFB36B" stop-opacity="0"/></radialGradient>
+          <radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#F39A4A" stop-opacity=".55"/><stop offset="1" stop-color="#F39A4A" stop-opacity="0"/></radialGradient>
+          <linearGradient id="madera" x1="0" x2="1"><stop offset="0" stop-color="#C98A4E"/><stop offset="1" stop-color="#A86A35"/></linearGradient>
+        </defs>
+        <ellipse class="brillo" cx="260" cy="420" rx="230" ry="120" fill="url(#halo)"/>
+        <!-- chimenea y humo -->
+        <rect x="300" y="96" width="46" height="84" rx="4" fill="#7A2E17"/>
+        <rect x="292" y="84" width="62" height="16" rx="4" fill="#5E2210"/>
+        <circle class="humo" cx="323" cy="74" r="16" fill="#CFC3B6"/>
+        <circle class="humo h2" cx="318" cy="74" r="14" fill="#BFB2A4"/>
+        <circle class="humo h3" cx="328" cy="74" r="18" fill="#D8CEC3"/>
+        <!-- domo -->
+        <path d="M66 432C66 252 166 150 260 150s194 102 194 282z" fill="url(#ladrillo)"/>
+        <path d="M66 432C66 252 166 150 260 150s194 102 194 282z" fill="url(#sombraDomo)"/>
+        <path d="M66 432C66 252 166 150 260 150s194 102 194 282z" fill="url(#luzDomo)"/>
+        <path d="M150 432v-78a110 110 0 0 1 220 0v78" fill="none" stroke="#D9824F" stroke-width="18"/>
+        <path d="M150 432v-78a110 110 0 0 1 220 0v78" fill="none" stroke="#7A2E17" stroke-width="18" stroke-dasharray="3 25"/>
+        <!-- boca con fuego -->
+        <path d="M168 432v-78a92 92 0 0 1 184 0v78z" fill="url(#boca)"/>
+        <g>
+          <rect x="196" y="410" width="72" height="14" rx="7" fill="#4A2A18" transform="rotate(-8 232 417)"/>
+          <rect x="250" y="410" width="76" height="14" rx="7" fill="#5A321C" transform="rotate(7 288 417)"/>
+          <path class="llama" d="M232 420c-26-6-30-40-12-66 2 14 10 20 14 12 6-12 4-28 14-42 6 22 26 34 22 62-2 24-18 36-38 34z" fill="#F08A3A"/>
+          <path class="llama b" d="M270 422c-22-2-28-30-14-52 4 12 10 14 12 6 4-10 4-20 12-30 8 18 22 30 18 52-2 16-14 26-28 24z" fill="#FFC15E"/>
+          <path class="llama c" d="M252 424c-14-2-18-20-8-34 2 8 6 9 8 4 3-6 2-12 8-20 6 12 14 20 10 34-2 10-8 17-18 16z" fill="#FFE7A3"/>
+          <circle class="chispa" cx="236" cy="360" r="3" fill="#FFD27A"/>
+          <circle class="chispa" cx="276" cy="370" r="2.5" fill="#FFC15E"/>
+          <circle class="chispa" cx="256" cy="350" r="2" fill="#FFE7A3"/>
+          <circle class="chispa" cx="296" cy="380" r="2.5" fill="#FFD27A"/>
+        </g>
+        <!-- base -->
+        <rect x="36" y="430" width="448" height="22" rx="6" fill="#4B3A31"/>
+        <rect x="52" y="452" width="416" height="96" fill="#3A2C25"/>
+        <path d="M52 484h416M52 516h416M140 452v32M260 452v32M380 452v32M90 484v32M200 484v32M320 484v32M440 484v32M140 516v32M260 516v32M380 516v32" stroke="#2A1F1A" stroke-width="3"/>
+        <!-- pala con pizza -->
+        <g class="flota">
+          <ellipse cx="372" cy="520" rx="92" ry="18" fill="#000" opacity=".35"/>
+          <rect x="438" y="478" width="120" height="20" rx="10" fill="url(#madera)" transform="rotate(-14 438 488)"/>
+          <circle cx="366" cy="492" r="88" fill="url(#madera)"/>
+          <circle cx="366" cy="492" r="74" fill="#E2A65E"/>
+          <circle cx="366" cy="492" r="74" fill="none" stroke="#B9773B" stroke-width="3" stroke-dasharray="2 14"/>
+          <circle cx="366" cy="492" r="62" fill="#C7361F"/>
+          <g fill="#F7E6B5"><circle cx="340" cy="470" r="14"/><circle cx="388" cy="464" r="12"/><circle cx="398" cy="506" r="15"/><circle cx="350" cy="516" r="13"/><circle cx="368" cy="490" r="11"/></g>
+          <g fill="#FFF6DC" opacity=".7"><circle cx="336" cy="466" r="5"/><circle cx="394" cy="502" r="5"/></g>
+          <g fill="#3E6B3A"><ellipse cx="362" cy="458" rx="9" ry="5" transform="rotate(-30 362 458)"/><ellipse cx="404" cy="484" rx="9" ry="5" transform="rotate(40 404 484)"/><ellipse cx="330" cy="496" rx="9" ry="5" transform="rotate(10 330 496)"/><ellipse cx="376" cy="526" rx="9" ry="5" transform="rotate(-50 376 526)"/></g>
+          <g fill="#5C8A4F"><ellipse cx="364" cy="457" rx="4" ry="1.4" transform="rotate(-30 364 457)"/></g>
+        </g>
+        <!-- tomates y albahaca decorativos -->
+        <g class="flota-suave">
+          <circle cx="96" cy="512" r="26" fill="#D23A22"/><circle cx="88" cy="504" r="7" fill="#F46A4E" opacity=".7"/><path d="M96 486l-6 -8m6 8l8 -6m-8 6l0 -10" stroke="#3E6B3A" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="140" cy="532" r="18" fill="#B92E1A"/><circle cx="135" cy="526" r="5" fill="#E9563A" opacity=".7"/>
+        </g>
+      </svg>
+      <div class="tag t1"><small>Fermentación</small><b>48 horas</b></div>
+      <div class="tag t2"><small>Horno a leña</small><b>400 °C</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="cinta" aria-hidden="true">
+  <div class="cinta-pista">
+    <ul><li>Masa madre de 48 horas</li><li>Horno a leña de espino</li><li>Mozzarella fresca</li><li>Tomate San Marzano</li><li>Longaniza artesanal</li><li>Albahaca de huerta</li><li>Delivery y retiro</li></ul>
+    <ul><li>Masa madre de 48 horas</li><li>Horno a leña de espino</li><li>Mozzarella fresca</li><li>Tomate San Marzano</li><li>Longaniza artesanal</li><li>Albahaca de huerta</li><li>Delivery y retiro</li></ul>
+  </div>
+</div>
+
+<section class="seccion oscuro" id="carta">
+  <div class="wrap">
+    <div class="cab">
+      <div class="rv">
+        <span class="eyebrow">La carta</span>
+        <h2>Doce pizzas, <br>cero atajos.</h2>
+      </div>
+      <p class="rv" style="--d:100ms">Elige el tamaño y te mostramos el precio al tiro. Mediana de 32 cm para 2 personas, familiar de 42 cm para 3 o 4.</p>
+    </div>
+
+    <div class="controles rv">
+      <div class="tabs" role="tablist" aria-label="Categorías de pizzas">
+        <button role="tab" id="tab-clasicas" aria-controls="p-clasicas" aria-selected="true">Clásicas</button>
+        <button role="tab" id="tab-casa" aria-controls="p-casa" aria-selected="false" tabindex="-1">De la casa</button>
+        <button role="tab" id="tab-veggie" aria-controls="p-veggie" aria-selected="false" tabindex="-1">Veggie</button>
+      </div>
+      <div class="tamanos" role="group" aria-label="Tamaño">
+        <button type="button" data-t="m" aria-pressed="true">Mediana<span>32 cm</span></button>
+        <button type="button" data-t="f" aria-pressed="false">Familiar<span>42 cm</span></button>
+      </div>
+    </div>
+
+    <div class="grid-carta" role="tabpanel" id="p-clasicas" aria-labelledby="tab-clasicas">
+      <div class="pizza" data-m="8990" data-f="13990" data-tp="marg"><svg aria-hidden="true"></svg><div><h3>Margherita</h3><p>Salsa San Marzano, mozzarella fresca, albahaca y aceite de oliva.</p></div><div class="precio"><small>Mediana</small><strong>$8.990</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="9490" data-f="14490" data-tp="napo"><svg aria-hidden="true"></svg><div><h3>Napolitana</h3><p>Mozzarella, rodajas de tomate, ajo, orégano y aceitunas.</p></div><div class="precio"><small>Mediana</small><strong>$9.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="9990" data-f="14990" data-tp="pep"><svg aria-hidden="true"></svg><div><h3>Pepperoni <span class="etq">Top ventas</span></h3><p>Doble pepperoni que se dora en el horno y mozzarella.</p></div><div class="precio"><small>Mediana</small><strong>$9.990</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="9990" data-f="14990" data-tp="jam"><svg aria-hidden="true"></svg><div><h3>Jamón y champiñón</h3><p>Jamón de pierna, champiñones salteados y mozzarella.</p></div><div class="precio"><small>Mediana</small><strong>$9.990</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+    </div>
+    <div class="grid-carta" role="tabpanel" id="p-casa" aria-labelledby="tab-casa" hidden>
+      <div class="pizza" data-m="11490" data-f="16990" data-tp="calera"><svg aria-hidden="true"></svg><div><h3>Calera <span class="etq">La firma</span></h3><p>Longaniza artesanal, cebolla caramelizada, pimentón asado y merkén.</p></div><div class="precio"><small>Mediana</small><strong>$11.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="11990" data-f="17490" data-tp="quesos"><svg aria-hidden="true"></svg><div><h3>Cuatro quesos</h3><p>Mozzarella, gorgonzola, parmesano y queso de cabra, sin salsa de tomate.</p></div><div class="precio"><small>Mediana</small><strong>$11.990</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="11490" data-f="16990" data-tp="diavola"><svg aria-hidden="true"></svg><div><h3>Diavola</h3><p>Salame picante, ají cacho de cabra y un hilo de miel al salir.</p></div><div class="precio"><small>Mediana</small><strong>$11.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="12490" data-f="17990" data-tp="rucula"><svg aria-hidden="true"></svg><div><h3>Serrano y rúcula</h3><p>Jamón serrano, rúcula fresca y láminas de parmesano.</p></div><div class="precio"><small>Mediana</small><strong>$12.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+    </div>
+    <div class="grid-carta" role="tabpanel" id="p-veggie" aria-labelledby="tab-veggie" hidden>
+      <div class="pizza" data-m="9990" data-f="14990" data-tp="huerta"><svg aria-hidden="true"></svg><div><h3>Huerta</h3><p>Zucchini, berenjena, pimentón asado y tomate cherry.</p></div><div class="precio"><small>Mediana</small><strong>$9.990</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="10490" data-f="15490" data-tp="pesto"><svg aria-hidden="true"></svg><div><h3>Pesto y ricotta</h3><p>Pesto de albahaca de la casa, tomate cherry y ricotta.</p></div><div class="precio"><small>Mediana</small><strong>$10.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="11490" data-f="16990" data-tp="trufa"><svg aria-hidden="true"></svg><div><h3>Champiñón trufado</h3><p>Champiñones, mozzarella y aceite de trufa al final.</p></div><div class="precio"><small>Mediana</small><strong>$11.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+      <div class="pizza" data-m="10490" data-f="15490" data-tp="choclo"><svg aria-hidden="true"></svg><div><h3>Choclo y cabra</h3><p>Choclo, cebolla morada y queso de cabra de Nogales.</p></div><div class="precio"><small>Mediana</small><strong>$10.490</strong><a class="pedir" href="#">Pedir esta →</a></div></div>
+    </div>
+    <p class="nota-carta rv">Masa sin gluten disponible por $2.000 extra (solo mediana). Bebidas desde $1.990.</p>
+  </div>
+</section>
+
+<section class="seccion" id="precios">
+  <div class="wrap">
+    <div class="cab">
+      <div class="rv">
+        <span class="eyebrow">Promos de la semana</span>
+        <h2>Cada día tiene <br>su excusa.</h2>
+      </div>
+      <p class="rv" style="--d:100ms">Las promos valen para delivery y retiro, salvo que diga lo contrario. Te marcamos la de hoy para que no se te pase.</p>
+    </div>
+    <div class="semana">
+      <article class="dia rv" data-dia="1" style="--d:0ms"><span class="hoy-tag">Hoy</span><span class="d">Lunes</span><h3>Margherita al costo</h3><p>Mediana Margherita para partir la semana.</p><span class="p">$6.990</span></article>
+      <article class="dia rv" data-dia="2" style="--d:60ms"><span class="hoy-tag">Hoy</span><span class="d">Martes</span><h3>2x1 en clásicas</h3><p>Dos medianas clásicas. Solo retiro en local.</p><span class="p">$9.990</span></article>
+      <article class="dia rv" data-dia="3" style="--d:120ms"><span class="hoy-tag">Hoy</span><span class="d">Miércoles</span><h3>Familiar + bebida</h3><p>Cualquier familiar de la casa y bebida de 1,5 L.</p><span class="p">$18.990</span></article>
+      <article class="dia rv" data-dia="4" style="--d:180ms"><span class="hoy-tag">Hoy</span><span class="d">Jueves</span><h3>Delivery gratis</h3><p>En pedidos sobre $15.000 dentro de la zona 1 y 2.</p><span class="p">$0 envío</span></article>
+      <article class="dia rv" data-dia="5" style="--d:240ms"><span class="hoy-tag">Hoy</span><span class="d">Viernes</span><h3>Dúo de viernes</h3><p>Una familiar y una mediana, ambas clásicas.</p><span class="p">$21.990</span></article>
+      <article class="dia rv" data-dia="6" style="--d:300ms"><span class="hoy-tag">Hoy</span><span class="d">Sábado</span><h3>Combo amigos</h3><p>Dos familiares a elección y dos bebidas de 1,5 L.</p><span class="p">$32.990</span></article>
+      <article class="dia rv" data-dia="0" style="--d:360ms"><span class="hoy-tag">Hoy</span><span class="d">Domingo</span><h3>Calzone del chef</h3><p>Relleno de ricotta, jamón y champiñón. Almuerzo y once.</p><span class="p">$8.990</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="servicios" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab">
+      <div class="rv">
+        <span class="eyebrow">Delivery y retiro</span>
+        <h2>De nuestro horno <br>a tu mesa.</h2>
+      </div>
+      <p class="rv" style="--d:100ms">Sin apps ni comisiones: nos escribes, confirmamos el total y la pizza entra al horno.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso rv"><span class="num" aria-hidden="true">1</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3v9l7.5 4.5M12 12 4.5 16.5"/><circle cx="9" cy="8" r=".8" fill="currentColor"/><circle cx="15" cy="9" r=".8" fill="currentColor"/><circle cx="12" cy="17" r=".8" fill="currentColor"/></svg></div><h3>Elige tu pizza</h3><p>Revisa la carta y la promo del día. Si tienes dudas de tamaño, te asesoramos.</p><div class="dato">12 sabores · 2 tamaños</div></div>
+      <div class="paso rv" style="--d:100ms"><span class="num" aria-hidden="true">2</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/><path d="M8.5 10.5h7M8.5 13.5h4"/></svg></div><h3>Escríbenos al WhatsApp</h3><p>Te confirmamos total y hora de entrega en menos de 5 minutos. Pagas al recibir o por transferencia.</p><div class="dato">Respuesta en menos de 5 min</div></div>
+      <div class="paso rv" style="--d:200ms"><span class="num" aria-hidden="true">3</span><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="6" cy="17" r="3"/><circle cx="18" cy="17" r="3"/><path d="M9 17h6l-2-7h-3M13 10h3l2 7M5 10h4"/><rect x="2" y="5" width="6" height="5" rx="1"/></svg></div><h3>Delivery o retiro</h3><p>Llega en caja térmica y a temperatura de horno. O pasas a buscarla sin hacer fila.</p><div class="dato">Delivery 35–50 min · Retiro 20 min</div></div>
+    </div>
+    <div class="envios">
+      <div class="envio rv"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="8" fill="currentColor" opacity=".25"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg><div><b>Zona 1 · $1.500</b><span>Centro de La Calera, hasta 3 km</span></div></div>
+      <div class="envio rv" style="--d:80ms"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><circle cx="20" cy="20" r="17" stroke="currentColor" stroke-width="2.2" stroke-dasharray="4 4"/><circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="2.2"/><circle cx="20" cy="20" r="3" fill="currentColor"/></svg><div><b>Zona 2 · $2.500</b><span>Artificio y alrededores, hasta 6 km</span></div></div>
+      <div class="envio rv" style="--d:160ms"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round" aria-hidden="true"><path d="M6 16h28v18H6z"/><path d="M4 10h32v6H4zM20 10v24"/><path d="M20 10c-3-6-10-6-9-1 1 3 9 1 9 1zm0 0c3-6 10-6 9-1-1 3-9 1-9 1z"/></svg><div><b>Retiro · sin costo</b><span>Lista en 20 min en el local</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cifras" aria-label="Forno Calera en números">
+  <div class="wrap">
+    <div class="cifra rv"><strong><span data-to="48">48</span> h</strong><span>de fermentación lenta para una masa liviana</span></div>
+    <div class="cifra rv" style="--d:80ms"><strong><span data-to="400">400</span> °C</strong><span>en el horno a leña de espino</span></div>
+    <div class="cifra rv" style="--d:160ms"><strong><span data-to="14500">14.500</span>+</strong><span>pizzas horneadas el último año</span></div>
+    <div class="cifra rv" style="--d:240ms"><strong><span data-to="98">98</span>%</strong><span>de pedidos entregados a tiempo</span></div>
+  </div>
+</section>
+
+<section class="seccion" id="nosotros">
+  <div class="wrap">
+    <div class="zz">
+      <div class="zz-arte rv">
+        <svg viewBox="0 0 560 440" role="img" aria-label="Ilustración de manos estirando masa sobre una mesa enharinada">
+          <rect width="560" height="440" fill="#F3E7D1"/>
+          <circle cx="470" cy="70" r="120" fill="#EADBBE"/>
+          <rect x="0" y="300" width="560" height="140" fill="#C98A4E"/>
+          <path d="M0 300h560" stroke="#A86A35" stroke-width="6"/>
+          <path d="M0 340h560M0 385h560" stroke="#B57A42" stroke-width="2" opacity=".6"/>
+          <g class="flota-suave">
+            <ellipse cx="280" cy="318" rx="150" ry="34" fill="#000" opacity=".12"/>
+            <ellipse cx="280" cy="300" rx="150" ry="40" fill="#F8EBD0"/>
+            <ellipse cx="280" cy="296" rx="128" ry="30" fill="#FFF6E2"/>
+            <path d="M150 290c20-10 30 4 50-4M330 284c20-8 40 6 60-2" stroke="#EAD7B0" stroke-width="3" fill="none" stroke-linecap="round"/>
+          </g>
+          <!-- manos -->
+          <g>
+            <path d="M120 250c30-10 60 0 78 22 8 10 4 24-8 26l-62 8c-26 2-44-20-36-38 6-10 16-16 28-18z" fill="#E2A781"/>
+            <path d="M150 262c10 8 24 10 36 6M138 274c14 6 30 8 44 4" stroke="#C98663" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <path d="M440 250c-30-10-60 0-78 22-8 10-4 24 8 26l62 8c26 2 44-20 36-38-6-10-16-16-28-18z" fill="#E2A781"/>
+            <path d="M410 262c-10 8-24 10-36 6M422 274c-14 6-30 8-44 4" stroke="#C98663" stroke-width="3" fill="none" stroke-linecap="round"/>
+            <rect x="40" y="226" width="96" height="46" rx="20" fill="#2B2320" transform="rotate(-8 88 249)"/>
+            <rect x="424" y="226" width="96" height="46" rx="20" fill="#2B2320" transform="rotate(8 472 249)"/>
+          </g>
+          <!-- harina -->
+          <g fill="#FFFDF6" opacity=".9"><circle cx="210" cy="350" r="3"/><circle cx="350" cy="356" r="2.5"/><circle cx="300" cy="372" r="2"/><circle cx="420" cy="346" r="3"/><circle cx="160" cy="370" r="2"/><circle cx="250" cy="380" r="2.5"/></g>
+          <!-- bowl y rodillo -->
+          <ellipse cx="470" cy="392" rx="58" ry="12" fill="#000" opacity=".15"/>
+          <path d="M414 352h112c-4 30-26 44-56 44s-52-14-56-44z" fill="#3E6B3A"/>
+          <ellipse cx="470" cy="352" rx="56" ry="12" fill="#55874F"/>
+          <ellipse cx="470" cy="350" rx="40" ry="8" fill="#F8EBD0"/>
+          <rect x="40" y="384" width="170" height="22" rx="11" fill="#E2B37C"/>
+          <rect x="18" y="388" width="30" height="14" rx="7" fill="#B57A42"/><rect x="202" y="388" width="30" height="14" rx="7" fill="#B57A42"/>
+        </svg>
+      </div>
+      <div>
+        <span class="eyebrow rv">Nosotros</span>
+        <h2 class="rv">Una pizzería de barrio con oficio de Nápoles.</h2>
+        <p class="rv">Forno Calera nació en 2019 con un horno de barro construido a mano en el patio de la casa. Hoy seguimos con la misma regla: la masa descansa 48 horas antes de tocar la piedra.</p>
+        <p class="rv">Compramos el tomate, la albahaca y el queso de cabra a productores del valle del Aconcagua, y cambiamos la carta cuando cambia la temporada.</p>
+        <ul class="check rv">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Masa con harina italiana tipo 00 y masa madre propia</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cajas compostables y bolsa térmica en cada delivery</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Si llega fría o tarde, la próxima va por la casa</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscuro" id="resenas">
+  <div class="wrap">
+    <div class="cab">
+      <div class="rv">
+        <span class="eyebrow">Lo que dicen</span>
+        <h2>4,8 de 5 en <span data-to="620">620</span> opiniones.</h2>
+      </div>
+      <div class="carr-ctrl rv">
+        <button type="button" class="prev" aria-label="Reseña anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+        <button type="button" class="next" aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="carrusel rv" aria-roledescription="carrusel" aria-label="Reseñas de clientes">
+      <div class="pista">
+        <div class="resena"><article><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“La masa es otra cosa: liviana, con los bordes inflados y quemaditos. La Calera me tiene de vuelta todos los viernes.”</blockquote><footer><span class="ini" aria-hidden="true">CR</span><div><b>Camila Rojas</b>Pidió la Calera familiar</div></footer></article></div>
+        <div class="resena"><article><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Pedí a las 21:10 y a las 21:45 estaba en la puerta, caliente. Por WhatsApp te contestan al tiro.”</blockquote><footer><span class="ini" aria-hidden="true">JM</span><div><b>Jorge Muñoz</b>Delivery en Artificio</div></footer></article></div>
+        <div class="resena"><article><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“El 2x1 del martes es imperdible. Retiramos con mi pareja y comimos dos pizzas por menos de diez lucas.”</blockquote><footer><span class="ini" aria-hidden="true">FT</span><div><b>Fernanda Tapia</b>Retiro en local</div></footer></article></div>
+        <div class="resena"><article><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Por fin una veggie que no es pura masa con queso. La de pesto y ricotta está brutal.”</blockquote><footer><span class="ini" aria-hidden="true">VS</span><div><b>Valentina Soto</b>Clienta desde 2021</div></footer></article></div>
+        <div class="resena"><article><div class="estrellas" aria-label="4 de 5">★★★★☆</div><blockquote>“Para el cumpleaños de mi hijo pedimos cinco familiares y llegaron todas juntas. Muy ordenados.”</blockquote><footer><span class="ini" aria-hidden="true">IP</span><div><b>Ignacio Pérez</b>Pedido para evento</div></footer></article></div>
+        <div class="resena"><article><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“La diavola con miel suena rara, pero es la mejor pizza que he comido en la zona. Sin exagerar.”</blockquote><footer><span class="ini" aria-hidden="true">PG</span><div><b>Patricio González</b>Pidió la Diavola</div></footer></article></div>
+      </div>
+    </div>
+    <div class="puntos" role="group" aria-label="Elegir reseña"></div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria">
+  <div class="wrap">
+    <div class="cab">
+      <div class="rv">
+        <span class="eyebrow">Galería</span>
+        <h2>Así se ve un <br>viernes en el forno.</h2>
+      </div>
+      <p class="rv" style="--d:100ms">Ilustraciones de nuestro día a día: del amasado de la mañana al último pedido de la noche.</p>
+    </div>
+    <div class="bento">
+      <figure class="b1 rv">
+        <svg viewBox="0 0 600 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="540" fill="#271B16"/>
+          <circle cx="300" cy="300" r="260" fill="#3A2219"/>
+          <ellipse cx="300" cy="440" rx="250" ry="40" fill="#000" opacity=".35"/>
+          <circle cx="300" cy="290" r="200" fill="#C98A4E"/>
+          <circle cx="300" cy="290" r="200" fill="none" stroke="#A86A35" stroke-width="6"/>
+          <circle cx="300" cy="290" r="176" fill="#E2A65E"/>
+          <g fill="#B9773B" opacity=".7"><circle cx="160" cy="250" r="8"/><circle cx="420" cy="200" r="7"/><circle cx="440" cy="360" r="9"/><circle cx="200" cy="400" r="6"/><circle cx="300" cy="120" r="7"/></g>
+          <circle cx="300" cy="290" r="150" fill="#C7361F"/>
+          
+          <g fill="#F7E6B5"><circle cx="240" cy="230" r="30"/><circle cx="360" cy="220" r="26"/><circle cx="380" cy="330" r="32"/><circle cx="250" cy="350" r="28"/><circle cx="310" cy="290" r="22"/></g>
+          <g fill="#8E2416"><circle cx="300" cy="200" r="16"/><circle cx="210" cy="300" r="16"/><circle cx="330" cy="380" r="16"/><circle cx="410" cy="270" r="16"/><circle cx="270" cy="280" r="14"/></g>
+          <g fill="#3E6B3A"><ellipse cx="260" cy="190" rx="18" ry="9" transform="rotate(-30 260 190)"/><ellipse cx="400" cy="380" rx="18" ry="9" transform="rotate(30 400 380)"/><ellipse cx="200" cy="360" rx="18" ry="9" transform="rotate(60 200 360)"/><ellipse cx="350" cy="270" rx="16" ry="8" transform="rotate(-10 350 270)"/></g>
+          
+        </svg>
+        <figcaption>Recién salida del horno</figcaption>
+      </figure>
+      <figure class="rv" style="--d:80ms">
+        <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="260" fill="#8F2414"/>
+          <path d="M40 260v-90a110 110 0 0 1 220 0v90z" fill="#5E1A0E"/>
+          <path d="M70 260v-80a80 80 0 0 1 160 0v80z" fill="#1B1310"/>
+          <ellipse class="brillo" cx="150" cy="240" rx="90" ry="50" fill="#F39A4A" opacity=".7"/>
+          <path class="llama" d="M130 250c-20-4-22-34-8-52 2 10 8 14 10 8 4-10 4-22 12-32 6 18 20 28 16 50-2 18-14 28-30 26z" fill="#FFC15E"/>
+          <path class="llama b" d="M168 252c-14-2-18-22-8-36 2 8 6 9 8 4 3-6 2-12 8-20 6 12 14 20 10 34-2 12-8 19-18 18z" fill="#FFE7A3"/>
+        </svg>
+        <figcaption>Leña de espino</figcaption>
+      </figure>
+      <figure class="rv" style="--d:160ms">
+        <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="260" fill="#F3E7D1"/>
+          <rect y="180" width="300" height="80" fill="#C98A4E"/>
+          <g class="flota-suave">
+            <circle cx="100" cy="150" r="42" fill="#D23A22"/><circle cx="86" cy="136" r="12" fill="#F46A4E" opacity=".6"/>
+            <path d="M100 110l-10-12m10 12 12-8m-12 8v-14" stroke="#3E6B3A" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="170" cy="170" r="26" fill="#B92E1A"/><circle cx="162" cy="162" r="7" fill="#E9563A" opacity=".6"/>
+            <rect x="210" y="86" width="40" height="96" rx="12" fill="#6E8A3A"/><rect x="221" y="66" width="18" height="24" rx="4" fill="#3E4A22"/><rect x="214" y="120" width="32" height="34" rx="4" fill="#F3E7D1"/>
+            <ellipse cx="60" cy="196" rx="26" ry="10" fill="#3E6B3A" transform="rotate(-20 60 196)"/><ellipse cx="200" cy="200" rx="22" ry="9" fill="#55874F" transform="rotate(25 200 200)"/>
+          </g>
+        </svg>
+        <figcaption>Ingredientes del valle</figcaption>
+      </figure>
+      <figure class="b4 rv" style="--d:240ms">
+        <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="260" fill="#3E6B3A"/>
+          <circle cx="520" cy="40" r="140" fill="#477A42"/>
+          <rect y="214" width="600" height="46" fill="#2E5229"/>
+          <g class="flota-suave">
+            <ellipse cx="200" cy="222" rx="130" ry="12" fill="#000" opacity=".2"/>
+            <path d="M80 160h240v56H80z" fill="#E9D8B4"/><path d="M80 160l20-14h200l20 14z" fill="#F5E9CF"/>
+            <path d="M90 116h220v44H90z" fill="#E9D8B4"/><path d="M90 116l18-12h184l18 12z" fill="#F5E9CF"/>
+            <path d="M100 74h200v42H100z" fill="#E9D8B4"/><path d="M100 74l16-12h168l16 12z" fill="#F5E9CF"/>
+            <circle cx="200" cy="96" r="14" fill="#C4351F"/><text x="200" y="101" text-anchor="middle" font-family="Georgia,serif" font-size="13" fill="#fff">FC</text>
+            <path d="M80 188h240M90 138h220" stroke="#C4351F" stroke-width="3"/>
+          </g>
+          <g class="flota">
+            <circle cx="430" cy="196" r="26" fill="#1B1310"/><circle cx="430" cy="196" r="10" fill="#555"/>
+            <circle cx="540" cy="196" r="26" fill="#1B1310"/><circle cx="540" cy="196" r="10" fill="#555"/>
+            <path d="M430 196h40l20-44h30l20 44" stroke="#F3E7D1" stroke-width="8" fill="none" stroke-linejoin="round"/>
+            <rect x="440" y="126" width="64" height="44" rx="6" fill="#C4351F"/><path d="M450 140h44" stroke="#fff" stroke-width="3"/>
+            <path d="M520 152l14-28h16" stroke="#F3E7D1" stroke-width="7" fill="none" stroke-linecap="round"/>
+          </g>
+        </svg>
+        <figcaption>Delivery en caja térmica</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="preguntas" style="padding-top:0">
+  <div class="wrap faq-grid">
+    <div class="rv">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que nos preguntan antes de pedir.</h2>
+    </div>
+    <div class="rv" style="--d:100ms">
+      <details><summary>¿Hasta qué hora hacen delivery?</summary><p>De lunes a jueves recibimos pedidos hasta las 22:45; viernes y sábado, hasta las 00:00. Domingo atendemos de 13:00 a 22:00.</p></details>
+      <details><summary>¿Hasta dónde llegan?</summary><p>Zona 1 cubre el centro de La Calera hasta 3 km ($1.500). Zona 2 llega a Artificio y sectores cercanos hasta 6 km ($2.500). Si estás más lejos, escríbenos y vemos si se puede.</p></details>
+      <details><summary>¿Cómo pago?</summary><p>Efectivo, transferencia o tarjeta de débito y crédito con máquina al recibir. En retiro también aceptamos pago con QR.</p></details>
+      <details><summary>¿Puedo armar una pizza mitad y mitad?</summary><p>Sí, en familiares. Se cobra el valor de la mitad más cara. Solo indícalo en tu mensaje de WhatsApp.</p></details>
+      <details><summary>¿Tienen opciones sin gluten o veganas?</summary><p>Tenemos masa sin gluten en mediana ($2.000 extra) y mozzarella vegetal para cualquier pizza veggie. Se prepara aparte, pero el horno es compartido.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="contacto" style="padding-top:0">
+  <div class="wrap">
+    <div class="cab">
+      <div class="rv">
+        <span class="eyebrow">Contacto</span>
+        <h2>Encuéntranos o <br>te la llevamos.</h2>
+      </div>
+      <p class="rv" style="--d:100ms">Calle de ejemplo 456, La Calera. A pasos de la plaza, con estacionamiento en la calle.</p>
+    </div>
+    <div class="contacto">
+      <div class="mapa rv">
+        <svg viewBox="0 0 600 680" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrado de las zonas de delivery alrededor del local">
+          <rect width="600" height="680" fill="#EFE4CF"/>
+          <path d="M-20 590C100 550 160 630 280 590s220-80 340-40" stroke="#A9C7C9" stroke-width="34" fill="none"/>
+          <path d="M-20 590C100 550 160 630 280 590s220-80 340-40" stroke="#C2DADB" stroke-width="16" fill="none"/>
+          <g stroke="#fff" stroke-width="10" stroke-linecap="round"><path d="M0 120h600M0 320h600M0 470h600M120 0v680M300 0v680M470 0v680M20 0l340 680"/></g>
+          <g stroke="#fff" stroke-width="5"><path d="M0 60h600M0 220h600M0 400h600M210 0v680M390 0v680M540 0v680"/></g>
+          <g fill="#E2D5BB"><rect x="135" y="235" width="60" height="70" rx="4"/><rect x="315" y="135" width="60" height="70" rx="4"/><rect x="400" y="235" width="55" height="70" rx="4"/><rect x="315" y="335" width="60" height="55" rx="4"/><rect x="135" y="410" width="60" height="45" rx="4"/><rect x="400" y="410" width="55" height="45" rx="4"/><rect x="480" y="70" width="50" height="40" rx="4"/><rect x="225" y="70" width="60" height="40" rx="4"/></g>
+          <rect x="222" y="235" width="66" height="70" rx="6" fill="#C9D9B5"/><text x="255" y="275" text-anchor="middle" font-family="Karla,sans-serif" font-size="12" fill="#3E6B3A" font-weight="700">PLAZA</text>
+          <circle cx="300" cy="320" r="230" fill="#C4351F" fill-opacity=".05" stroke="#C4351F" stroke-width="2" stroke-dasharray="8 8"/>
+          <circle cx="300" cy="320" r="120" fill="#C4351F" fill-opacity=".10" stroke="#C4351F" stroke-width="2.5"/>
+          <circle class="pulso" cx="300" cy="320" r="18" fill="#C4351F"/>
+          <circle cx="300" cy="320" r="14" fill="#C4351F" stroke="#fff" stroke-width="4"/>
+          <rect x="236" y="346" width="128" height="30" rx="15" fill="#fff"/>
+          <text x="300" y="366" text-anchor="middle" font-family="Young Serif,Georgia,serif" font-size="15" fill="#211814">Forno Calera</text>
+          <rect x="246" y="186" width="108" height="24" rx="12" fill="#C4351F"/>
+          <text x="300" y="203" text-anchor="middle" font-family="Karla,sans-serif" font-size="12" fill="#fff" font-weight="700">ZONA 1 · 3 km</text>
+          <rect x="246" y="78" width="108" height="24" rx="12" fill="#fff" stroke="#C4351F" stroke-dasharray="4 3"/>
+          <text x="300" y="95" text-anchor="middle" font-family="Karla,sans-serif" font-size="12" fill="#8F2414" font-weight="700">ZONA 2 · 6 km</text>
+          <text x="300" y="640" text-anchor="middle" font-family="Karla,sans-serif" font-size="12" fill="#4E6F70" font-weight="700" letter-spacing="2">RÍO DE EJEMPLO</text>
+        </svg>
+        <div class="leyenda"><div><i style="background:#C4351F"></i>Zona 1 · $1.500</div><div><i style="background:#F0C9BF;border:2px dashed #C4351F"></i>Zona 2 · $2.500</div></div>
+      </div>
+      <div class="form rv" style="--d:100ms">
+        <h3>Escríbenos</h3>
+        <p>Para pedidos, lo más rápido es WhatsApp. Para eventos y cumpleaños, déjanos tus datos.</p>
+        <label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled>
+        <label for="t">Teléfono</label><input id="t" placeholder="+56 9" disabled>
+        <label for="m">Mensaje</label><textarea id="m" placeholder="Fecha, cantidad de personas y sabores" disabled></textarea>
+        <a class="btn btn-primario" href="https://wa.me/56912345678?text=Hola%20Forno%20Calera%2C%20quiero%20cotizar%20pizzas%20para%20un%20evento" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Cotizar por WhatsApp</a>
+        <div class="datos">
+          <div class="dato-c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Dirección</small>Calle de ejemplo 456, La Calera</div></div>
+          <div class="dato-c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horario</small>Lun a Jue 18:30–23:00 · Vie y Sáb 18:30–00:30 · Dom 13:00–22:00</div></div>
+          <div class="dato-c"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg><div><small>WhatsApp y correo</small>+56 9 1234 5678 · pedidos@fornocalera.cl</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final">
+  <div class="wrap">
+    <h2 class="rv">El horno ya está prendido.</h2>
+    <p class="rv" style="--d:80ms">Escríbenos tu pedido y en menos de una hora estás comiendo pizza a la piedra.</p>
+    <a class="btn btn-primario rv" style="--d:160ms" href="https://wa.me/56912345678?text=Hola%20Forno%20Calera%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Pedir por WhatsApp</a>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="wrap">
+    <div><h4>Forno Calera</h4><p>Pizza a la piedra con masa madre y horno a leña en La Calera.</p></div>
+    <div><h4>Visítanos</h4><p>Calle de ejemplo 456, La Calera</p><p>Lun a Jue 18:30–23:00</p><p>Vie y Sáb 18:30–00:30 · Dom 13:00–22:00</p></div>
+    <div><h4>Contacto</h4><p><a href="https://wa.me/56912345678" target="_blank" rel="noopener">+56 9 1234 5678</a></p><p>pedidos@fornocalera.cl</p></div>
+    <div class="legal">© 2026 Forno Calera · Sitio de demostración con datos ficticios · Diseño de OgasDigital.</div>
+  </div>
+</footer>
+
+<div style="position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:#14181F;color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font:500 13px Inter,system-ui,sans-serif;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)"><span><b>Proyecto de demostración</b> · negocio ficticio</span><a href="../#trabajos" style="background:#fff;color:#14181F;text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap">Volver a OgasDigital</a></div>
+<a class="btn btn-primario flotante" href="https://wa.me/56912345678?text=Hola%20Forno%20Calera%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" aria-label="Pedir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span>Pedir por WhatsApp</span></a>
+
+<script>
+(function(){
+  var d=document, root=d.documentElement;
+  root.classList.add('js');
+  var quieto=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var WA='https://wa.me/56912345678?text=';
+  var fmt=function(n){return '$'+n.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.');};
+
+  /* Menú móvil */
+  var btn=d.querySelector('.menu-btn'), menu=d.getElementById('menu');
+  btn.addEventListener('click',function(){
+    var ab=menu.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded',ab);btn.setAttribute('aria-label',ab?'Cerrar menú':'Abrir menú');
+  });
+  menu.addEventListener('click',function(e){if(e.target.tagName==='A'){menu.classList.remove('abierto');btn.setAttribute('aria-expanded','false');}});
+
+  /* Ilustraciones de cada pizza */
+  var estilos={
+    marg:{s:'#C7361F',t:[['#F7E6B5',9,5],['#3E6B3A',5,4,'h']]},
+    napo:{s:'#C7361F',t:[['#F7E6B5',8,4],['#D9442B',7,4],['#2B2320',3.5,5]]},
+    pep:{s:'#C7361F',t:[['#F7E6B5',8,3],['#8E2416',7,7]]},
+    jam:{s:'#C7361F',t:[['#F7E6B5',8,3],['#E9A0A0',7,4,'r'],['#C9B79C',5,5]]},
+    calera:{s:'#C7361F',t:[['#F7E6B5',7,3],['#7A2E17',6,6],['#E3A33A',5,4,'r'],['#8E5BA0',3,4,'h']]},
+    quesos:{s:'#F4DFA8',t:[['#FFF6DC',9,4],['#B8C7A0',5,4],['#E3C46A',6,4]]},
+    diavola:{s:'#C7361F',t:[['#F7E6B5',7,3],['#A3261A',7,6],['#3F8E3A',3,4,'h']]},
+    rucula:{s:'#C7361F',t:[['#F7E6B5',7,3],['#D98C8C',8,4,'r'],['#4E8A3E',6,6,'h']]},
+    huerta:{s:'#C7361F',t:[['#F7E6B5',7,3],['#6E9A3E',6,4],['#5A3C6E',6,3],['#E3A33A',5,4,'r']]},
+    pesto:{s:'#4E7A35',t:[['#FFF6DC',8,4],['#D9442B',5,5]]},
+    trufa:{s:'#F4DFA8',t:[['#FFF6DC',8,3],['#8A6A4E',7,6]]},
+    choclo:{s:'#C7361F',t:[['#F7E6B5',7,3],['#F2CE4A',3.5,10],['#8E5BA0',3,4,'h'],['#FFFDF6',6,3]]}
+  };
+  var rnd=function(seed){return function(){seed=(seed*9301+49297)%233280;return seed/233280;};};
+  d.querySelectorAll('.pizza').forEach(function(p,i){
+    var e=estilos[p.dataset.tp], r=rnd(i*97+13), s='<circle cx="60" cy="60" r="56" fill="#E2A65E"/><circle cx="60" cy="60" r="56" fill="none" stroke="#B9773B" stroke-width="2" stroke-dasharray="2 10"/><circle cx="60" cy="60" r="46" fill="'+e.s+'"/>';
+    e.t.forEach(function(t){for(var k=0;k<t[2];k++){var a=r()*Math.PI*2, dd=Math.sqrt(r())*36, x=(60+Math.cos(a)*dd).toFixed(1), y=(60+Math.sin(a)*dd).toFixed(1);
+      if(t[3]==='h'){s+='<ellipse cx="'+x+'" cy="'+y+'" rx="'+t[1]+'" ry="'+(t[1]/2)+'" fill="'+t[0]+'" transform="rotate('+Math.round(r()*180)+' '+x+' '+y+')"/>';}
+      else if(t[3]==='r'){s+='<rect x="'+(x-t[1])+'" y="'+(y-t[1]/2)+'" width="'+t[1]*2+'" height="'+t[1]+'" rx="2" fill="'+t[0]+'" transform="rotate('+Math.round(r()*180)+' '+x+' '+y+')"/>';}
+      else{s+='<circle cx="'+x+'" cy="'+y+'" r="'+t[1]+'" fill="'+t[0]+'"/>';}}});
+    var svg=p.querySelector('svg');svg.setAttribute('viewBox','0 0 120 120');svg.innerHTML=s;
+  });
+
+  /* Tamaño y precios */
+  var tam='m';
+  function pintar(){
+    d.querySelectorAll('.pizza').forEach(function(p){
+      var nombre=p.querySelector('h3').firstChild.textContent.trim(), t=tam==='m'?'mediana':'familiar', v=+p.dataset[tam];
+      p.querySelector('.precio strong').textContent=fmt(v);
+      p.querySelector('.precio small').textContent=tam==='m'?'Mediana':'Familiar';
+      var a=p.querySelector('.pedir');a.href=WA+encodeURIComponent('Hola Forno Calera, quiero pedir una pizza '+nombre+' '+t+' ('+fmt(v)+').');a.target='_blank';a.rel='noopener';
+      a.setAttribute('aria-label','Pedir '+nombre+' '+t+' por WhatsApp');
+    });
+  }
+  d.querySelectorAll('.tamanos button').forEach(function(b){b.addEventListener('click',function(){
+    tam=b.dataset.t;d.querySelectorAll('.tamanos button').forEach(function(x){x.setAttribute('aria-pressed',x===b);});pintar();});});
+  pintar();
+
+  /* Pestañas */
+  var tabs=[].slice.call(d.querySelectorAll('[role="tab"]'));
+  function activar(t){tabs.forEach(function(x){var on=x===t;x.setAttribute('aria-selected',on);x.tabIndex=on?0:-1;d.getElementById(x.getAttribute('aria-controls')).hidden=!on;});}
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){activar(t);});
+    t.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?1:e.key==='ArrowLeft'?-1:0;if(n){var s=tabs[(i+n+tabs.length)%tabs.length];activar(s);s.focus();}});
+  });
+
+  /* Promo de hoy */
+  var hoy=new Date().getDay(), dia=d.querySelector('.dia[data-dia="'+hoy+'"]');
+  if(dia){dia.classList.add('hoy');d.getElementById('promo-barra').textContent=dia.querySelector('h3').textContent+' a '+dia.querySelector('.p').textContent;}
+
+  /* Contadores */
+  function contar(el){
+    var fin=+el.dataset.to;if(quieto){el.textContent=fin.toLocaleString('es-CL');return;}
+    var t0=null,dur=1400;
+    function paso(t){if(!t0)t0=t;var k=Math.min((t-t0)/dur,1),e=1-Math.pow(1-k,3);el.textContent=Math.round(fin*e).toLocaleString('es-CL');if(k<1)requestAnimationFrame(paso);}
+    el.textContent='0';requestAnimationFrame(paso);
+  }
+
+  /* Aparición al hacer scroll */
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){en.target.classList.add('on');en.target.querySelectorAll('[data-to]').forEach(contar);io.unobserve(en.target);}});},{threshold:.15,rootMargin:'0px 0px -40px 0px'});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el);});
+  } else {d.querySelectorAll('.rv').forEach(function(el){el.classList.add('on');});}
+
+  /* Carrusel de reseñas */
+  var pista=d.querySelector('.pista'), items=pista.children, puntos=d.querySelector('.puntos'), idx=0, timer;
+  function porVista(){return window.innerWidth<=900?1:window.innerWidth<=1060?2:3;}
+  function maxIdx(){return items.length-porVista();}
+  function ir(i){idx=(i+maxIdx()+1)%(maxIdx()+1);pista.style.transform='translateX(-'+(idx*100/porVista())+'%)';
+    [].forEach.call(puntos.children,function(b,k){b.setAttribute('aria-current',k===idx);});}
+  function armarPuntos(){puntos.innerHTML='';for(var k=0;k<=maxIdx();k++){var b=d.createElement('button');b.type='button';b.setAttribute('aria-label','Ir a la reseña '+(k+1));(function(k){b.addEventListener('click',function(){ir(k);reiniciar();});})(k);puntos.appendChild(b);}ir(Math.min(idx,maxIdx()));}
+  function reiniciar(){clearInterval(timer);if(!quieto)timer=setInterval(function(){ir(idx+1);},6000);}
+  d.querySelector('.prev').addEventListener('click',function(){ir(idx-1);reiniciar();});
+  d.querySelector('.next').addEventListener('click',function(){ir(idx+1);reiniciar();});
+  var car=d.querySelector('.carrusel');
+  car.addEventListener('mouseenter',function(){clearInterval(timer);});car.addEventListener('mouseleave',reiniciar);
+  car.addEventListener('focusin',function(){clearInterval(timer);});
+  window.addEventListener('resize',armarPuntos);
+  armarPuntos();reiniciar();
+})();
+</script>
+</body>
+</html>

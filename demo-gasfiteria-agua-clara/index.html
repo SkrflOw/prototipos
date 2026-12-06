@@ -1,0 +1,1047 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gasfitería Agua Clara · Gasfíter y calefont en La Calera</title>
+<meta name="description" content="Gasfitería Agua Clara: filtraciones, destapes, calefont e instalaciones de gas certificadas en La Calera. Tarifas claras y 90 días de garantía.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#0A6CDB; --acento-osc:#073B6E; --agua:#5CC8E0; --agua-claro:#D9F1F8; --llama:#F26B3A;
+  --fondo:#F3F8FB; --tinta:#0A2540; --suave:#4A6077; --borde:rgba(10,37,64,.11); --blanco:#fff;
+  --titulo:'Bricolage Grotesque',system-ui,sans-serif; --radio:24px;
+  --ease:cubic-bezier(.22,.8,.26,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:'Nunito Sans',system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;font-size:16.5px}
+a{color:inherit}
+svg{display:block;max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);letter-spacing:-.03em;margin:0;font-weight:800}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px;border-radius:8px}
+.eyebrow{display:inline-block;font:700 13px/1 'Nunito Sans',sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin-bottom:16px;padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--borde)}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font:700 16px/1.2 'Nunito Sans',sans-serif;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s}
+.btn:hover{transform:translateY(-2px)}
+.btn-primario{background:var(--acento);color:#fff;box-shadow:0 12px 28px -12px rgba(10,108,219,.75)}
+.btn-primario:hover{background:var(--acento-osc);box-shadow:0 18px 34px -14px rgba(10,108,219,.8)}
+.btn-borde{border-color:rgba(10,37,64,.22);background:#fff}
+.btn-borde:hover{border-color:var(--tinta)}
+.btn-chico{padding:11px 20px;font-size:14.5px}
+
+/* Barra superior y navegación */
+.barra-sup{background:var(--tinta);color:rgba(255,255,255,.85);font-size:13.5px}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:38px;align-items:center;overflow:hidden;white-space:nowrap}
+.barra-sup b{color:#fff}
+nav{position:sticky;top:0;z-index:40;background:rgba(243,248,251,.94);border-bottom:1px solid var(--borde)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:42px;height:42px}
+.logo span{font:800 1.25rem var(--titulo);white-space:nowrap;letter-spacing:-.03em}
+.menu{display:flex;gap:6px;font-size:15px;font-weight:600}
+.menu a{text-decoration:none;color:var(--suave);padding:8px 14px;border-radius:999px;transition:background-color .2s,color .2s}
+.menu a:hover{background:#fff;color:var(--tinta)}
+.nav-der{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;width:46px;height:46px;border-radius:50%;border:1px solid var(--borde);background:#fff;color:var(--tinta);cursor:pointer;place-items:center}
+.menu-btn svg{width:22px;height:22px}
+
+/* Portada tipográfica */
+.hero{position:relative;overflow:hidden;padding:76px 0 0;text-align:center;background:radial-gradient(80% 60% at 50% 0%,#fff 0%,var(--fondo) 70%)}
+.hero .wrap{position:relative;z-index:2}
+.pildora{display:inline-flex;align-items:center;gap:10px;background:#fff;border:1px solid var(--borde);padding:8px 16px 8px 8px;border-radius:999px;font-size:14px;font-weight:600;box-shadow:0 8px 20px -14px rgba(10,37,64,.4)}
+.pildora i{font-style:normal;background:#E3F6EA;color:#14693A;font-weight:700;padding:4px 10px;border-radius:999px;font-size:12.5px}
+h1{font-size:clamp(3rem,9.2vw,8.4rem);line-height:.9;letter-spacing:-.055em;margin:28px auto 0;max-width:12ch}
+h1 .l2{display:block;color:var(--acento)}
+h1 .gota-txt{display:inline-block;width:.62em;height:.8em;vertical-align:-.04em;margin-left:.04em}
+.bajada{font-size:clamp(1.08rem,1.6vw,1.3rem);color:var(--suave);max-width:36em;margin:28px auto 36px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.mini-datos{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:28px;font-size:14.5px;color:var(--suave);font-weight:600}
+.mini-datos span{display:inline-flex;align-items:center;gap:8px}
+.mini-datos svg{width:18px;height:18px;color:#14A06A}
+.grifo{position:absolute;right:max(24px,calc(50% - 640px));top:0;width:190px;z-index:1}
+.grifo-izq{position:absolute;left:max(10px,calc(50% - 660px));top:120px;width:170px;z-index:1;animation:flota 7s ease-in-out infinite}
+.panorama{position:relative;margin-top:56px}
+.panorama svg{width:100%;height:auto}
+@keyframes flota{50%{transform:translateY(-12px)}}
+
+/* Animaciones del dibujo */
+.gota{animation:cae 2.4s cubic-bezier(.5,0,.9,.6) infinite;transform-box:fill-box}
+.gota.d2{animation-delay:-.8s}.gota.d3{animation-delay:-1.6s}
+@keyframes cae{0%{transform:translateY(0) scale(.4);opacity:0}12%{transform:translateY(0) scale(1);opacity:1}80%{opacity:1}100%{transform:translateY(150px) scale(1);opacity:0}}
+.onda{transform-box:fill-box;transform-origin:center;animation:onda 2.4s ease-out infinite}
+.onda.b{animation-delay:-1.2s}
+@keyframes onda{0%{transform:scale(.2);opacity:.9}100%{transform:scale(1.6);opacity:0}}
+.ola{animation:ola 14s linear infinite}
+.ola.lenta{animation-duration:22s;animation-direction:reverse}
+@keyframes ola{to{transform:translateX(-50%)}}
+.fluye{animation:fluye 1.1s linear infinite}
+@keyframes fluye{to{transform:translateX(28px)}}
+.llama{transform-box:fill-box;transform-origin:50% 100%;animation:llama 1.6s ease-in-out infinite}
+.llama.b{animation-delay:-.5s;animation-duration:1.3s}
+@keyframes llama{0%,100%{transform:scaleY(1) scaleX(1)}50%{transform:scaleY(1.18) scaleX(.92)}}
+.vapor{animation:vapor 4s ease-out infinite;transform-box:fill-box}
+.vapor.b{animation-delay:-2s}
+@keyframes vapor{0%{transform:translateY(10px);opacity:0}30%{opacity:.7}100%{transform:translateY(-36px);opacity:0}}
+.burbuja{animation:sube 5s ease-in infinite;transform-box:fill-box}
+.burbuja.b{animation-delay:-1.7s}.burbuja.c{animation-delay:-3.3s}
+@keyframes sube{0%{transform:translateY(0);opacity:0}20%{opacity:.9}100%{transform:translateY(-90px);opacity:0}}
+.gira{transform-box:fill-box;transform-origin:center;animation:gira 40s linear infinite}
+@keyframes gira{to{transform:rotate(360deg)}}
+.aguja{transform-box:view-box;animation:aguja 3.5s ease-in-out infinite}
+@keyframes aguja{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(14deg)}}
+
+/* Franja de cifras */
+.cifras{background:var(--tinta);color:#fff;position:relative}
+.cifras .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.cifra{padding:44px 28px;border-left:1px solid rgba(255,255,255,.1)}
+.cifra:first-child{border-left:0;padding-left:0}
+.cifra strong{display:block;font:800 clamp(2.3rem,4vw,3.4rem)/1 var(--titulo);letter-spacing:-.05em}
+.cifra strong em{font-style:normal;color:var(--agua)}
+.cifra>span{display:block;margin-top:10px;color:rgba(255,255,255,.72);font-size:15px}
+
+/* Secciones */
+.seccion{padding:112px 0}
+.blanca{background:var(--blanco)}
+.cabecera{max-width:720px;margin:0 auto 64px;text-align:center}
+.cabecera.izq{margin-left:0;text-align:left}
+h2{font-size:clamp(2.2rem,4.6vw,3.9rem);line-height:1;letter-spacing:-.045em}
+h2 span{color:var(--acento)}
+.cabecera p{color:var(--suave);font-size:1.12rem;margin:18px 0 0}
+
+/* Servicios en zigzag */
+.servicio{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:center}
+.servicio+.servicio{margin-top:104px}
+.servicio:nth-child(even) .arte{order:2}
+.arte{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:5/4;transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+.arte:hover{transform:translateY(-6px) rotate(-.4deg);box-shadow:0 40px 60px -40px rgba(10,37,64,.55)}
+.arte svg{width:100%;height:100%}
+.servicio .num{font:800 1rem var(--titulo);color:var(--acento);display:flex;align-items:center;gap:12px;margin-bottom:14px}
+.servicio .num:after{content:"";height:2px;width:48px;background:currentColor;opacity:.35}
+.servicio h3{font-size:clamp(1.8rem,3vw,2.6rem);line-height:1.05;letter-spacing:-.04em}
+.servicio p{color:var(--suave);font-size:1.08rem;margin:16px 0 22px}
+.puntos{list-style:none;margin:0 0 28px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:10px 18px}
+.puntos li{display:flex;gap:10px;font-weight:600;font-size:15px}
+.puntos svg{flex:none;width:20px;height:20px;color:var(--acento);margin-top:2px}
+.desde{display:inline-flex;align-items:baseline;gap:8px;background:#fff;border:1px solid var(--borde);border-radius:14px;padding:12px 18px;font-size:14px;color:var(--suave)}
+.desde b{font:800 1.4rem var(--titulo);color:var(--tinta);letter-spacing:-.03em}
+
+/* Tarifas con pestañas */
+.tarifas{display:grid;grid-template-columns:.85fr 1.15fr;gap:40px;align-items:start}
+.tarifas>*{min-width:0}
+.visita-card{position:sticky;top:110px;background:linear-gradient(160deg,var(--acento) 0%,var(--acento-osc) 100%);color:#fff;border-radius:32px;padding:40px;overflow:hidden}
+.visita-card .bg{position:absolute;right:-40px;bottom:-30px;width:240px;opacity:.18}
+.visita-card small{font-weight:700;letter-spacing:.12em;text-transform:uppercase;font-size:12.5px;opacity:.85}
+.visita-card .precio{font:800 clamp(3.2rem,6vw,4.6rem)/1 var(--titulo);letter-spacing:-.05em;margin:14px 0 6px}
+.visita-card p{margin:0 0 24px;opacity:.9;max-width:24em;position:relative}
+.visita-card ul{list-style:none;margin:0 0 30px;padding:0;position:relative}
+.visita-card li{display:flex;gap:10px;padding:10px 0;border-top:1px solid rgba(255,255,255,.18);font-weight:600}
+.visita-card li span{margin-left:auto;font-weight:800}
+.visita-card .btn{background:#fff;color:var(--acento-osc);position:relative}
+.pestanas{display:flex;gap:6px;background:#fff;border:1px solid var(--borde);border-radius:999px;padding:6px;margin-bottom:22px;overflow-x:auto;scrollbar-width:none}
+.pestanas::-webkit-scrollbar{display:none}
+.pestanas button{flex:1;white-space:nowrap;border:0;background:transparent;font:700 15px 'Nunito Sans',sans-serif;color:var(--suave);padding:12px 18px;border-radius:999px;cursor:pointer;transition:background-color .25s,color .25s}
+.pestanas button:hover{color:var(--tinta)}
+.pestanas button[aria-selected=true]{background:var(--tinta);color:#fff}
+.panel{background:#fff;border:1px solid var(--borde);border-radius:28px;padding:10px 32px}
+.panel[hidden]{display:none}
+.panel.entra{animation:entra .45s var(--ease)}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}}
+.linea{display:grid;grid-template-columns:1fr auto;gap:6px 20px;align-items:baseline;padding:20px 0;border-bottom:1px dashed var(--borde)}
+.linea:last-child{border-bottom:0}
+.linea b{font:700 1.12rem var(--titulo);letter-spacing:-.02em}
+.linea span{font:800 1.25rem var(--titulo);letter-spacing:-.03em;white-space:nowrap}
+.linea small{grid-column:1/-1;color:var(--suave);font-size:14.5px}
+.nota-tarifa{margin:18px 4px 0;color:var(--suave);font-size:14px}
+
+/* Cómo funciona */
+.pasos{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;list-style:none;margin:0;padding:0}
+.caneria{position:absolute;left:12%;right:12%;top:46px;height:14px;border-radius:999px;background:var(--agua-claro);overflow:hidden}
+.caneria svg{position:absolute;left:0;top:0;width:200%;height:14px}
+.paso{position:relative;text-align:center;padding:0 8px}
+.paso .icono{position:relative;width:106px;height:106px;margin:0 auto 26px;border-radius:50%;background:#fff;border:1px solid var(--borde);display:grid;place-items:center;box-shadow:0 18px 30px -22px rgba(10,37,64,.5);transition:transform .35s var(--ease)}
+.paso:hover .icono{transform:translateY(-6px) scale(1.04)}
+.paso .icono svg{width:52px;height:52px}
+.paso .icono i{position:absolute;top:-4px;right:-4px;width:34px;height:34px;border-radius:50%;background:var(--acento);color:#fff;font:800 14px/34px var(--titulo);font-style:normal;text-align:center}
+.paso h3{font-size:1.35rem;letter-spacing:-.03em}
+.paso p{color:var(--suave);margin:10px 0 0;font-size:15.5px}
+.paso .t{display:inline-block;margin-top:14px;font-size:13px;font-weight:700;color:var(--acento-osc);background:var(--agua-claro);padding:5px 12px;border-radius:999px}
+
+/* Garantía */
+.garantia{position:relative;background:var(--tinta);color:#fff;border-radius:40px;padding:72px;display:grid;grid-template-columns:auto 1fr;gap:72px;align-items:center;overflow:hidden}
+.garantia:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 80% at 0% 50%,rgba(92,200,224,.22),transparent 70%)}
+.garantia>*{position:relative}
+.sello{width:290px;height:290px}
+.garantia h2{font-size:clamp(2rem,4vw,3.4rem)}
+.garantia h2 span{color:var(--agua)}
+.garantia>div>p{color:rgba(255,255,255,.78);font-size:1.1rem;margin:18px 0 28px;max-width:34em}
+.cubre{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.cubre div{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:20px;padding:22px 24px;transition:transform .3s var(--ease),background-color .3s}
+.cubre div:hover{transform:translateY(-4px);background:rgba(255,255,255,.09)}
+.cubre h3{font-size:1.1rem;margin-bottom:10px;display:flex;align-items:center;gap:10px;letter-spacing:-.02em}
+.cubre h3 svg{width:22px;height:22px}
+.cubre ul{margin:0;padding-left:18px;color:rgba(255,255,255,.78);font-size:15px}
+.cubre li{margin:4px 0}
+
+/* Nosotros */
+.nosotros{display:grid;grid-template-columns:1.1fr .9fr;gap:72px;align-items:center}
+.nosotros p{color:var(--suave);font-size:1.1rem}
+.firma{display:flex;align-items:center;gap:16px;margin-top:30px}
+.firma i{width:58px;height:58px;border-radius:50%;background:var(--agua-claro);color:var(--acento-osc);display:grid;place-items:center;font:800 1.2rem var(--titulo);font-style:normal}
+.firma small{display:block;color:var(--suave)}
+.firma b{font:800 1.15rem var(--titulo);letter-spacing:-.02em}
+.retrato{position:relative;border-radius:32px;overflow:hidden;aspect-ratio:4/4.4;background:var(--agua-claro)}
+.retrato svg{width:100%;height:100%}
+.insignia{position:absolute;left:-20px;bottom:36px;background:#fff;border-radius:18px;padding:14px 18px;box-shadow:0 24px 40px -24px rgba(10,37,64,.55);display:flex;gap:12px;align-items:center;font-size:14px;animation:flota 6s ease-in-out infinite}
+.insignia strong{display:block;font:800 1.5rem/1 var(--titulo);letter-spacing:-.03em;color:var(--acento)}
+.arte-nos{position:relative}
+
+/* Galería */
+.galeria{columns:3;column-gap:18px}
+.galeria figure{break-inside:avoid;margin:0 0 18px;position:relative;border-radius:26px;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.galeria figure:hover{transform:translateY(-6px);box-shadow:0 30px 50px -32px rgba(10,37,64,.6)}
+.galeria svg{width:100%;height:auto;transition:transform .7s var(--ease)}
+.galeria figure:hover svg{transform:scale(1.04)}
+.galeria figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.95);padding:8px 14px;border-radius:999px;font-weight:700;font-size:14px}
+
+/* Reseñas en marquesina */
+.resenas{overflow:hidden;padding:112px 0}
+.fila-res{display:flex;width:max-content;gap:18px;animation:marquee 60s linear infinite;padding:6px 0}
+.fila-res+.fila-res{margin-top:18px;animation-direction:reverse;animation-duration:70s}
+.resenas:hover .fila-res,.resenas:focus-within .fila-res{animation-play-state:paused}
+@keyframes marquee{to{transform:translateX(calc(-50% - 9px))}}
+.resena{width:380px;flex:none;background:#fff;border:1px solid var(--borde);border-radius:24px;padding:26px;transition:transform .3s var(--ease),box-shadow .3s var(--ease)}
+.resena:hover{transform:translateY(-4px);box-shadow:0 22px 40px -28px rgba(10,37,64,.5)}
+.resena p{margin:12px 0 18px;font-size:16px;line-height:1.55}
+.estrellas{color:#E39B0B;letter-spacing:2px;font-size:15px}
+.autor{display:flex;align-items:center;gap:12px;font-weight:700;font-size:14.5px}
+.autor i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;font:800 14px var(--titulo);font-style:normal;color:#fff;background:var(--acento)}
+.autor small{display:block;font-weight:400;color:var(--suave);font-size:13px}
+.resumen{display:flex;justify-content:center;align-items:center;gap:16px;margin-top:-28px;margin-bottom:44px;font-weight:600;color:var(--suave)}
+.resumen strong{font:800 2.6rem/1 var(--titulo);color:var(--tinta);letter-spacing:-.04em}
+
+/* Preguntas */
+.faq{display:grid;grid-template-columns:1fr 1fr;gap:16px;align-items:start}
+details{background:#fff;border:1px solid var(--borde);border-radius:20px;padding:22px 24px;transition:box-shadow .3s var(--ease)}
+details:hover{box-shadow:0 16px 30px -24px rgba(10,37,64,.5)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font:700 1.12rem var(--titulo);letter-spacing:-.02em}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--agua-claro) url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23073B6E' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s var(--ease)}
+details[open] summary:after{transform:rotate(180deg)}
+details p{margin:12px 0 0;color:var(--suave)}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:1.1fr .9fr;gap:24px}
+.mapa{position:relative;border-radius:32px;overflow:hidden;background:#E6EEF3;min-height:420px}
+.mapa>svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{transform-box:fill-box;transform-origin:50% 100%;animation:pin 2.6s var(--ease) infinite}
+@keyframes pin{0%,60%,100%{transform:translateY(0)}30%{transform:translateY(-14px)}}
+.datos-mapa{position:absolute;left:20px;right:20px;bottom:20px;background:#fff;border-radius:22px;padding:22px 24px;display:grid;grid-template-columns:1fr 1fr;gap:14px 24px;box-shadow:0 24px 40px -28px rgba(10,37,64,.6)}
+.dato{display:flex;gap:12px;font-size:15px;line-height:1.4}
+.dato svg{flex:none;width:20px;height:20px;color:var(--acento);margin-top:1px}
+.dato small{display:block;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.dato a{text-decoration:none}
+.form{background:#fff;border:1px solid var(--borde);border-radius:32px;padding:40px}
+.form h3{font-size:1.7rem;letter-spacing:-.035em}
+.form>p{color:var(--suave);margin:6px 0 8px;font-size:15px}
+.form label{display:block;font-size:13.5px;font-weight:700;margin:16px 0 6px}
+.form input,.form textarea{width:100%;font:inherit;padding:13px 16px;border:1px solid var(--borde);border-radius:14px;background:var(--fondo);color:var(--suave)}
+.form textarea{min-height:100px;resize:none}
+.form .btn{width:100%;margin-top:20px}
+.form .btn[disabled]{opacity:.7;cursor:not-allowed;transform:none}
+
+/* Pie */
+footer{background:var(--tinta);color:rgba(255,255,255,.72);padding:64px 0 120px;font-size:14.5px;position:relative}
+footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font:800 1.1rem var(--titulo);margin:0 0 12px;letter-spacing:-.02em}
+footer p{margin:0 0 6px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:24px;margin-top:12px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;background:#128C4A;color:#fff;box-shadow:0 14px 30px -10px rgba(18,140,74,.7)}
+.flotante:hover{background:#0E703B}
+
+/* Aparición al hacer scroll */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--d,0) * 100ms)}
+.js .rv.vis{opacity:1;transform:none}
+
+@media (max-width:1100px){
+  .grifo{width:140px}
+  .grifo-izq{display:none}
+}
+@media (max-width:900px){
+  .menu-btn{display:grid}
+  .menu{display:none;position:absolute;left:0;right:0;top:76px;background:var(--fondo);flex-direction:column;gap:0;padding:8px 24px 20px;border-bottom:1px solid var(--borde)}
+  .menu.abierto{display:flex}
+  .menu a{padding:14px 4px;border-radius:0;border-bottom:1px solid var(--borde);font-size:16px}
+  .nav-der .btn{display:none}
+  .barra-sup .ocultar{display:none}
+  .grifo{display:none}
+  .hero{padding-top:48px}
+  .seccion,.resenas{padding:80px 0}
+  .cifras .wrap{grid-template-columns:1fr 1fr}
+  .cifra{padding:30px 20px;border-left:0;border-top:1px solid rgba(255,255,255,.1)}
+  .cifra:nth-child(odd){padding-left:0}
+  .cifra:nth-child(-n+2){border-top:0}
+  .cifra:nth-child(even){border-left:1px solid rgba(255,255,255,.1)}
+  .servicio,.tarifas,.nosotros,.contacto,.garantia{grid-template-columns:1fr;gap:36px}
+  .servicio:nth-child(even) .arte{order:0}
+  .servicio+.servicio{margin-top:72px}
+  .visita-card{position:relative;top:0}
+  .pasos{grid-template-columns:1fr 1fr;gap:40px 20px}
+  .caneria{display:none}
+  .garantia{padding:40px 28px;border-radius:32px;justify-items:center}
+  .sello{width:220px;height:220px}
+  .galeria{columns:2}
+  .faq{grid-template-columns:1fr}
+  .insignia{left:12px}
+  footer .wrap{grid-template-columns:1fr}
+  .flotante span{display:none}
+  .flotante{padding:15px}
+}
+@media (max-width:560px){
+  .puntos{grid-template-columns:1fr}
+  .panel{padding:4px 20px}
+  .pestanas button{padding:10px 14px;font-size:14px}
+  .cubre{grid-template-columns:1fr}
+  .datos-mapa{grid-template-columns:1fr;left:12px;right:12px;bottom:12px;padding:18px}
+  .mapa{min-height:560px}
+  .form{padding:28px}
+  .visita-card{padding:30px}
+  .resena{width:300px}
+  .galeria{column-gap:12px}
+  .galeria figure{margin-bottom:12px;border-radius:20px}
+  .galeria figcaption{left:8px;bottom:8px;font-size:12px;padding:6px 10px}
+  .pasos{grid-template-columns:1fr;gap:28px}
+  .paso{display:grid;grid-template-columns:76px 1fr;gap:2px 18px;text-align:left;padding:0}
+  .paso .icono{width:76px;height:76px;margin:0;grid-row:span 3}
+  .paso .icono svg{width:36px;height:36px}
+  .paso .icono i{width:26px;height:26px;font-size:12px;line-height:26px}
+  .paso p{margin-top:4px}
+  .paso .t{justify-self:start;margin-top:8px}
+  .panorama svg{height:190px}
+  h2 br{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .gota,.onda,.vapor,.burbuja{opacity:0}
+  .fila-res{flex-wrap:wrap;width:auto;justify-content:center;padding:0 24px}
+  .fila-res [aria-hidden]{display:none}
+  .fila-res+.fila-res{display:none}
+}
+</style>
+</head>
+<body>
+<script>document.documentElement.classList.add('js')</script>
+
+<div class="barra-sup"><div class="wrap"><span><b>Atendemos hoy</b> en La Calera, Artificio, El Melón e Hijuelas</span><span class="ocultar">Lun a Sáb 8:00–20:00 · Urgencias de agua y gas todos los días</span></div></div>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Gasfitería Agua Clara, inicio">
+      <svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="13" fill="#0A6CDB"/><path d="M21 8c5 6.5 8.5 11.3 8.5 15.5a8.5 8.5 0 0 1-17 0C12.5 19.3 16 14.5 21 8z" fill="#fff"/><path d="M17 24.5a4 4 0 0 0 4 4" stroke="#5CC8E0" stroke-width="2.4" fill="none" stroke-linecap="round"/></svg>
+      <span>Agua Clara</span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Tarifas</a>
+      <a href="#visita">Cómo funciona</a>
+      <a href="#garantia">Garantía</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-der">
+      <a class="btn btn-primario btn-chico" href="https://wa.me/56912345678?text=Hola%20Agua%20Clara%2C%20necesito%20un%20gasf%C3%ADter" target="_blank" rel="noopener">Pedir visita</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <!-- llave que gotea -->
+  <svg class="grifo" viewBox="0 0 190 330" aria-hidden="true">
+    <rect x="120" y="0" width="22" height="70" fill="#B8C8D6"/><rect x="120" y="0" width="7" height="70" fill="#D7E2EC"/>
+    <rect x="100" y="64" width="62" height="26" rx="10" fill="#8FA5B9"/>
+    <path d="M40 80 H120 V112 H62 a10 10 0 0 0 -10 10 V132 H28 V108 a28 28 0 0 1 12 -28Z" fill="#C9D7E3"/>
+    <path d="M40 80 H120 V90 H48 a20 20 0 0 0 -16 16 V112 H28 V108 a28 28 0 0 1 12 -28Z" fill="#E6EEF5"/>
+    <rect x="24" y="128" width="32" height="12" rx="4" fill="#8FA5B9"/>
+    <rect x="118" y="40" width="26" height="12" rx="6" fill="#0A6CDB"/>
+    <path class="gota" d="M40 146 c5 7 8 11 8 15 a8 8 0 0 1 -16 0 c0 -4 3 -8 8 -15z" fill="#5CC8E0"/>
+    <path class="gota d2" d="M40 146 c5 7 8 11 8 15 a8 8 0 0 1 -16 0 c0 -4 3 -8 8 -15z" fill="#5CC8E0"/>
+    <path class="gota d3" d="M40 146 c5 7 8 11 8 15 a8 8 0 0 1 -16 0 c0 -4 3 -8 8 -15z" fill="#5CC8E0"/>
+    <ellipse class="onda" cx="40" cy="316" rx="34" ry="8" fill="none" stroke="#5CC8E0" stroke-width="2.5"/>
+    <ellipse class="onda b" cx="40" cy="316" rx="34" ry="8" fill="none" stroke="#5CC8E0" stroke-width="2.5"/>
+  </svg>
+  <!-- llave de gasfíter flotando -->
+  <svg class="grifo-izq" viewBox="0 0 170 170" aria-hidden="true">
+    <circle cx="85" cy="85" r="78" fill="#fff" stroke="rgba(10,37,64,.08)"/>
+    <g transform="rotate(-38 85 85)">
+      <rect x="76" y="40" width="18" height="96" rx="7" fill="#0A2540"/>
+      <path d="M62 22 h46 v16 h-12 v8 h-22 v-8 h-12z" fill="#8FA5B9"/>
+      <rect x="66" y="46" width="38" height="12" rx="4" fill="#C9D7E3"/>
+      <rect x="80" y="70" width="10" height="56" rx="5" fill="#0A6CDB"/>
+    </g>
+  </svg>
+
+  <div class="wrap">
+    <span class="pildora rv"><i>Abierto</i>Gasfíter y calefont · La Calera</span>
+    <h1 class="rv" style="--d:1">Adiós goteras. <span class="l2">Hola agua clara.</span></h1>
+    <p class="bajada rv" style="--d:2">Reparamos filtraciones, destapamos, mantenemos tu calefont y certificamos tu instalación de gas. Tarifa de visita fija, presupuesto antes de tocar nada y 90 días de garantía.</p>
+    <div class="acciones rv" style="--d:3">
+      <a class="btn btn-primario" href="https://wa.me/56912345678?text=Hola%20Agua%20Clara%2C%20quiero%20agendar%20una%20visita" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Agendar visita por WhatsApp</a>
+      <a class="btn btn-borde" href="#precios">Ver tarifas</a>
+    </div>
+    <div class="mini-datos rv" style="--d:4">
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Visita $20.000, se descuenta del trabajo</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Instalador de gas autorizado SEC</span>
+      <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Boleta y garantía por escrito</span>
+    </div>
+  </div>
+
+  <div class="panorama" aria-hidden="true">
+    <svg viewBox="0 0 1440 300" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5CC8E0"/><stop offset="1" stop-color="#0A6CDB"/></linearGradient>
+        <linearGradient id="cuerpoCal" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E3ECF3"/></linearGradient>
+        <clipPath id="tubo"><rect x="300" y="120" width="840" height="16" rx="8"/></clipPath>
+      </defs>
+      <!-- cañería principal con agua que fluye -->
+      <rect x="300" y="116" width="840" height="24" rx="12" fill="#C9D7E3"/>
+      <rect x="300" y="120" width="840" height="16" rx="8" fill="#D9F1F8"/>
+      <g clip-path="url(#tubo)"><g class="fluye"><path d="M270 128 H1160" stroke="#5CC8E0" stroke-width="8" stroke-dasharray="14 14" stroke-linecap="round"/></g></g>
+      <g fill="#8FA5B9"><rect x="440" y="110" width="16" height="36" rx="4"/><rect x="980" y="110" width="16" height="36" rx="4"/></g>
+      <!-- llave de paso -->
+      <rect x="700" y="104" width="40" height="48" rx="10" fill="#0A2540"/>
+      <rect x="690" y="88" width="60" height="12" rx="6" fill="#F26B3A"/><rect x="716" y="96" width="8" height="10" fill="#0A2540"/>
+      <!-- calefont -->
+      <g transform="translate(1150 10)">
+        <rect x="0" y="0" width="140" height="200" rx="20" fill="#0A2540" opacity=".12" transform="translate(8 10)"/>
+        <rect x="0" y="0" width="140" height="200" rx="20" fill="url(#cuerpoCal)" stroke="#C9D7E3"/>
+        <rect x="22" y="26" width="96" height="70" rx="12" fill="#0A2540"/>
+        <path class="llama" d="M58 86 c-8 -10 -6 -22 4 -32 c0 10 8 12 8 22 c0 6 -4 10 -12 10z" fill="#F26B3A"/>
+        <path class="llama b" d="M78 86 c-6 -8 -4 -18 4 -26 c1 8 7 10 7 18 c0 5 -4 8 -11 8z" fill="#FFB347"/>
+        <path class="llama" d="M68 88 c-4 -6 -3 -12 2 -18 c1 6 5 8 5 12 c0 4 -3 6 -7 6z" fill="#5CC8E0"/>
+        <circle cx="48" cy="130" r="14" fill="#E3ECF3" stroke="#8FA5B9" stroke-width="2"/><path d="M48 130 l6 -6" stroke="#0A2540" stroke-width="3" stroke-linecap="round"/>
+        <circle cx="92" cy="130" r="14" fill="#E3ECF3" stroke="#8FA5B9" stroke-width="2"/><path d="M92 130 l-7 -4" stroke="#0A2540" stroke-width="3" stroke-linecap="round"/>
+        <rect x="30" y="160" width="80" height="10" rx="5" fill="#D9F1F8"/>
+        <rect x="40" y="200" width="10" height="40" fill="#8FA5B9"/><rect x="90" y="200" width="10" height="40" fill="#F26B3A"/>
+        <path class="vapor" d="M54 -6 c-8 -10 8 -16 0 -26" stroke="#B8C8D6" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <path class="vapor b" d="M86 -6 c-8 -10 8 -16 0 -26" stroke="#B8C8D6" stroke-width="4" fill="none" stroke-linecap="round"/>
+      </g>
+      <path d="M1140 128 H1190 V50" fill="none" stroke="#C9D7E3" stroke-width="14" stroke-linejoin="round" opacity="0"/>
+      <!-- lavaplatos y sifón a la izquierda -->
+      <g transform="translate(120 30)">
+        <rect x="0" y="40" width="190" height="20" rx="6" fill="#0A2540"/>
+        <path d="M20 60 h150 l-14 60 h-122z" fill="#E3ECF3" stroke="#C9D7E3"/>
+        <path d="M95 120 v20 a18 18 0 0 0 36 0 v-6" fill="none" stroke="#8FA5B9" stroke-width="14" stroke-linecap="round"/>
+        <path d="M131 134 v-24 h50" fill="none" stroke="#8FA5B9" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" opacity="0"/>
+        <circle class="burbuja" cx="80" cy="110" r="5" fill="#fff" stroke="#5CC8E0" stroke-width="2"/>
+        <circle class="burbuja b" cx="100" cy="112" r="4" fill="#fff" stroke="#5CC8E0" stroke-width="2"/>
+        <circle class="burbuja c" cx="116" cy="110" r="6" fill="#fff" stroke="#5CC8E0" stroke-width="2"/>
+      </g>
+      <path d="M251 142 V128 H300" fill="none" stroke="#C9D7E3" stroke-width="14" stroke-linejoin="round"/>
+      <!-- olas -->
+      <g class="ola lenta"><path d="M0 232 C120 212 240 252 360 232 C480 212 600 252 720 232 C840 212 960 252 1080 232 C1200 212 1320 252 1440 232 C1560 212 1680 252 1800 232 C1920 212 2040 252 2160 232 C2280 212 2400 252 2520 232 C2640 212 2760 252 2880 232 V300 H0Z" fill="#5CC8E0" opacity=".45"/></g>
+      <g class="ola"><path d="M0 252 C120 236 240 268 360 252 C480 236 600 268 720 252 C840 236 960 268 1080 252 C1200 236 1320 268 1440 252 C1560 236 1680 268 1800 252 C1920 236 2040 268 2160 252 C2280 236 2400 268 2520 252 C2640 236 2760 268 2880 252 V300 H0Z" fill="url(#mar)"/></g>
+      <rect x="0" y="292" width="1440" height="10" fill="#0A2540"/>
+    </svg>
+  </div>
+</header>
+
+<section class="cifras" aria-label="Agua Clara en números">
+  <div class="wrap">
+    <div class="cifra rv"><strong><span data-cuenta="90">90</span><em> días</em></strong><span>de garantía en cada trabajo</span></div>
+    <div class="cifra rv" style="--d:1"><strong><em>$</em><span data-cuenta="20000" data-miles>20.000</span></strong><span>visita fija, descontable</span></div>
+    <div class="cifra rv" style="--d:2"><strong><span data-cuenta="2">2</span><em> h</em></strong><span>promedio de llegada en La Calera</span></div>
+    <div class="cifra rv" style="--d:3"><strong><span data-cuenta="2300" data-miles>2.300</span><em>+</em></strong><span>hogares atendidos desde 2009</span></div>
+  </div>
+</section>
+
+<section class="seccion" id="servicios">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow rv">Servicios</span>
+      <h2 class="rv" style="--d:1">Lo que se moja, se tapa <br>o se enciende, <span>lo dejamos bien.</span></h2>
+      <p class="rv" style="--d:2">Cuatro especialidades, un mismo estándar: llegamos a la hora, cuidamos tu casa y te mostramos la falla antes de cobrar.</p>
+    </div>
+
+    <div class="servicios">
+      <article class="servicio">
+        <div class="arte rv" style="background:#D9F1F8">
+          <svg viewBox="0 0 500 400" aria-hidden="true">
+            <rect width="500" height="400" fill="#D9F1F8"/>
+            <g fill="#C3E6F1"><rect x="0" y="0" width="500" height="260"/></g>
+            <g stroke="#B0DCEA" stroke-width="2"><path d="M0 52h500M0 104h500M0 156h500M0 208h500M60 0v52M180 0v52M300 0v52M420 0v52M120 52v52M240 52v52M360 52v52M60 104v52M180 104v52M300 104v52M420 104v52M120 156v52M240 156v52M360 156v52M60 208v52M180 208v52M300 208v52M420 208v52"/></g>
+            <ellipse cx="300" cy="150" rx="70" ry="54" fill="#9FD0E0" opacity=".6"/>
+            <ellipse cx="300" cy="150" rx="44" ry="32" fill="#8CC5D8" opacity=".6"/>
+            <rect x="0" y="260" width="500" height="140" fill="#A9C7D8"/>
+            <rect x="0" y="120" width="500" height="34" rx="0" fill="#B8C8D6"/><rect x="0" y="120" width="500" height="10" fill="#D7E2EC"/>
+            <rect x="270" y="112" width="60" height="50" rx="10" fill="#8FA5B9"/>
+            <path d="M300 162 c6 9 10 14 10 19 a10 10 0 0 1 -20 0 c0 -5 4 -10 10 -19z" fill="#0A6CDB"/>
+            <path class="gota" d="M300 168 c5 7 8 11 8 15 a8 8 0 0 1 -16 0 c0 -4 3 -8 8 -15z" fill="#5CC8E0"/>
+            <path class="gota d2" d="M300 168 c5 7 8 11 8 15 a8 8 0 0 1 -16 0 c0 -4 3 -8 8 -15z" fill="#5CC8E0"/>
+            <ellipse cx="300" cy="352" rx="60" ry="12" fill="#5CC8E0" opacity=".5"/>
+            <ellipse class="onda" cx="300" cy="352" rx="40" ry="9" fill="none" stroke="#0A6CDB" stroke-width="2"/>
+            <!-- detector -->
+            <g class="flota-sv" transform="translate(70 200)">
+              <rect x="0" y="0" width="110" height="150" rx="20" fill="#0A2540"/>
+              <rect x="14" y="16" width="82" height="52" rx="8" fill="#5CC8E0"/>
+              <text x="55" y="50" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="20" fill="#0A2540">87%</text>
+              <circle cx="55" cy="106" r="20" fill="#F26B3A"/><circle cx="55" cy="106" r="9" fill="#fff" opacity=".7"/>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <span class="num rv">01</span>
+          <h3 class="rv" style="--d:1">Filtraciones y fugas de agua</h3>
+          <p class="rv" style="--d:2">Detectamos la fuga con medidor de humedad y cámara, sin romper muros a ciegas. Reparamos cañerías de cobre, PPR y PVC, flexibles, llaves y estanques.</p>
+          <ul class="puntos rv" style="--d:3">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Manchas de humedad</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cuenta de agua alta</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>WC que no para de correr</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Llaves que gotean</li>
+          </ul>
+          <span class="desde rv" style="--d:4">desde <b>$24.990</b></span>
+        </div>
+      </article>
+
+      <article class="servicio">
+        <div class="arte rv" style="background:#FFF1E8">
+          <svg viewBox="0 0 500 400" aria-hidden="true">
+            <rect width="500" height="400" fill="#FFF1E8"/>
+            <circle cx="400" cy="80" r="120" fill="#FFE3D1"/>
+            <rect x="60" y="150" width="380" height="26" rx="8" fill="#0A2540"/>
+            <path d="M90 176 h320 l-24 110 h-272z" fill="#fff" stroke="#E8D5C8"/>
+            <ellipse cx="250" cy="200" rx="110" ry="14" fill="#E8D5C8"/>
+            <circle cx="250" cy="236" r="12" fill="#8FA5B9"/>
+            <path d="M250 236 m-34 0 a34 34 0 1 1 34 34" fill="none" stroke="#5CC8E0" stroke-width="4" stroke-linecap="round" class="gira" style="animation-duration:3s"/>
+            <path d="M244 286 v40 a22 22 0 0 0 44 0 v-10 h70" fill="none" stroke="#B8C8D6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- sopapo -->
+            <g transform="rotate(14 360 120)">
+              <rect x="352" y="20" width="14" height="130" rx="7" fill="#C27A4A"/>
+              <path d="M320 150 h78 c0 22 -18 36 -39 36 s-39 -14 -39 -36z" fill="#F26B3A"/>
+            </g>
+            <circle class="burbuja" cx="210" cy="220" r="7" fill="#fff" stroke="#5CC8E0" stroke-width="2"/>
+            <circle class="burbuja b" cx="280" cy="222" r="5" fill="#fff" stroke="#5CC8E0" stroke-width="2"/>
+            <circle class="burbuja c" cx="240" cy="226" r="6" fill="#fff" stroke="#5CC8E0" stroke-width="2"/>
+            <rect x="60" y="340" width="380" height="60" fill="#F5E2D5"/>
+          </svg>
+        </div>
+        <div>
+          <span class="num rv">02</span>
+          <h3 class="rv" style="--d:1">Destapes sin químicos agresivos</h3>
+          <p class="rv" style="--d:2">Lavaplatos, WC, duchas y cámaras de alcantarillado. Usamos sonda eléctrica y chorro a presión, así no dañamos tus cañerías como los ácidos de supermercado.</p>
+          <ul class="puntos rv" style="--d:3">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Lavaplatos y lavamanos</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>WC y desagües de ducha</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cámaras y alcantarillado</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Limpieza de sifones</li>
+          </ul>
+          <span class="desde rv" style="--d:4">desde <b>$29.990</b></span>
+        </div>
+      </article>
+
+      <article class="servicio">
+        <div class="arte rv" style="background:#0A2540">
+          <svg viewBox="0 0 500 400" aria-hidden="true">
+            <rect width="500" height="400" fill="#0F2E4F"/>
+            <g stroke="#173D63" stroke-width="2"><path d="M0 60h500M0 120h500M0 180h500M0 240h500M0 300h500M0 360h500"/></g>
+            <rect x="170" y="56" width="170" height="250" rx="26" fill="#000" opacity=".25" transform="translate(10 14)"/>
+            <rect x="170" y="56" width="170" height="250" rx="26" fill="#fff"/>
+            <rect x="196" y="86" width="118" height="88" rx="14" fill="#0A2540"/>
+            <path class="llama" d="M240 166 c-10 -12 -8 -28 5 -40 c0 12 10 15 10 28 c0 7 -5 12 -15 12z" fill="#F26B3A"/>
+            <path class="llama b" d="M266 166 c-8 -10 -5 -22 5 -32 c1 10 9 12 9 22 c0 6 -5 10 -14 10z" fill="#FFB347"/>
+            <path class="llama" d="M254 168 c-5 -7 -4 -15 3 -22 c1 7 6 9 6 14 c0 5 -4 8 -9 8z" fill="#5CC8E0"/>
+            <circle cx="222" cy="214" r="17" fill="#E3ECF3" stroke="#8FA5B9" stroke-width="2"/><path d="M222 214 l7 -7" stroke="#0A2540" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="288" cy="214" r="17" fill="#E3ECF3" stroke="#8FA5B9" stroke-width="2"/><path d="M288 214 l-8 -5" stroke="#0A2540" stroke-width="3" stroke-linecap="round"/>
+            <rect x="206" y="252" width="98" height="12" rx="6" fill="#D9F1F8"/>
+            <rect x="214" y="306" width="12" height="70" fill="#8FA5B9"/><rect x="284" y="306" width="12" height="70" fill="#F26B3A"/>
+            <path class="vapor" d="M230 40 c-10 -12 10 -18 0 -30" stroke="#5C7FA3" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path class="vapor b" d="M280 40 c-10 -12 10 -18 0 -30" stroke="#5C7FA3" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <g transform="translate(366 250)"><rect width="100" height="60" rx="14" fill="#5CC8E0"/><text x="50" y="38" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="20" fill="#0A2540">42 °C</text></g>
+          </svg>
+        </div>
+        <div>
+          <span class="num rv">03</span>
+          <h3 class="rv" style="--d:1">Calefont: mantención, reparación e instalación</h3>
+          <p class="rv" style="--d:2">Si sale agua tibia, se apaga o huele a gas, lo revisamos. Trabajamos con Splendid, Junkers, Neckar, Mademsa y Albin Trotter, con repuestos originales.</p>
+          <ul class="puntos rv" style="--d:3">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Mantención anual</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Cambio de membrana y válvula</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Instalación con ducto</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Calefont ionizado y tiro forzado</li>
+          </ul>
+          <span class="desde rv" style="--d:4">mantención <b>$39.990</b></span>
+        </div>
+      </article>
+
+      <article class="servicio">
+        <div class="arte rv" style="background:#E8F4EC">
+          <svg viewBox="0 0 500 400" aria-hidden="true">
+            <rect width="500" height="400" fill="#E8F4EC"/>
+            <circle cx="120" cy="90" r="110" fill="#D5EDDD"/>
+            <rect x="0" y="330" width="500" height="70" fill="#CFE5D6"/>
+            <!-- cilindro -->
+            <rect x="80" y="130" width="120" height="210" rx="50" fill="#F26B3A"/>
+            <rect x="80" y="130" width="34" height="210" rx="17" fill="#FF8D63" opacity=".6"/>
+            <rect x="110" y="100" width="60" height="40" rx="10" fill="#8FA5B9"/>
+            <rect x="94" y="220" width="92" height="40" rx="8" fill="#fff" opacity=".9"/>
+            <text x="140" y="246" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="18" fill="#0A2540">GAS 15</text>
+            <path d="M170 116 H280 V180 H380" fill="none" stroke="#E3B341" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+            <!-- manómetro -->
+            <circle cx="280" cy="116" r="46" fill="#fff" stroke="#0A2540" stroke-width="6"/>
+            <path d="M248 132 a34 34 0 1 1 64 0" fill="none" stroke="#D5EDDD" stroke-width="8"/>
+            <path d="M248 132 a34 34 0 0 1 18 -44" fill="none" stroke="#14A06A" stroke-width="8"/>
+            <g class="aguja" style="transform-origin:280px 116px"><path d="M280 116 L300 86" stroke="#0A2540" stroke-width="4" stroke-linecap="round"/></g>
+            <circle cx="280" cy="116" r="6" fill="#0A2540"/>
+            <!-- sello -->
+            <g transform="translate(330 220)">
+              <circle cx="60" cy="60" r="62" fill="#14693A"/>
+              <circle cx="60" cy="60" r="50" fill="none" stroke="#fff" stroke-width="2" stroke-dasharray="4 5"/>
+              <text x="60" y="56" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="20" fill="#fff">SEC</text>
+              <text x="60" y="78" text-anchor="middle" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="11" fill="#fff">CERTIFICADO</text>
+            </g>
+          </svg>
+        </div>
+        <div>
+          <span class="num rv">04</span>
+          <h3 class="rv" style="--d:1">Gas certificado SEC</h3>
+          <p class="rv" style="--d:2">Instalaciones nuevas, conexión de cocinas y calefont, prueba de hermeticidad y declaración TC6 ante la SEC. Cobre soldado como corresponde, nada de mangueras improvisadas.</p>
+          <ul class="puntos rv" style="--d:3">
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Gas licuado y natural</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Detección de fugas</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Sello verde y TC6</li>
+            <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Ventilaciones reglamentarias</li>
+          </ul>
+          <span class="desde rv" style="--d:4">revisión desde <b>$34.990</b></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="precios">
+  <div class="wrap">
+    <div class="cabecera izq">
+      <span class="eyebrow rv">Tarifas</span>
+      <h2 class="rv" style="--d:1">Precios a la vista. <br><span>Sin sorpresas al final.</span></h2>
+      <p class="rv" style="--d:2">Valores de mano de obra para los trabajos más pedidos en La Calera. Los repuestos se cotizan aparte y te mostramos la boleta.</p>
+    </div>
+    <div class="tarifas">
+      <aside class="visita-card rv">
+        <svg class="bg" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c4.5 6 7.5 10 7.5 13.5a7.5 7.5 0 0 1-15 0C4.5 12 7.5 8 12 2z" fill="#fff"/></svg>
+        <small>Visita de diagnóstico</small>
+        <div class="precio">$<span data-cuenta="20000" data-miles>20.000</span></div>
+        <p>Vamos, revisamos y te damos el presupuesto por escrito. Si haces el trabajo con nosotros, la visita se descuenta completa.</p>
+        <ul>
+          <li>Lun a Sáb 8:00–20:00 <span>$20.000</span></li>
+          <li>Noche, domingo o festivo <span>$40.000</span></li>
+          <li>Artificio, El Melón, Hijuelas <span>+$3.000</span></li>
+        </ul>
+        <a class="btn" href="https://wa.me/56912345678?text=Hola%20Agua%20Clara%2C%20quiero%20agendar%20una%20visita%20de%20diagn%C3%B3stico" target="_blank" rel="noopener">Agendar visita</a>
+      </aside>
+      <div class="rv" style="--d:1">
+        <div class="pestanas" role="tablist" aria-label="Categorías de tarifas">
+          <button role="tab" id="tab-agua" aria-controls="p-agua" aria-selected="true">Agua y fugas</button>
+          <button role="tab" id="tab-destapes" aria-controls="p-destapes" aria-selected="false" tabindex="-1">Destapes</button>
+          <button role="tab" id="tab-calefont" aria-controls="p-calefont" aria-selected="false" tabindex="-1">Calefont</button>
+          <button role="tab" id="tab-gas" aria-controls="p-gas" aria-selected="false" tabindex="-1">Gas</button>
+        </div>
+        <div class="panel" role="tabpanel" id="p-agua" aria-labelledby="tab-agua" tabindex="0">
+          <div class="linea"><b>Cambio de flexible</b><span>$14.990</span><small>Lavaplatos, lavamanos o WC. Flexible de malla incluido.</small></div>
+          <div class="linea"><b>Cambio de llave monomando</b><span>$24.990</span><small>Mano de obra; la llave puedes comprarla tú o te la conseguimos.</small></div>
+          <div class="linea"><b>Reparación de estanque WC</b><span>$27.990</span><small>Cambio de fitting y pera para que deje de correr.</small></div>
+          <div class="linea"><b>Detección de filtración</b><span>$34.990</span><small>Con medidor de humedad y cámara. Informe con fotos.</small></div>
+          <div class="linea"><b>Reparación de cañería a la vista</b><span>desde $39.990</span><small>Cobre, PPR o PVC, hasta 2 metros.</small></div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-destapes" aria-labelledby="tab-destapes" tabindex="0" hidden>
+          <div class="linea"><b>Destape de lavaplatos o lavamanos</b><span>$29.990</span><small>Incluye limpieza de sifón.</small></div>
+          <div class="linea"><b>Destape de WC</b><span>$34.990</span><small>Sonda manual o eléctrica según el caso.</small></div>
+          <div class="linea"><b>Destape de ducha o tina</b><span>$32.990</span><small>Retiro de pelo y residuos acumulados.</small></div>
+          <div class="linea"><b>Destape de cámara de alcantarillado</b><span>desde $49.990</span><small>Con sonda eléctrica y chorro a presión.</small></div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-calefont" aria-labelledby="tab-calefont" tabindex="0" hidden>
+          <div class="linea"><b>Mantención de calefont</b><span>$39.990</span><small>Limpieza de quemador y serpentín, revisión de membrana y tiraje.</small></div>
+          <div class="linea"><b>Cambio de membrana o válvula de agua</b><span>$34.990</span><small>Mano de obra. Repuesto original según marca.</small></div>
+          <div class="linea"><b>Cambio de termocupla o ionizador</b><span>$29.990</span><small>Para calefont que enciende y se apaga.</small></div>
+          <div class="linea"><b>Instalación de calefont nuevo</b><span>$69.990</span><small>Con conexión de agua, gas y ducto de evacuación.</small></div>
+        </div>
+        <div class="panel" role="tabpanel" id="p-gas" aria-labelledby="tab-gas" tabindex="0" hidden>
+          <div class="linea"><b>Revisión y prueba de hermeticidad</b><span>$34.990</span><small>Detectamos fugas en toda la red interior.</small></div>
+          <div class="linea"><b>Conexión de cocina o encimera</b><span>$27.990</span><small>Con flexible certificado y prueba de fuga.</small></div>
+          <div class="linea"><b>Punto de gas nuevo en cobre</b><span>desde $79.990</span><small>Soldadura de plata, hasta 4 metros.</small></div>
+          <div class="linea"><b>Certificación de instalación (TC6)</b><span>desde $149.990</span><small>Inspección, correcciones menores y declaración ante la SEC.</small></div>
+        </div>
+        <p class="nota-tarifa">Valores referenciales con IVA incluido. Pagas con transferencia, débito o crédito.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="visita">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow rv">Cómo funciona la visita</span>
+      <h2 class="rv" style="--d:1">Del mensaje a la llave <span>cerrada</span> en cuatro pasos.</h2>
+    </div>
+    <ol class="pasos">
+      <li class="caneria" aria-hidden="true"><svg viewBox="0 0 2000 14" preserveAspectRatio="none"><g class="fluye"><path d="M-28 7 H2000" stroke="#5CC8E0" stroke-width="6" stroke-dasharray="14 14" stroke-linecap="round"/></g></svg></li>
+      <li class="paso rv">
+        <div class="icono"><i>1</i><svg viewBox="0 0 48 48" fill="none" stroke="#0A6CDB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M40 23a16 16 0 0 1-23.6 14L8 40l3-8A16 16 0 1 1 40 23z"/><path d="M17 21h14M17 27h8"/></svg></div>
+        <h3>Nos escribes</h3>
+        <p>Mándanos una foto o un video corto del problema por WhatsApp.</p>
+        <span class="t">Respuesta en 15 min</span>
+      </li>
+      <li class="paso rv" style="--d:1">
+        <div class="icono"><i>2</i><svg viewBox="0 0 48 48" fill="none" stroke="#0A6CDB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="10" width="34" height="30" rx="5"/><path d="M7 19h34M16 6v8M32 6v8"/><path d="m18 29 4 4 8-8"/></svg></div>
+        <h3>Agendamos</h3>
+        <p>Te damos un bloque de 2 horas y te avisamos cuando vamos en camino.</p>
+        <span class="t">Hoy o mañana</span>
+      </li>
+      <li class="paso rv" style="--d:2">
+        <div class="icono"><i>3</i><svg viewBox="0 0 48 48" fill="none" stroke="#0A6CDB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="21" cy="21" r="12"/><path d="m30 30 10 10"/><path d="M21 15c3 4 4 6 4 8a4 4 0 0 1-8 0c0-2 1-4 4-8z"/></svg></div>
+        <h3>Diagnóstico y presupuesto</h3>
+        <p>Te mostramos la falla y el precio por escrito. Tú decides, sin presión.</p>
+        <span class="t">Visita $20.000</span>
+      </li>
+      <li class="paso rv" style="--d:3">
+        <div class="icono"><i>4</i><svg viewBox="0 0 48 48" fill="none" stroke="#0A6CDB" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M24 5 9 11v11c0 9 6.5 16 15 19 8.5-3 15-10 15-19V11z"/><path d="m17 24 5 5 9-10"/></svg></div>
+        <h3>Reparamos y garantizamos</h3>
+        <p>Dejamos limpio, probamos contigo y te entregamos boleta y garantía.</p>
+        <span class="t">90 días de garantía</span>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="seccion" id="garantia" style="padding-top:0">
+  <div class="wrap">
+    <div class="garantia rv">
+      <svg class="sello" viewBox="0 0 300 300" role="img" aria-label="Sello de garantía de 90 días">
+        <defs><path id="circ" d="M150 150 m-112 0 a112 112 0 1 1 224 0 a112 112 0 1 1 -224 0"/></defs>
+        <circle cx="150" cy="150" r="146" fill="#0E3157"/>
+        <g class="gira"><text font-family="Nunito Sans,sans-serif" font-weight="700" font-size="17" letter-spacing="5" fill="#5CC8E0"><textPath href="#circ" textLength="690" lengthAdjust="spacing">GARANTÍA POR ESCRITO · AGUA CLARA · LA CALERA ·</textPath></text></g>
+        <circle cx="150" cy="150" r="90" fill="#5CC8E0"/>
+        <circle cx="150" cy="150" r="80" fill="none" stroke="#0A2540" stroke-width="2" stroke-dasharray="3 6"/>
+        <text x="150" y="160" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="76" fill="#0A2540" letter-spacing="-4">90</text>
+        <text x="150" y="192" text-anchor="middle" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="16" fill="#0A2540" letter-spacing="3">DÍAS</text>
+      </svg>
+      <div>
+        <span class="eyebrow" style="background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.15);color:#9BE0EF">Garantía Agua Clara</span>
+        <h2>Si vuelve a gotear, <span>volvemos gratis.</span></h2>
+        <p>Cada trabajo sale con boleta y certificado de garantía de 90 días en mano de obra. Si la falla reaparece, vamos sin costo de visita ni de reparación.</p>
+        <div class="cubre">
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#5CC8E0" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12 5 5 9-10"/></svg>Qué cubre</h3><ul><li>Mano de obra del trabajo realizado</li><li>Repuestos que nosotros suministramos</li><li>Visita de revisión sin costo</li></ul></div>
+          <div><h3><svg viewBox="0 0 24 24" fill="none" stroke="#FFB347" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M12 8v5M12 16.5v.5"/><circle cx="12" cy="12" r="9"/></svg>Qué no cubre</h3><ul><li>Fallas en otras partes de la red</li><li>Repuestos comprados por el cliente</li><li>Golpes o manipulación de terceros</li></ul></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="nosotros">
+  <div class="wrap nosotros">
+    <div>
+      <span class="eyebrow rv">Nosotros</span>
+      <h2 class="rv" style="--d:1">Gasfíteres de La Calera, <span>de padre a hija.</span></h2>
+      <p class="rv" style="--d:2">Hernán Toledo partió en 2009 con una caja de herramientas y una bicicleta. Hoy Agua Clara es un equipo de cuatro técnicos, con furgón equipado y certificación SEC para gas.</p>
+      <p class="rv" style="--d:3">Camila, su hija, coordina la agenda y es quien te responde por WhatsApp. Por eso sabes a qué hora llegamos y cuánto vas a pagar antes de abrir la puerta.</p>
+      <div class="firma rv" style="--d:4"><i>HT</i><div><b>Hernán y Camila Toledo</b><small>Fundador y coordinadora</small></div></div>
+    </div>
+    <div class="arte-nos rv" style="--d:2">
+      <div class="retrato">
+        <svg viewBox="0 0 400 440" aria-hidden="true">
+          <rect width="400" height="440" fill="#D9F1F8"/>
+          <circle cx="300" cy="90" r="120" fill="#C3E6F1"/>
+          <circle cx="96" cy="96" r="34" fill="#FFE3A3"/>
+          <path d="M0 300 C60 220 120 230 170 270 C220 200 300 190 400 260 V370 H0Z" fill="#9FD0E0"/>
+          <path d="M0 330 C80 290 160 300 230 320 C300 290 360 300 400 310 V370 H0Z" fill="#7FBFD3"/>
+          <g fill="#5CA7BE"><rect x="300" y="270" width="8" height="40"/><circle cx="304" cy="262" r="18"/><rect x="340" y="282" width="6" height="30"/><circle cx="343" cy="276" r="13"/></g>
+          <!-- furgón -->
+          <g transform="translate(14 112) scale(1.22)">
+            <rect x="0" y="40" width="300" height="150" rx="24" fill="#fff"/>
+            <path d="M230 40 h40 c20 0 30 20 30 50 v100 h-70z" fill="#E3ECF3"/>
+            <rect x="244" y="58" width="44" height="46" rx="8" fill="#0A2540"/>
+            <rect x="0" y="120" width="230" height="34" fill="#0A6CDB"/>
+            <text x="18" y="143" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="19" fill="#fff">AGUA CLARA</text>
+            <path d="M40 66 c8 10 12 16 12 21 a12 12 0 0 1 -24 0 c0 -5 4 -11 12 -21z" fill="#0A6CDB"/>
+            <text x="64" y="94" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="14" fill="#4A6077">Gasfitería · Gas SEC</text>
+            <circle cx="66" cy="192" r="28" fill="#0A2540"/><circle cx="66" cy="192" r="11" fill="#B8C8D6"/>
+            <circle cx="236" cy="192" r="28" fill="#0A2540"/><circle cx="236" cy="192" r="11" fill="#B8C8D6"/>
+          </g>
+          <rect y="370" width="400" height="70" fill="#B8D9E5"/>
+          <path d="M0 370 H400" stroke="#8FBFD0" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="insignia"><div><strong data-cuenta="16">16</strong>años en La Calera</div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow rv">Galería</span>
+      <h2 class="rv" style="--d:1">Trabajos recientes</h2>
+      <p class="rv" style="--d:2">Cañerías ordenadas, calefont bien ventilados y cocinas sin olor a gas.</p>
+    </div>
+    <div class="galeria">
+      <figure class="rv">
+        <svg viewBox="0 0 400 500" aria-hidden="true">
+          <rect width="400" height="500" fill="#EAF3F7"/>
+          <g fill="#fff" stroke="#D3E3EA"><rect x="0" y="0" width="100" height="100"/><rect x="100" y="0" width="100" height="100"/><rect x="200" y="0" width="100" height="100"/><rect x="300" y="0" width="100" height="100"/><rect x="0" y="100" width="100" height="100"/><rect x="100" y="100" width="100" height="100"/><rect x="200" y="100" width="100" height="100"/><rect x="300" y="100" width="100" height="100"/><rect x="0" y="200" width="100" height="100"/><rect x="100" y="200" width="100" height="100"/><rect x="200" y="200" width="100" height="100"/><rect x="300" y="200" width="100" height="100"/></g>
+          <rect y="300" width="400" height="200" fill="#C3D6DF"/>
+          <path d="M260 60 v40 h-40" fill="none" stroke="#B8C8D6" stroke-width="10" stroke-linecap="round"/>
+          <ellipse cx="220" cy="110" rx="30" ry="10" fill="#8FA5B9"/>
+          <g fill="#5CC8E0" opacity=".7"><circle cx="205" cy="140" r="3"/><circle cx="220" cy="150" r="3"/><circle cx="235" cy="140" r="3"/><circle cx="212" cy="170" r="3"/><circle cx="228" cy="176" r="3"/></g>
+          <rect x="60" y="250" width="280" height="140" rx="60" fill="#fff" stroke="#D3E3EA" stroke-width="3"/>
+          <rect x="80" y="266" width="240" height="70" rx="35" fill="#D9F1F8"/>
+          <rect x="60" y="380" width="20" height="60" fill="#B8C8D6"/><rect x="320" y="380" width="20" height="60" fill="#B8C8D6"/>
+        </svg>
+        <figcaption>Baño renovado · La Calera</figcaption>
+      </figure>
+      <figure class="rv" style="--d:1">
+        <svg viewBox="0 0 400 320" aria-hidden="true">
+          <rect width="400" height="320" fill="#0F2E4F"/>
+          <rect x="140" y="30" width="120" height="180" rx="20" fill="#fff"/>
+          <rect x="160" y="54" width="80" height="60" rx="10" fill="#0A2540"/>
+          <path class="llama" d="M192 108 c-7 -9 -6 -20 4 -28 c0 9 7 11 7 19 c0 5 -4 9 -11 9z" fill="#F26B3A"/>
+          <path class="llama b" d="M210 108 c-5 -7 -4 -15 3 -22 c1 7 6 9 6 15 c0 4 -3 7 -9 7z" fill="#FFB347"/>
+          <rect x="190" y="0" width="20" height="30" fill="#8FA5B9"/>
+          <rect x="166" y="210" width="10" height="70" fill="#E3B341"/><rect x="196" y="210" width="10" height="70" fill="#8FA5B9"/><rect x="224" y="210" width="10" height="70" fill="#F26B3A"/>
+          <rect y="280" width="400" height="40" fill="#173D63"/>
+        </svg>
+        <figcaption>Calefont nuevo · Artificio</figcaption>
+      </figure>
+      <figure class="rv" style="--d:2">
+        <svg viewBox="0 0 400 420" aria-hidden="true">
+          <rect width="400" height="420" fill="#FFF1E8"/>
+          <rect y="230" width="400" height="190" fill="#F5E2D5"/>
+          <rect x="40" y="200" width="320" height="36" rx="6" fill="#0A2540"/>
+          <g fill="#3A4C5E"><circle cx="120" cy="196" r="26"/><circle cx="210" cy="196" r="20"/><circle cx="290" cy="196" r="26"/></g>
+          <g fill="#0A2540"><circle cx="120" cy="196" r="14"/><circle cx="210" cy="196" r="10"/><circle cx="290" cy="196" r="14"/></g>
+          <path class="llama" d="M110 176 c-4 -8 0 -14 6 -18 c0 6 6 8 6 14 c0 4 -4 6 -12 4z" fill="#5CC8E0"/>
+          <rect x="60" y="236" width="280" height="160" fill="#E8D5C8"/>
+          <path d="M360 300 H380 V100" fill="none" stroke="#E3B341" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="368" y="140" width="24" height="20" rx="4" fill="#F26B3A"/>
+          <g transform="translate(30 40)"><rect width="150" height="80" rx="18" fill="#fff"/><circle cx="34" cy="40" r="16" fill="#14A06A"/><path d="m27 40 5 5 9-10" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/><text x="60" y="36" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="15" fill="#0A2540">Sin fugas</text><text x="60" y="56" font-family="Nunito Sans,sans-serif" font-size="12" fill="#4A6077">Prueba aprobada</text></g>
+        </svg>
+        <figcaption>Cocina a gas · El Melón</figcaption>
+      </figure>
+      <figure class="rv">
+        <svg viewBox="0 0 400 300" aria-hidden="true">
+          <rect width="400" height="300" fill="#D9F1F8"/>
+          <path d="M0 150 H120 V90 H280 V200 H400" fill="none" stroke="#B87333" stroke-width="16" stroke-linejoin="round"/>
+          <path d="M0 150 H120 V90 H280 V200 H400" fill="none" stroke="#D99A5B" stroke-width="5" stroke-linejoin="round"/>
+          <g fill="#8FA5B9"><rect x="110" y="140" width="20" height="20" rx="4"/><rect x="110" y="80" width="20" height="20" rx="4"/><rect x="270" y="80" width="20" height="20" rx="4"/><rect x="270" y="190" width="20" height="20" rx="4"/></g>
+          <rect x="180" y="72" width="40" height="36" rx="8" fill="#0A2540"/><rect x="172" y="60" width="56" height="10" rx="5" fill="#0A6CDB"/>
+          <g fill="#fff" stroke="#C3D6DF"><rect x="230" y="20" width="140" height="44" rx="22"/></g>
+          <text x="300" y="48" text-anchor="middle" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="14" fill="#0A2540">Cobre soldado</text>
+        </svg>
+        <figcaption>Red de agua · Hijuelas</figcaption>
+      </figure>
+      <figure class="rv" style="--d:1">
+        <svg viewBox="0 0 400 380" aria-hidden="true">
+          <rect width="400" height="380" fill="#E8F4EC"/>
+          <rect x="60" y="60" width="280" height="260" rx="20" fill="#fff" stroke="#CFE5D6" stroke-width="3"/>
+          <rect x="60" y="60" width="280" height="56" rx="20" fill="#14693A"/><rect x="60" y="96" width="280" height="20" fill="#14693A"/>
+          <text x="200" y="96" text-anchor="middle" font-family="Bricolage Grotesque,sans-serif" font-weight="800" font-size="20" fill="#fff">SELLO VERDE</text>
+          <g fill="#D5EDDD"><rect x="90" y="140" width="220" height="12" rx="6"/><rect x="90" y="166" width="170" height="12" rx="6"/><rect x="90" y="192" width="200" height="12" rx="6"/></g>
+          <circle cx="270" cy="260" r="36" fill="#E8F4EC" stroke="#14693A" stroke-width="4"/>
+          <path d="m254 260 11 11 20 -22" stroke="#14693A" stroke-width="6" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M96 270 c20 -20 40 10 60 -10 s30 10 40 0" fill="none" stroke="#0A2540" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+        <figcaption>Certificación de gas · La Calera</figcaption>
+      </figure>
+      <figure class="rv" style="--d:2">
+        <svg viewBox="0 0 400 300" aria-hidden="true">
+          <rect width="400" height="300" fill="#0A2540"/>
+          <g stroke="#173D63" stroke-width="2"><path d="M0 60h400M0 120h400M0 180h400M0 240h400"/></g>
+          <rect x="70" y="80" width="260" height="150" rx="16" fill="#173D63"/>
+          <rect x="90" y="100" width="220" height="110" rx="10" fill="#0F2E4F"/>
+          <path d="M90 180 C140 150 170 200 220 160 S290 150 310 170" fill="none" stroke="#5CC8E0" stroke-width="4"/>
+          <circle cx="220" cy="160" r="8" fill="#F26B3A"/>
+          <text x="104" y="124" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" fill="#9BE0EF">CÁMARA DE INSPECCIÓN</text>
+          <circle class="onda" cx="220" cy="160" r="16" fill="none" stroke="#F26B3A" stroke-width="2"/>
+        </svg>
+        <figcaption>Inspección con cámara · Nogales</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="resenas blanca" id="resenas" aria-labelledby="t-resenas">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow rv">Opiniones</span>
+      <h2 class="rv" id="t-resenas" style="--d:1">Lo que dicen <span>los vecinos</span></h2>
+    </div>
+    <div class="resumen rv"><strong>4,8</strong><div><span class="estrellas" aria-label="4,8 de 5 estrellas">★★★★★</span><br>213 opiniones de clientes</div></div>
+  </div>
+  <div class="fila-res">
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“El calefont se apagaba a cada rato. Vino Hernán, cambió la membrana y me explicó cómo cuidarlo. Llegó justo en el bloque que me dieron.”</p><div class="autor"><i>MG</i><div>Marcela González<small>La Calera</small></div></div></article>
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“Teníamos una mancha de humedad enorme. Encontraron la fuga con la cámara sin romper medio baño. Súper limpios.”</p><div class="autor"><i>RA</i><div>Rodrigo Araya<small>Artificio</small></div></div></article>
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“Me certificaron el gas para el arriendo. Todo con papeles, sello verde y en el plazo que dijeron.”</p><div class="autor"><i>PC</i><div>Patricia Cortés<small>El Melón</small></div></div></article>
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“Destape de cámara un domingo. Cobraron exactamente lo que estaba en la página. Se agradece la honestidad.”</p><div class="autor"><i>JV</i><div>Javier Vega<small>Hijuelas</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“El calefont se apagaba a cada rato. Vino Hernán, cambió la membrana y me explicó cómo cuidarlo. Llegó justo en el bloque que me dieron.”</p><div class="autor"><i>MG</i><div>Marcela González<small>La Calera</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“Teníamos una mancha de humedad enorme. Encontraron la fuga con la cámara sin romper medio baño. Súper limpios.”</p><div class="autor"><i>RA</i><div>Rodrigo Araya<small>Artificio</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“Me certificaron el gas para el arriendo. Todo con papeles, sello verde y en el plazo que dijeron.”</p><div class="autor"><i>PC</i><div>Patricia Cortés<small>El Melón</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“Destape de cámara un domingo. Cobraron exactamente lo que estaba en la página. Se agradece la honestidad.”</p><div class="autor"><i>JV</i><div>Javier Vega<small>Hijuelas</small></div></div></article>
+  </div>
+  <div class="fila-res">
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“Camila me respondió en minutos y me mandó el presupuesto por escrito antes de la visita. Así da gusto.”</p><div class="autor"><i>LF</i><div>Lorena Fuentes<small>La Calera</small></div></div></article>
+    <article class="resena"><span class="estrellas" aria-label="4 de 5">★★★★☆</span><p>“Buen trabajo con la llave de la cocina. Tuve que esperar al día siguiente porque estaban con agenda llena, pero cumplieron.”</p><div class="autor"><i>CS</i><div>Cristián Silva<small>Nogales</small></div></div></article>
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“Instalaron el calefont nuevo con ducto y todo. Ahora el agua sale caliente de verdad. Recomendados.”</p><div class="autor"><i>DM</i><div>Daniela Morales<small>Artificio</small></div></div></article>
+    <article class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><p>“Volvió a gotear el estanque al mes y vinieron sin cobrar nada, tal como dice la garantía.”</p><div class="autor"><i>OR</i><div>Óscar Reyes<small>La Calera</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“Camila me respondió en minutos y me mandó el presupuesto por escrito antes de la visita. Así da gusto.”</p><div class="autor"><i>LF</i><div>Lorena Fuentes<small>La Calera</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★☆</span><p>“Buen trabajo con la llave de la cocina. Tuve que esperar al día siguiente porque estaban con agenda llena, pero cumplieron.”</p><div class="autor"><i>CS</i><div>Cristián Silva<small>Nogales</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“Instalaron el calefont nuevo con ducto y todo. Ahora el agua sale caliente de verdad. Recomendados.”</p><div class="autor"><i>DM</i><div>Daniela Morales<small>Artificio</small></div></div></article>
+    <article class="resena" aria-hidden="true"><span class="estrellas">★★★★★</span><p>“Volvió a gotear el estanque al mes y vinieron sin cobrar nada, tal como dice la garantía.”</p><div class="autor"><i>OR</i><div>Óscar Reyes<small>La Calera</small></div></div></article>
+  </div>
+</section>
+
+<section class="seccion" id="preguntas">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow rv">Preguntas frecuentes</span>
+      <h2 class="rv" style="--d:1">Resolvemos tus dudas <span>antes de ir.</span></h2>
+    </div>
+    <div class="faq">
+      <div style="display:grid;gap:16px">
+        <details class="rv"><summary>¿La visita se cobra aunque no haga el trabajo?</summary><p>Sí, la visita de diagnóstico vale $20.000 porque incluye traslado y revisión. Si aceptas el presupuesto, se descuenta completa del total.</p></details>
+        <details class="rv"><summary>¿Atienden urgencias de noche?</summary><p>Sí, para fugas grandes de agua o sospecha de fuga de gas. La visita nocturna, en domingo o festivo, cuesta $40.000. Si huele a gas, cierra la llave del cilindro y ventila antes de llamarnos.</p></details>
+        <details class="rv"><summary>¿Llevan los repuestos?</summary><p>Llevamos flexibles, llaves, fittings y repuestos comunes de calefont. Si falta algo específico, lo compramos ese mismo día y te mostramos la boleta.</p></details>
+      </div>
+      <div style="display:grid;gap:16px">
+        <details class="rv"><summary>¿Qué es el sello verde y el TC6?</summary><p>El TC6 es la declaración de una instalación de gas ante la SEC, hecha por un instalador autorizado. El sello verde indica que la instalación fue inspeccionada y está en regla. Se piden para arriendos, ventas y recepciones.</p></details>
+        <details class="rv"><summary>¿Cada cuánto debo mantener mi calefont?</summary><p>Una vez al año. Una mantención a tiempo evita que se apague, mejora la temperatura del agua y reduce el riesgo de monóxido de carbono.</p></details>
+        <details class="rv"><summary>¿Qué medios de pago aceptan?</summary><p>Transferencia, débito y crédito con máquina en terreno. Siempre entregamos boleta.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="contacto">
+  <div class="wrap">
+    <div class="cabecera izq">
+      <span class="eyebrow rv">Contacto</span>
+      <h2 class="rv" style="--d:1">¿Gotea, se tapó o no calienta? <br><span>Escríbenos ahora.</span></h2>
+    </div>
+    <div class="contacto">
+      <div class="mapa rv">
+        <svg viewBox="0 0 640 520" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mapa ilustrado de la ubicación en La Calera">
+          <rect width="640" height="520" fill="#E6EEF3"/>
+          <g fill="#D7E3EA"><rect x="20" y="20" width="160" height="110" rx="10"/><rect x="220" y="20" width="180" height="110" rx="10"/><rect x="440" y="20" width="180" height="110" rx="10"/><rect x="20" y="170" width="160" height="140" rx="10"/><rect x="440" y="170" width="180" height="140" rx="10"/><rect x="20" y="350" width="160" height="150" rx="10"/><rect x="220" y="350" width="180" height="150" rx="10"/><rect x="440" y="350" width="180" height="150" rx="10"/></g>
+          <rect x="220" y="170" width="180" height="140" rx="10" fill="#CDEBD7"/>
+          <g fill="#A8D5B6"><circle cx="260" cy="210" r="14"/><circle cx="300" cy="270" r="18"/><circle cx="360" cy="215" r="12"/></g>
+          <path d="M0 150 H640 M0 330 H640 M200 0 V520 M420 0 V520" stroke="#fff" stroke-width="18"/>
+          <path d="M-20 470 C160 420 300 500 660 420" stroke="#9BD3E6" stroke-width="22" fill="none" opacity=".8"/>
+          <text x="232" y="146" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" fill="#6B8397">CALLE DE EJEMPLO</text>
+          <text x="300" y="300" text-anchor="middle" font-family="Nunito Sans,sans-serif" font-weight="700" font-size="12" fill="#5E8C6D">PLAZA</text>
+          <g class="pin"><path d="M430 140 c-24 0 -40 -18 -40 -38 c0 -28 40 -62 40 -62 s40 34 40 62 c0 20 -16 38 -40 38z" fill="#0A6CDB" transform="translate(0 10)"/><circle cx="430" cy="110" r="14" fill="#fff"/></g>
+          <ellipse cx="430" cy="154" rx="18" ry="5" fill="#0A2540" opacity=".2"/>
+        </svg>
+        <div class="datos-mapa">
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Dirección</small>Calle de ejemplo 789, La Calera</div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horario</small>Lun a Sáb 8:00–20:00 <br>Urgencias todos los días</div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Teléfono y WhatsApp</small><a href="tel:+56912345678">+56 9 1234 5678</a></div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><small>Correo</small><a href="mailto:hola@gasfiteriaaguaclara.cl">hola@gasfiteriaaguaclara.cl</a></div></div>
+        </div>
+      </div>
+      <form class="form rv" style="--d:1" onsubmit="return false">
+        <h3>Cuéntanos qué pasa</h3>
+        <p>Formulario de muestra: en la versión final llega directo a la agenda de Camila.</p>
+        <label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled>
+        <label for="t">Teléfono</label><input id="t" placeholder="+56 9" disabled>
+        <label for="c">Comuna</label><input id="c" placeholder="La Calera" disabled>
+        <label for="m">Mensaje</label><textarea id="m" placeholder="Ej.: el calefont prende pero se apaga a los 2 minutos" disabled></textarea>
+        <button class="btn btn-primario" type="button" disabled>Enviar solicitud</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>Gasfitería Agua Clara</h4><p>Gasfíter, calefont y gas certificado en La Calera desde 2009.</p></div>
+    <div><h4>Visítanos</h4><p>Calle de ejemplo 789, La Calera</p><p>Lun a Sáb 8:00–20:00</p></div>
+    <div><h4>Contacto</h4><p><a href="tel:+56912345678">+56 9 1234 5678</a></p><p><a href="mailto:hola@gasfiteriaaguaclara.cl">hola@gasfiteriaaguaclara.cl</a></p></div>
+    <div class="legal">© 2026 Gasfitería Agua Clara · Sitio de demostración con datos ficticios · Diseño de OgasDigital.</div>
+  </div>
+</footer>
+
+<div style="position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:#14181F;color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font:500 13px Inter,system-ui,sans-serif;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)"><span><b>Proyecto de demostración</b> · negocio ficticio</span><a href="../#trabajos" style="background:#fff;color:#14181F;text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap">Volver a OgasDigital</a></div>
+<a class="btn flotante" href="https://wa.me/56912345678?text=Hola%20Agua%20Clara%2C%20necesito%20un%20gasf%C3%ADter" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span>WhatsApp</span></a>
+
+<script>
+(function(){
+  var reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Menú móvil
+  var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+  btn.addEventListener('click', function(){
+    var abierto = menu.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto);
+    btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+  });
+  menu.addEventListener('click', function(e){ if(e.target.tagName === 'A'){ menu.classList.remove('abierto'); btn.setAttribute('aria-expanded', false); } });
+
+  // Aparición y contadores
+  function contar(el){
+    var fin = +el.dataset.cuenta, miles = el.hasAttribute('data-miles');
+    var pinta = function(v){ el.textContent = miles ? v.toString().replace(/\B(?=(\d{3})+(?!\d))/g,'.') : v; };
+    if(reducido){ pinta(fin); return; }
+    var t0 = null, dur = 1500;
+    function paso(t){ if(!t0) t0 = t; var p = Math.min((t - t0)/dur, 1); pinta(Math.round(fin * (1 - Math.pow(1 - p, 3)))); if(p < 1) requestAnimationFrame(paso); }
+    requestAnimationFrame(paso);
+  }
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(es){
+      es.forEach(function(e){
+        if(!e.isIntersecting) return;
+        e.target.classList.add('vis');
+        e.target.querySelectorAll('[data-cuenta]').forEach(contar);
+        io.unobserve(e.target);
+      });
+    }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+    document.querySelectorAll('.rv').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.rv').forEach(function(el){ el.classList.add('vis'); });
+  }
+
+  // Pestañas de tarifas (con flechas del teclado)
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role=tab]'));
+  function activar(tab, foco){
+    tabs.forEach(function(t){
+      var sel = t === tab, panel = document.getElementById(t.getAttribute('aria-controls'));
+      t.setAttribute('aria-selected', sel); t.tabIndex = sel ? 0 : -1;
+      panel.hidden = !sel;
+      if(sel && !reducido){ panel.classList.remove('entra'); void panel.offsetWidth; panel.classList.add('entra'); }
+    });
+    if(foco) tab.focus();
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ activar(t); });
+    t.addEventListener('keydown', function(e){
+      var n = null;
+      if(e.key === 'ArrowRight') n = tabs[(i + 1) % tabs.length];
+      if(e.key === 'ArrowLeft') n = tabs[(i - 1 + tabs.length) % tabs.length];
+      if(e.key === 'Home') n = tabs[0];
+      if(e.key === 'End') n = tabs[tabs.length - 1];
+      if(n){ e.preventDefault(); activar(n, true); }
+    });
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,1060 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cabañas Valle Alto · Cabañas en Hijuelas, camino a la cordillera</title>
+<meta name="description" content="Cabañas Valle Alto: cabañas equipadas para 2, 4 y 6 personas en Hijuelas, con piscina, quincho y wifi. Calcula tu estadía y reserva por WhatsApp.">
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@500;600;700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#2F5D46; --acento-osc:#15261D; --ambar:#E09A3E; --ambar-suave:#FBEBD3; --salvia:#DCE6D8;
+  --fondo:#F7F3EA; --papel:#FFFDF8; --tinta:#1B211D; --suave:#535C55; --borde:rgba(27,33,29,.12); --blanco:#fff;
+  --titulo:'Zilla Slab',Georgia,serif; --texto:'Karla',system-ui,sans-serif; --radio:20px;
+  --sombra:0 26px 50px -30px rgba(21,38,29,.45);
+  --ease:cubic-bezier(.22,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--texto);color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;font-size:17px}
+a{color:inherit}
+svg{max-width:100%}
+.wrap{max-width:1220px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:var(--titulo);margin:0;font-weight:700;letter-spacing:-.015em;line-height:1.05}
+h2{font-size:clamp(2.1rem,4.4vw,3.5rem)}
+.eyebrow{display:inline-block;font:700 13px var(--texto);letter-spacing:.18em;text-transform:uppercase;color:var(--acento);margin-bottom:16px}
+.lead{font-size:1.14rem;color:var(--suave);margin:18px 0 0;max-width:36em}
+:focus-visible{outline:3px solid var(--ambar);outline-offset:3px;border-radius:6px}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+
+/* Barra y navegación */
+.barra-sup{background:var(--acento-osc);color:rgba(255,255,255,.86);font-size:13.5px}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:38px;align-items:center;white-space:nowrap;overflow:hidden}
+nav{position:sticky;top:0;z-index:40;background:rgba(247,243,234,.96);border-bottom:1px solid var(--borde)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:74px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:44px;height:44px}
+.logo span{font:700 1.3rem/1 var(--titulo);white-space:nowrap}
+.logo small{display:block;font:500 11px var(--texto);letter-spacing:.16em;text-transform:uppercase;color:var(--suave);margin-top:4px}
+.menu{display:flex;gap:28px;font-size:15.5px;font-weight:500}
+.menu a{text-decoration:none;color:var(--suave);position:relative;padding:6px 0}
+.menu a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--ambar);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.menu a:hover{color:var(--tinta)}
+.menu a:hover:after{transform:scaleX(1)}
+.nav-der{display:flex;align-items:center;gap:10px}
+.hamb{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--borde);background:var(--papel);cursor:pointer;place-items:center}
+.hamb span{display:block;width:20px;height:2px;background:var(--tinta);border-radius:2px;position:relative}
+.hamb span:before,.hamb span:after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--tinta);border-radius:2px;transition:transform .3s var(--ease)}
+.hamb span:before{transform:translateY(-6px)}.hamb span:after{transform:translateY(6px)}
+.hamb[aria-expanded="true"] span{background:transparent}
+.hamb[aria-expanded="true"] span:before{transform:rotate(45deg)}
+.hamb[aria-expanded="true"] span:after{transform:rotate(-45deg)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font:700 15.5px var(--texto);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s ease}
+.btn svg{width:19px;height:19px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-primario{background:var(--acento);color:#fff;box-shadow:0 14px 26px -14px rgba(47,93,70,.8)}
+.btn-primario:hover{background:#244A37}
+.btn-ambar{background:var(--ambar);color:var(--acento-osc);box-shadow:0 14px 26px -14px rgba(224,154,62,.9)}
+.btn-ambar:hover{background:#EBA94F}
+.btn-claro{border-color:rgba(255,255,255,.5);color:#fff}
+.btn-claro:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.btn-chico{padding:11px 18px;font-size:14.5px}
+
+/* Hero a pantalla completa con paisaje en capas */
+.hero{position:relative;min-height:calc(100vh - 112px);min-height:calc(100svh - 112px);display:flex;align-items:flex-start;overflow:hidden;color:#fff;
+  background:linear-gradient(180deg,#14283A 0%,#2B4A5E 34%,#C98457 72%,#F0B46E 100%)}
+.capa{position:absolute;left:0;right:0;bottom:0;width:100%;height:100%;will-change:transform}
+.capa svg{position:absolute;inset:0;width:100%;height:100%}
+.hero-txt{position:relative;z-index:5;padding:clamp(48px,9vh,110px) 0 0;width:100%}
+.hero h1{font-size:clamp(3rem,8.4vw,7.4rem);line-height:.95;letter-spacing:-.03em;max-width:10.5em;text-shadow:0 2px 30px rgba(10,20,30,.35)}
+.hero h1 em{font-style:normal;color:#F7C77F}
+.hero p{text-shadow:0 1px 16px rgba(10,20,30,.45);font-size:1.2rem;max-width:30em;color:rgba(255,255,255,.88);margin:24px 0 32px}
+.hero .acciones{display:flex;gap:12px;flex-wrap:wrap}
+.hero .eyebrow{color:#F7C77F}
+.estrella{animation:titila 3.6s ease-in-out infinite}
+.estrella:nth-child(2n){animation-delay:-1.2s}.estrella:nth-child(3n){animation-delay:-2.4s}
+@keyframes titila{0%,100%{opacity:.9}50%{opacity:.25}}
+.sol{transform-box:fill-box;transform-origin:center;animation:sol 9s ease-in-out infinite}
+@keyframes sol{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+.aves{animation:vuelo 38s linear infinite}
+@keyframes vuelo{from{transform:translateX(-200px)}to{transform:translateX(1700px)}}
+.ala{transform-box:fill-box;transform-origin:center;animation:aleteo .9s ease-in-out infinite alternate}
+@keyframes aleteo{to{transform:scaleY(.55)}}
+.arbol{transform-box:fill-box;transform-origin:50% 100%;animation:mece 5.5s ease-in-out infinite alternate}
+.arbol:nth-of-type(2n){animation-duration:6.5s;animation-delay:-2s}
+@keyframes mece{from{transform:rotate(-1.6deg)}to{transform:rotate(1.6deg)}}
+.humo circle{transform-box:fill-box;transform-origin:center;animation:humo 4.5s ease-out infinite;opacity:0}
+.humo circle:nth-child(2){animation-delay:1.5s}.humo circle:nth-child(3){animation-delay:3s}
+@keyframes humo{0%{transform:translate(0,0) scale(.6);opacity:0}20%{opacity:.55}100%{transform:translate(18px,-70px) scale(1.9);opacity:0}}
+.ventana-luz{animation:luz 5s ease-in-out infinite}
+@keyframes luz{0%,100%{opacity:1}50%{opacity:.78}}
+.desliza{position:absolute;left:50%;bottom:22px;z-index:6;transform:translateX(-50%);display:flex;flex-direction:column;align-items:center;gap:6px;color:rgba(255,255,255,.85);font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;text-decoration:none}
+.desliza i{width:22px;height:34px;border:2px solid rgba(255,255,255,.7);border-radius:12px;position:relative}
+.desliza i:after{content:"";position:absolute;left:50%;top:6px;width:4px;height:7px;margin-left:-2px;border-radius:2px;background:#fff;animation:rueda 1.8s ease-in-out infinite}
+@keyframes rueda{0%{transform:translateY(0);opacity:1}70%{transform:translateY(10px);opacity:0}100%{opacity:0}}
+
+/* Franja de datos */
+.datos-franja{position:relative;z-index:6;margin-top:-1px;background:var(--acento-osc);color:#fff}
+.datos-franja .wrap{display:grid;grid-template-columns:repeat(4,1fr)}
+.dfr{padding:34px 24px;border-left:1px solid rgba(255,255,255,.12)}
+.dfr:first-child{border-left:0;padding-left:0}
+.dfr strong{display:block;font:700 clamp(2.2rem,4vw,3.2rem)/1 var(--titulo);color:#F7C77F}
+.dfr>span{display:block;margin-top:8px;color:rgba(255,255,255,.8);font-size:15px}
+
+/* Secciones */
+.seccion{padding:120px 0}
+.papel{background:var(--papel)}
+.cabecera{max-width:680px;margin-bottom:60px}
+.cabecera.centro{margin-inline:auto;text-align:center}
+.cabecera.centro .lead{margin-inline:auto}
+
+/* Cabañas en zigzag */
+.cabana{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;align-items:center;margin-bottom:96px}
+.cabana:last-child{margin-bottom:0}
+.cabana:nth-child(even) .lamina{order:2}
+.lamina{position:relative;border-radius:28px;overflow:hidden;aspect-ratio:5/4;box-shadow:var(--sombra);transition:transform .5s var(--ease)}
+.lamina svg{display:block;width:100%;height:100%;transition:transform .8s var(--ease)}
+.cabana:hover .lamina svg{transform:scale(1.035)}
+.etiqueta{position:absolute;top:20px;left:20px;background:var(--papel);color:var(--tinta);font:700 13px var(--texto);padding:8px 14px;border-radius:999px;display:flex;gap:8px;align-items:center}
+.etiqueta svg{width:16px;height:16px;color:var(--acento)}
+.sello-precio{position:absolute;right:20px;bottom:20px;background:var(--acento-osc);color:#fff;border-radius:18px;padding:14px 18px;line-height:1.2}
+.sello-precio small{display:block;font-size:12px;color:rgba(255,255,255,.75)}
+.sello-precio b{font:700 1.5rem var(--titulo)}
+.cabana .num{font:700 13px var(--texto);letter-spacing:.18em;color:var(--ambar);text-transform:uppercase}
+.cabana h3{font-size:clamp(2rem,3.4vw,2.8rem);margin:10px 0 14px}
+.cabana p{color:var(--suave);margin:0}
+.carac{display:flex;flex-wrap:wrap;gap:10px;margin:24px 0;padding:0;list-style:none}
+.carac li{display:flex;gap:8px;align-items:center;font-size:14.5px;font-weight:500;background:var(--papel);border:1px solid var(--borde);padding:8px 14px;border-radius:999px}
+.carac svg{width:17px;height:17px;color:var(--acento)}
+.tarifas{display:grid;grid-template-columns:1fr 1fr;border:1px solid var(--borde);border-radius:16px;overflow:hidden;background:var(--papel);margin-bottom:24px}
+.tarifas div{padding:16px 20px}
+.tarifas div+div{border-left:1px solid var(--borde);background:var(--ambar-suave)}
+.tarifas small{display:block;font-size:12.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--suave)}
+.tarifas b{font:700 1.55rem var(--titulo)}
+.tarifas span{font-size:14px;color:var(--suave)}
+
+/* Equipamiento bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(210px,auto);gap:18px}
+.b{position:relative;border-radius:var(--radio);background:var(--papel);border:1px solid var(--borde);padding:28px;overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.b:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.b h3{font-size:1.5rem;margin-bottom:8px}
+.b p{margin:0;color:var(--suave);font-size:15.5px}
+.b-piscina{grid-column:span 2;grid-row:span 2;background:#DCEFF2;display:flex;flex-direction:column;justify-content:flex-end;padding:32px}
+.b-piscina svg.ilus{position:absolute;inset:0 0 auto 0;width:100%;height:68%}
+.b-piscina h3{font-size:2rem}
+.b-quincho{grid-column:span 2;background:var(--acento-osc);color:#fff;display:grid;grid-template-columns:1fr 150px;gap:20px;align-items:center}
+.b-quincho p{color:rgba(255,255,255,.8)}
+.b-quincho svg{width:150px;height:150px}
+.b .ic{width:48px;height:48px;border-radius:14px;background:var(--salvia);display:grid;place-items:center;margin-bottom:18px;color:var(--acento)}
+.b .ic svg{width:24px;height:24px}
+.ola{animation:ola 6s ease-in-out infinite alternate}
+.ola.dos{animation-duration:7.5s;animation-direction:alternate-reverse}
+@keyframes ola{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+.llama{transform-box:fill-box;transform-origin:50% 100%;animation:llama 1.4s ease-in-out infinite alternate}
+.llama.b2{animation-duration:1.1s;animation-delay:-.4s}
+@keyframes llama{from{transform:scale(1,1)}to{transform:scale(.9,1.12)}}
+.wifi path{animation:senal 2.4s ease-in-out infinite}
+.wifi path:nth-child(2){animation-delay:.25s}.wifi path:nth-child(3){animation-delay:.5s}
+@keyframes senal{0%,100%{opacity:1}50%{opacity:.25}}
+
+/* Calculadora */
+.calcu{background:var(--acento-osc);color:#fff;padding:120px 0;position:relative;overflow:hidden}
+.calcu:before{content:"";position:absolute;left:0;right:0;bottom:0;height:180px;background:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1440 180' preserveAspectRatio='none'%3E%3Cpath d='M0 180V110l160-60 140 50 200-90 180 80 170-60 210 90 200-70 180 60v70z' fill='%23ffffff' fill-opacity='.04'/%3E%3C/svg%3E") bottom/100% 100% no-repeat}
+.calcu .eyebrow{color:#F7C77F}
+.calcu .lead{color:rgba(255,255,255,.78)}
+.calcu-grid{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:28px;align-items:start}
+.panel-calc{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.14);border-radius:26px;padding:34px}
+fieldset{border:0;margin:0 0 28px;padding:0}
+legend{font:700 13px var(--texto);letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.75);margin-bottom:14px;padding:0}
+.opciones{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.opcion{position:relative}
+.opcion input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opcion label{display:block;border:1.5px solid rgba(255,255,255,.2);border-radius:16px;padding:16px;cursor:pointer;transition:border-color .25s,background-color .25s,transform .25s var(--ease)}
+.opcion label:hover{transform:translateY(-2px);border-color:rgba(255,255,255,.45)}
+.opcion b{display:block;font:700 1.2rem var(--titulo)}
+.opcion span{font-size:14px;color:rgba(255,255,255,.72)}
+.opcion input:checked+label{border-color:var(--ambar);background:rgba(224,154,62,.14)}
+.opcion input:focus-visible+label{outline:3px solid var(--ambar);outline-offset:3px}
+.temporadas{grid-template-columns:1fr 1fr}
+.pasos-noche{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.contador{display:flex;align-items:center;border:1.5px solid rgba(255,255,255,.2);border-radius:999px;padding:6px}
+.contador button{width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,255,255,.1);color:#fff;font:700 1.4rem/1 var(--texto);cursor:pointer;transition:background-color .2s}
+.contador button:hover{background:rgba(255,255,255,.2)}
+.contador output,.contador input{width:64px;text-align:center;font:700 1.5rem var(--titulo);background:transparent;border:0;color:#fff}
+.pasos-noche small{color:rgba(255,255,255,.7);font-size:14px}
+.boleta{background:var(--papel);color:var(--tinta);border-radius:26px;padding:32px;position:sticky;top:100px;box-shadow:0 30px 60px -30px rgba(0,0,0,.6)}
+.boleta h3{font-size:1.5rem;margin-bottom:4px}
+.boleta .sub{color:var(--suave);font-size:14.5px;margin:0 0 18px}
+.linea{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--borde);font-size:15.5px}
+.linea span:first-child{color:var(--suave)}
+.linea[hidden]{display:none}
+.linea.desc span:last-child{color:#1F7A4D;font-weight:700}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:18px 0 6px}
+.total span{font-weight:700}
+.total b{font:700 2.4rem/1 var(--titulo);letter-spacing:-.02em;transition:transform .3s var(--ease)}
+.total b.pulsa{transform:scale(1.06)}
+.boleta .aviso-min{font-size:13.5px;color:#8A4B10;background:var(--ambar-suave);border-radius:12px;padding:10px 12px;margin:10px 0 0}
+.boleta .aviso-min[hidden]{display:none}
+.boleta .btn{width:100%;margin-top:20px}
+.boleta .letra{font-size:12.5px;color:var(--suave);margin:12px 0 0;text-align:center}
+.reglas{display:flex;flex-wrap:wrap;gap:10px 26px;margin:22px 0 0;padding:0;list-style:none;color:rgba(255,255,255,.75);font-size:14.5px}
+.reglas li:before{content:"";display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--ambar);margin-right:9px;vertical-align:2px}
+
+/* Nosotros */
+.nos{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
+.retrato{position:relative;aspect-ratio:1/1;border-radius:50% 50% 28px 28px;overflow:hidden;background:var(--salvia)}
+.retrato svg{width:100%;height:100%;display:block}
+.cita{font:600 clamp(1.4rem,2.4vw,1.9rem)/1.3 var(--titulo);margin:0 0 24px;color:var(--tinta)}
+.cita:before{content:"“";display:block;font-size:4rem;line-height:.6;color:var(--ambar);margin-bottom:12px}
+.linea-t{list-style:none;margin:32px 0 0;padding:0;border-left:2px solid var(--salvia)}
+.linea-t li{position:relative;padding:0 0 22px 28px}
+.linea-t li:before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--papel);border:3px solid var(--acento)}
+.linea-t b{font:700 1.15rem var(--titulo);display:block}
+.linea-t span{color:var(--suave);font-size:15.5px}
+
+/* Actividades: carrusel horizontal */
+.act-cab{display:flex;justify-content:space-between;align-items:flex-end;gap:28px;flex-wrap:wrap;margin-bottom:48px}
+.act-cab .cabecera{margin:0}
+.ctrl{display:flex;gap:10px}
+.ctrl button{width:52px;height:52px;border-radius:50%;border:1px solid var(--borde);background:var(--papel);cursor:pointer;display:grid;place-items:center;transition:transform .25s var(--ease),background-color .25s,color .25s}
+.ctrl button:hover{background:var(--acento);color:#fff;transform:translateY(-2px)}
+.ctrl svg{width:20px;height:20px}
+.pista{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 24px 30px;margin:0 -24px;scroll-padding:0 24px}
+.pista::-webkit-scrollbar{display:none}
+.act{flex:0 0 340px;scroll-snap-align:start;background:var(--papel);border:1px solid var(--borde);border-radius:var(--radio);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s var(--ease)}
+.act:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.act svg{display:block;width:100%;height:190px}
+.act div{padding:22px 24px 26px}
+.act .dist{display:inline-block;font:700 12.5px var(--texto);letter-spacing:.06em;color:var(--acento);background:var(--salvia);padding:4px 10px;border-radius:999px;margin-bottom:12px}
+.act h3{font-size:1.4rem;margin-bottom:8px}
+.act p{margin:0;color:var(--suave);font-size:15.5px}
+
+/* Galería */
+.galeria{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:240px 240px;gap:16px}
+.foto{position:relative;margin:0;border-radius:var(--radio);overflow:hidden;transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.foto:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.foto svg{display:block;width:100%;height:100%;transition:transform .8s var(--ease)}
+.foto:hover svg{transform:scale(1.05)}
+.foto figcaption{position:absolute;left:14px;bottom:14px;background:var(--papel);font:700 13.5px var(--texto);padding:7px 13px;border-radius:999px}
+.g1{grid-column:span 2;grid-row:span 2}
+.g4{grid-column:span 2}
+
+/* Reseñas: marquesina */
+.resenas{padding:110px 0;background:var(--salvia);overflow:hidden}
+.marq{overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 94%,transparent)}
+.marq + .marq{margin-top:20px}
+.carril{display:flex;width:max-content;animation:corre 60s linear infinite}
+.marq.inv .carril{animation-direction:reverse;animation-duration:70s}
+.marq:hover .carril,.marq:focus-within .carril{animation-play-state:paused}
+@keyframes corre{to{transform:translateX(-50%)}}
+.grupo{display:flex;gap:20px;padding-right:20px}
+.res{width:380px;flex:none;background:var(--papel);border-radius:var(--radio);padding:26px 28px;border:1px solid var(--borde)}
+.res .estrellas{color:#C27A1A;letter-spacing:2px}
+.res p{margin:10px 0 16px;font-size:16px}
+.res footer{all:unset;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--suave)}
+.res footer b{display:block;color:var(--tinta);font:700 15.5px var(--titulo)}
+.res footer i{width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:var(--acento);color:#fff;font:700 14px var(--texto);font-style:normal}
+
+/* Preguntas */
+.faq-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px 40px}
+details{border-top:1px solid var(--borde);padding:20px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font:700 1.2rem var(--titulo)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--acento);background:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232F5D46' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .3s var(--ease)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--suave)}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:1.15fr .85fr;gap:22px}
+.mapa{position:relative;border-radius:var(--radio);overflow:hidden;min-height:460px;background:#E9E4D6;border:1px solid var(--borde)}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%}
+.pin{transform-box:fill-box;transform-origin:center bottom;animation:pin 2.4s var(--ease) infinite}
+@keyframes pin{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.form{background:var(--papel);border:1px solid var(--borde);border-radius:var(--radio);padding:32px}
+.form h3{font-size:1.6rem;margin-bottom:6px}
+.form>p{color:var(--suave);margin:0 0 6px;font-size:15px}
+.form label{display:block;font-size:13.5px;font-weight:700;margin:14px 0 6px}
+.form input,.form textarea{width:100%;font:inherit;padding:13px 14px;border:1px solid var(--borde);border-radius:12px;background:var(--fondo)}
+.form textarea{min-height:90px;resize:none}
+.form .btn{width:100%;margin-top:18px}
+.datos{margin-top:22px;padding-top:6px;border-top:1px solid var(--borde)}
+.dato{display:flex;gap:14px;padding:11px 0;font-size:15.5px}
+.dato svg{flex:none;width:20px;height:20px;color:var(--acento);margin-top:3px}
+.dato small{display:block;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.08em;font-weight:700}
+.dato a{text-decoration:none}
+.dato a:hover{text-decoration:underline}
+
+/* Pie */
+footer.pie{background:var(--acento-osc);color:rgba(255,255,255,.76);padding:72px 0 120px;font-size:15px}
+.pie .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+.pie h4{color:#fff;font:700 1.2rem var(--titulo);margin:0 0 14px}
+.pie p{margin:0 0 6px}
+.pie a{text-decoration:none}
+.pie a:hover{color:#fff;text-decoration:underline}
+.pie .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;background:#128C4A;color:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.flotante:hover{background:#0E7A40}
+
+/* Aparición al hacer scroll */
+.js .rv{opacity:0;transform:translateY(24px);transition:opacity .7s var(--ease),transform .7s var(--ease);transition-delay:calc(var(--d,0) * 100ms)}
+.js .rv.on{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .bento{grid-template-columns:1fr 1fr}
+  .b-piscina,.b-quincho{grid-column:span 2}
+  .b-piscina{min-height:440px}
+  .calcu-grid{grid-template-columns:1fr}
+  .boleta{position:static}
+}
+@media (max-width:900px){
+  .menu{position:absolute;left:0;right:0;top:74px;flex-direction:column;gap:0;background:var(--papel);border-bottom:1px solid var(--borde);padding:8px 24px 18px;box-shadow:0 24px 30px -24px rgba(21,38,29,.4);display:none}
+  .menu.abierto{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid var(--borde);font-size:16.5px}
+  .menu a:last-child{border-bottom:0}
+  .hamb{display:grid}
+  .nav-der .btn{display:none}
+  .barra-sup .ocultar{display:none}
+  .seccion,.calcu{padding:84px 0}
+  .cabana,.nos,.contacto{grid-template-columns:1fr;gap:32px}
+  .cabana:nth-child(even) .lamina{order:0}
+  .cabana{margin-bottom:72px}
+  .datos-franja .wrap{grid-template-columns:1fr 1fr}
+  .dfr{padding:26px 20px}
+  .dfr:nth-child(3){border-left:0;padding-left:0}
+  .dfr:nth-child(n+3){border-top:1px solid rgba(255,255,255,.12)}
+  .galeria{grid-template-columns:1fr 1fr;grid-template-rows:260px 180px 180px}
+  .g1{grid-column:span 2;grid-row:auto}
+  .g4{grid-column:span 1}
+  .faq-grid{grid-template-columns:1fr;gap:0}
+  .nos .retrato{max-width:420px}
+  .pie .wrap{grid-template-columns:1fr 1fr}
+  .flotante span{display:none}
+  .flotante{padding:15px}
+}
+@media (max-width:600px){
+  body{font-size:16.5px}
+  .wrap{padding:0 20px}
+  .logo small{display:none}
+  .hero{min-height:760px}
+  .hero p{font-size:1.08rem}
+  .desliza{display:none}
+  .opciones{gap:8px}
+  .opcion label{padding:12px 10px}
+  .opcion b{font-size:1.05rem}
+  .opcion span{font-size:12.5px}
+  .bento{grid-auto-rows:auto}
+  .b-piscina{min-height:420px}
+  .temporadas{grid-template-columns:1fr 1fr}
+  .panel-calc,.boleta{padding:24px}
+  .bento{grid-template-columns:1fr}
+  .b-piscina,.b-quincho{grid-column:auto}
+  .b-quincho{grid-template-columns:1fr 96px}
+  .b-quincho svg{width:96px;height:96px}
+  .act{flex-basis:84%}
+  .pista{padding:4px 20px 30px;margin:0 -20px;scroll-padding:0 20px}
+  .galeria{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:210px}
+  .g1,.g4{grid-column:auto}
+  .res{width:300px}
+  .mapa{min-height:360px}
+  .tarifas b{font-size:1.35rem}
+  .pie .wrap{grid-template-columns:1fr}
+  .form{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .marq{overflow-x:auto;-webkit-mask-image:none;mask-image:none}
+}
+</style>
+</head>
+<body>
+
+
+<div class="barra-sup"><div class="wrap"><span>Check-in 15:00 · Check-out 12:00 · Reservas todos los días 9:00–21:00</span><span class="ocultar">Hijuelas, camino a la cordillera</span></div></div>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Cabañas Valle Alto, inicio">
+      <svg viewBox="0 0 44 44" aria-hidden="true"><rect width="44" height="44" rx="13" fill="#2F5D46"/><path d="M6 32l10-13 6 7 6-10 10 16z" fill="#F7F3EA"/><path d="M24 20l4-4 4 6" fill="none" stroke="#2F5D46" stroke-width="2"/><circle cx="33" cy="12" r="3.5" fill="#E09A3E"/></svg>
+      <span>Valle Alto<small>Cabañas · Hijuelas</small></span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#servicios">Cabañas</a>
+      <a href="#equipamiento">Equipamiento</a>
+      <a href="#precios">Calcula tu estadía</a>
+      <a href="#actividades">Qué hacer</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-der">
+      <a class="btn btn-primario btn-chico" href="#precios">Reservar</a>
+      <button class="hamb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <!-- Capa lejana: estrellas, sol, aves y cordillera -->
+  <div class="capa" data-vel="0.08" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <radialGradient id="h-sol" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#FFE2A8"/><stop offset=".55" stop-color="#F7B866" stop-opacity=".55"/><stop offset="1" stop-color="#F7B866" stop-opacity="0"/></radialGradient>
+        <linearGradient id="h-cord" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8C93AE"/><stop offset="1" stop-color="#B5927F"/></linearGradient>
+      </defs>
+      <g fill="#fff">
+        <circle class="estrella" cx="1120" cy="80" r="1.8"/><circle class="estrella" cx="1260" cy="140" r="1.4"/><circle class="estrella" cx="980" cy="60" r="1.2"/><circle class="estrella" cx="1360" cy="60" r="2"/><circle class="estrella" cx="880" cy="150" r="1.3"/><circle class="estrella" cx="1200" cy="210" r="1.1"/><circle class="estrella" cx="760" cy="90" r="1.5"/><circle class="estrella" cx="1400" cy="230" r="1.2"/>
+      </g>
+      <g class="sol"><circle cx="1060" cy="560" r="220" fill="url(#h-sol)"/><circle cx="1060" cy="560" r="78" fill="#FFD48F"/></g>
+      <g class="aves" fill="none" stroke="#2A3542" stroke-width="3" stroke-linecap="round">
+        <g transform="translate(0 300)"><path class="ala" d="M0 0q10-10 20 0q10-10 20 0"/></g>
+        <g transform="translate(50 280) scale(.75)"><path class="ala" d="M0 0q10-10 20 0q10-10 20 0" style="animation-delay:-.3s"/></g>
+        <g transform="translate(90 316) scale(.6)"><path class="ala" d="M0 0q10-10 20 0q10-10 20 0" style="animation-delay:-.6s"/></g>
+      </g>
+      <g transform="translate(0 50)"><path d="M0 640 L120 560 L210 600 L330 470 L420 540 L520 430 L640 540 L760 450 L860 520 L980 400 L1100 500 L1210 440 L1320 520 L1440 470 V900 H0Z" fill="url(#h-cord)"/>
+      <path d="M330 470 L362 500 L345 498 L330 515 L318 492 L300 498Z M520 430 L555 466 L536 462 L520 480 L506 458 L488 466Z M760 450 L792 478 L774 476 L760 492 L748 472 L730 478Z M980 400 L1020 440 L998 436 L980 456 L964 430 L944 440Z M1210 440 L1240 466 L1224 464 L1210 480 L1198 460 L1182 466Z" fill="#F4EEE8" opacity=".92"/></g>
+    </svg>
+  </div>
+  <!-- Capa media: lomas -->
+  <div class="capa" data-vel="0.16" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 700 C160 620 300 660 440 610 C600 560 720 640 880 600 C1040 560 1180 620 1440 580 V900 H0Z" fill="#4F6E5E"/>
+      <path d="M0 740 C200 690 360 720 520 690 C700 655 860 720 1040 690 C1200 664 1320 700 1440 680 V900 H0Z" fill="#3C5C4B"/>
+    </svg>
+  </div>
+  <!-- Capa cercana: cabaña y árboles -->
+  <div class="capa" data-vel="0.28" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 800 C220 760 420 790 620 770 C820 750 1000 790 1200 770 C1300 760 1380 770 1440 766 V900 H0Z" fill="#26443A"/>
+      <!-- árboles -->
+      <g fill="#1C362C">
+        <path class="arbol" d="M560 800 L590 700 L620 800Z"/>
+        <path class="arbol" d="M600 806 L640 670 L680 806Z"/>
+        <path class="arbol" d="M960 790 L995 690 L1030 790Z"/>
+        <path class="arbol" d="M1020 796 L1050 716 L1080 796Z"/>
+        <path class="arbol" d="M120 812 L160 700 L200 812Z"/>
+        <path class="arbol" d="M1260 790 L1300 676 L1340 790Z"/>
+      </g>
+      <!-- cabaña -->
+      <g transform="translate(700 650)">
+        <g class="humo" fill="#E8E2D8"><circle cx="128" cy="2" r="10"/><circle cx="128" cy="2" r="10"/><circle cx="128" cy="2" r="10"/></g>
+        <rect x="118" y="6" width="20" height="44" fill="#3B2A20"/>
+        <path d="M-10 92 L90 6 L190 92Z" fill="#3B2A20"/>
+        <path d="M8 88 L90 20 L172 88 V150 H8Z" fill="#8A5A3B"/>
+        <g stroke="#6E4630" stroke-width="3"><path d="M8 104h164M8 120h164M8 136h164"/></g>
+        <rect class="ventana-luz" x="70" y="56" width="40" height="36" rx="4" fill="#FFCB72"/>
+        <path d="M90 56v36M70 74h40" stroke="#8A5A3B" stroke-width="3"/>
+        <rect x="30" y="104" width="34" height="46" rx="3" fill="#4A3122"/>
+        <rect class="ventana-luz" x="112" y="104" width="40" height="28" rx="3" fill="#FFCB72" style="animation-delay:-2s"/>
+        <path d="M-20 150 H200" stroke="#3B2A20" stroke-width="6" stroke-linecap="round"/>
+      </g>
+    </svg>
+  </div>
+  <!-- Primer plano -->
+  <div class="capa" data-vel="0.4" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMax slice">
+      <path d="M0 840 C240 818 480 842 720 830 C960 818 1200 842 1440 828 V900 H0Z" fill="#15261D"/>
+      <g fill="#15261D"><path class="arbol" d="M20 860 L70 700 L120 860Z"/><path class="arbol" d="M1330 860 L1380 690 L1430 860Z"/></g>
+    </svg>
+  </div>
+
+  <div class="hero-txt">
+    <div class="wrap">
+      <span class="eyebrow rv">Hijuelas · Camino a la cordillera</span>
+      <h1 class="rv" style="--d:1">Despierta frente a <em>la cordillera</em></h1>
+      <p class="rv" style="--d:2">Cabañas equipadas para 2, 4 y 6 personas, con piscina, quincho y silencio de verdad. A 90 minutos de Santiago y 50 de Viña del Mar.</p>
+      <div class="acciones rv" style="--d:3">
+        <a class="btn btn-ambar" href="#precios">Calcular mi estadía</a>
+        <a class="btn btn-claro" href="#servicios">Ver cabañas</a>
+      </div>
+    </div>
+  </div>
+  <a class="desliza" href="#datos"><i></i>Desliza</a>
+</header>
+
+<section class="datos-franja" id="datos" aria-label="Valle Alto en cifras">
+  <div class="wrap">
+    <div class="dfr rv"><strong><span class="cnt" data-to="6">6</span></strong><span>cabañas entre árboles</span></div>
+    <div class="dfr rv" style="--d:1"><strong><span class="cnt" data-to="2">2</span> ha</strong><span>de jardín y huerto</span></div>
+    <div class="dfr rv" style="--d:2"><strong><span class="cnt" data-to="1400">1.400</span>+</strong><span>familias alojadas desde 2014</span></div>
+    <div class="dfr rv" style="--d:3"><strong>4,9</strong><span>promedio en opiniones de huéspedes</span></div>
+  </div>
+</section>
+
+<section class="seccion" id="servicios">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Nuestras cabañas</span>
+      <h2>Tres tamaños, la misma vista</h2>
+      <p class="lead">Todas con cocina equipada, ropa de cama, toallas, terraza propia y estacionamiento al lado. Solo traes la comida y las ganas de desconectarte.</p>
+    </div>
+
+    <article class="cabana">
+      <div class="lamina rv">
+        <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="c1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F6D3A1"/><stop offset="1" stop-color="#F2E4CC"/></linearGradient></defs>
+          <rect width="500" height="400" fill="url(#c1)"/>
+          <circle cx="380" cy="110" r="44" fill="#FBE3B6"/>
+          <path d="M0 250 L90 190 L170 230 L270 150 L360 220 L430 180 L500 210 V400 H0Z" fill="#C9B6A3"/>
+          <path d="M0 290 C120 260 260 290 500 260 V400 H0Z" fill="#7E9B7E"/>
+          <path d="M0 330 C160 310 340 334 500 316 V400 H0Z" fill="#5C7D62"/>
+          <!-- cabaña A -->
+          <g transform="translate(160 150)">
+            <path d="M90 0 L190 170 H-10Z" fill="#3B2A20"/>
+            <path d="M90 22 L170 160 H10Z" fill="#9C6A45"/>
+            <path d="M90 60 L130 130 H50Z" fill="#FFCB72" class="ventana-luz"/>
+            <path d="M90 60v70M68 100h44" stroke="#9C6A45" stroke-width="3"/>
+            <rect x="-24" y="160" width="238" height="12" rx="4" fill="#6E4630"/>
+          </g>
+          <g class="arbol" fill="#2F5D46"><path d="M60 330 L90 240 L120 330Z"/></g>
+          <g class="arbol" fill="#2F5D46" style="animation-delay:-2s"><path d="M400 326 L428 250 L456 326Z"/></g>
+        </svg>
+        <span class="etiqueta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 6 1.5 6 5"/></svg>Hasta 2 personas</span>
+        <div class="sello-precio"><small>Desde</small><b>$55.000</b><small>por noche</small></div>
+      </div>
+      <div class="rv" style="--d:1">
+        <span class="num">Cabaña 01 · Quillay</span>
+        <h3>Para escaparse en pareja</h3>
+        <p>Cabaña tipo A con cama king, ventanal hacia la cordillera y tinaja de madera en la terraza (con cargo extra). La favorita para aniversarios.</p>
+        <ul class="carac">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 14h18M5 9V6h14v3"/></svg>Cama king</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M8 6h.01"/></svg>Cocina americana</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 10h18M5 10v10M19 10v10M8 4h8l3 6H5z"/></svg>Terraza techada</li>
+        </ul>
+        <div class="tarifas"><div><small>Temporada baja</small><b>$55.000</b> <span>/ noche</span></div><div><small>Temporada alta</small><b>$70.000</b> <span>/ noche</span></div></div>
+        <a class="btn btn-primario" href="#precios" data-cabana="quillay">Calcular estadía en Quillay</a>
+      </div>
+    </article>
+
+    <article class="cabana">
+      <div class="lamina rv">
+        <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="c2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#BFD7E0"/><stop offset="1" stop-color="#E7EFE6"/></linearGradient></defs>
+          <rect width="500" height="400" fill="url(#c2)"/>
+          <path d="M0 230 L110 160 L200 210 L300 130 L400 200 L500 160 V400 H0Z" fill="#9EADB9"/>
+          <path d="M300 130 L326 152 L312 150 L300 164 L290 148 L276 152Z" fill="#fff"/>
+          <path d="M0 280 C140 250 300 280 500 250 V400 H0Z" fill="#86A584"/>
+          <path d="M0 326 C180 304 340 330 500 310 V400 H0Z" fill="#5C7D62"/>
+          <g transform="translate(120 170)">
+            <path d="M-14 70 L120 0 L254 70Z" fill="#3B2A20"/>
+            <rect x="0" y="66" width="240" height="104" fill="#A9774F"/>
+            <g stroke="#8A5A3B" stroke-width="3"><path d="M0 92h240M0 118h240M0 144h240"/></g>
+            <rect x="24" y="86" width="56" height="40" rx="3" fill="#FFCB72" class="ventana-luz"/>
+            <rect x="160" y="86" width="56" height="40" rx="3" fill="#FFCB72" class="ventana-luz" style="animation-delay:-1.5s"/>
+            <rect x="100" y="104" width="40" height="66" rx="3" fill="#4A3122"/>
+            <rect x="-30" y="166" width="300" height="12" rx="4" fill="#6E4630"/>
+            <rect x="200" y="-10" width="18" height="40" fill="#3B2A20"/>
+            <g class="humo" fill="#fff"><circle cx="209" cy="-16" r="9"/><circle cx="209" cy="-16" r="9"/><circle cx="209" cy="-16" r="9"/></g>
+          </g>
+          <g class="arbol" fill="#2F5D46"><path d="M40 340 L76 230 L112 340Z"/></g>
+          <g class="arbol" fill="#24493A" style="animation-delay:-3s"><path d="M410 336 L440 260 L470 336Z"/></g>
+        </svg>
+        <span class="etiqueta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 6 1.5 6 5"/></svg>Hasta 4 personas</span>
+        <div class="sello-precio"><small>Desde</small><b>$75.000</b><small>por noche</small></div>
+      </div>
+      <div class="rv" style="--d:1">
+        <span class="num">Cabaña 02 · Peumo</span>
+        <h3>La medida justa para la familia</h3>
+        <p>Dos dormitorios (matrimonial y dos camas de una plaza), living con estufa a leña y parrilla propia en la terraza. Ideal con niños: está a pasos de la piscina.</p>
+        <ul class="carac">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 14h18M5 9V6h14v3"/></svg>2 dormitorios</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 3c2 3 5 5 5 9a5 5 0 0 1-10 0c0-2 1-3 2-4 0 2 1 3 2 3 0-3-1-5 1-8z"/></svg>Estufa a leña</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11h16a8 8 0 0 1-16 0zM8 19l-2 3M16 19l2 3M9 4v3M12 3v4M15 4v3"/></svg>Parrilla propia</li>
+        </ul>
+        <div class="tarifas"><div><small>Temporada baja</small><b>$75.000</b> <span>/ noche</span></div><div><small>Temporada alta</small><b>$95.000</b> <span>/ noche</span></div></div>
+        <a class="btn btn-primario" href="#precios" data-cabana="peumo">Calcular estadía en Peumo</a>
+      </div>
+    </article>
+
+    <article class="cabana">
+      <div class="lamina rv">
+        <svg viewBox="0 0 500 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="c3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2B4A5E"/><stop offset=".7" stop-color="#D59A63"/><stop offset="1" stop-color="#EBC08A"/></linearGradient></defs>
+          <rect width="500" height="400" fill="url(#c3)"/>
+          <g fill="#fff"><circle class="estrella" cx="60" cy="40" r="1.6"/><circle class="estrella" cx="140" cy="70" r="1.2"/><circle class="estrella" cx="420" cy="50" r="1.8"/><circle class="estrella" cx="330" cy="30" r="1.2"/></g>
+          <path d="M0 240 L100 170 L190 220 L290 140 L380 210 L500 170 V400 H0Z" fill="#8C8399"/>
+          <path d="M0 290 C140 262 300 290 500 262 V400 H0Z" fill="#4F6E5E"/>
+          <path d="M0 330 C180 312 340 334 500 318 V400 H0Z" fill="#2E4C3D"/>
+          <g transform="translate(70 160)">
+            <path d="M-12 80 L100 10 L212 80Z" fill="#2B1E16"/>
+            <rect x="0" y="76" width="200" height="104" fill="#8A5A3B"/>
+            <path d="M190 100 L290 40 L390 100Z" fill="#2B1E16"/>
+            <rect x="200" y="96" width="180" height="84" fill="#9C6A45"/>
+            <rect x="26" y="98" width="62" height="44" rx="3" fill="#FFCB72" class="ventana-luz"/>
+            <rect x="112" y="98" width="62" height="44" rx="3" fill="#FFCB72" class="ventana-luz" style="animation-delay:-1s"/>
+            <rect x="226" y="116" width="130" height="40" rx="3" fill="#FFCB72" class="ventana-luz" style="animation-delay:-2.5s"/>
+            <rect x="-24" y="176" width="420" height="12" rx="4" fill="#4A3122"/>
+          </g>
+          <g class="arbol" fill="#1C362C"><path d="M14 350 L44 260 L74 350Z"/></g>
+          <g class="arbol" fill="#1C362C" style="animation-delay:-2s"><path d="M440 346 L466 270 L492 346Z"/></g>
+        </svg>
+        <span class="etiqueta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="9" cy="8" r="3"/><circle cx="16" cy="9" r="2.5"/><path d="M3 20c0-3 3-5 6-5s6 2 6 5M14 15c3 0 6 1.5 6 5"/></svg>Hasta 6 personas</span>
+        <div class="sello-precio"><small>Desde</small><b>$95.000</b><small>por noche</small></div>
+      </div>
+      <div class="rv" style="--d:1">
+        <span class="num">Cabaña 03 · Litre</span>
+        <h3>Para juntar a todos</h3>
+        <p>Tres dormitorios, dos baños y un living-comedor con mesa para ocho. Tiene quincho techado al lado, perfecto para el asado de cumpleaños o la junta de amigos.</p>
+        <ul class="carac">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 14h18M5 9V6h14v3"/></svg>3 dormitorios</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 12h16v4a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM6 12V5a2 2 0 0 1 4 0"/></svg>2 baños</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-6 7 6v11"/></svg>Quincho al lado</li>
+        </ul>
+        <div class="tarifas"><div><small>Temporada baja</small><b>$95.000</b> <span>/ noche</span></div><div><small>Temporada alta</small><b>$125.000</b> <span>/ noche</span></div></div>
+        <a class="btn btn-primario" href="#precios" data-cabana="litre">Calcular estadía en Litre</a>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="seccion papel" id="equipamiento">
+  <div class="wrap">
+    <div class="cabecera centro rv">
+      <span class="eyebrow">Equipamiento</span>
+      <h2>Todo listo para no hacer nada</h2>
+      <p class="lead">Lo que encuentras al llegar, incluido en el precio.</p>
+    </div>
+    <div class="bento">
+      <article class="b b-piscina rv">
+        <svg class="ilus" viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="300" fill="#CDE7EC"/>
+          <circle cx="480" cy="70" r="36" fill="#FCE3B0"/>
+          <path d="M0 150 C120 120 260 150 400 128 C480 116 540 130 600 124 V300 H0Z" fill="#B6D1B2"/>
+          <rect x="60" y="170" width="480" height="110" rx="20" fill="#5DB6C9"/>
+          <rect x="60" y="170" width="480" height="110" rx="20" fill="none" stroke="#fff" stroke-width="8"/>
+          <g class="ola" fill="none" stroke="#fff" stroke-opacity=".7" stroke-width="4" stroke-linecap="round"><path d="M100 210 q20-10 40 0 t40 0 t40 0 t40 0"/><path d="M330 250 q20-10 40 0 t40 0 t40 0"/></g>
+          <g class="ola dos" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"><path d="M250 200 q20-10 40 0 t40 0 t40 0"/><path d="M120 256 q20-10 40 0 t40 0"/></g>
+          <g transform="translate(470 120)"><path d="M0 0 L0 60" stroke="#6E4630" stroke-width="4"/><path d="M-50 10 Q0 -40 50 10Z" fill="#E09A3E"/></g>
+          <rect x="420" y="150" width="70" height="12" rx="6" fill="#F7F3EA"/>
+        </svg>
+        <h3>Piscina con vista</h3>
+        <p>12 x 5 metros, con zona baja para niños, reposeras y quitasoles. Abierta de noviembre a marzo, de 10:00 a 20:00.</p>
+      </article>
+      <article class="b b-quincho rv" style="--d:1">
+        <div><h3>Quincho techado</h3><p>Parrilla, horno de barro, mesón y mesa para 12. Se reserva sin costo con un día de anticipación.</p></div>
+        <svg viewBox="0 0 150 150" aria-hidden="true">
+          <rect x="20" y="96" width="110" height="34" rx="6" fill="#6E4630"/>
+          <rect x="26" y="88" width="98" height="12" rx="4" fill="#3B2A20"/>
+          <path class="llama" d="M75 30 C95 55 100 70 92 86 H58 C50 70 56 55 75 30Z" fill="#E09A3E"/>
+          <path class="llama b2" d="M75 52 C86 66 88 76 84 86 H66 C62 76 64 66 75 52Z" fill="#FFCB72"/>
+        </svg>
+      </article>
+      <article class="b rv" style="--d:1">
+        <div class="ic"><svg class="wifi" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 19h.01"/><path d="M8.5 15.5a5 5 0 0 1 7 0"/><path d="M5 12a10 10 0 0 1 14 0"/></svg></div>
+        <h3>Wifi en todo el predio</h3>
+        <p>Fibra de 300 Mb. Sirve para teletrabajar, aunque la idea es que no lo uses.</p>
+      </article>
+      <article class="b rv" style="--d:2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="3" y="7" width="18" height="10" rx="3"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/><path d="M6 7l2-3h8l2 3"/></svg></div>
+        <h3>Estacionamiento</h3>
+        <p>Uno techado junto a cada cabaña, dentro del predio cerrado.</p>
+      </article>
+      <article class="b rv" style="--d:1">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 18v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6M3 14h18M5 9V6h14v3"/></svg></div>
+        <h3>Ropa de cama y toallas</h3>
+        <p>Sábanas de algodón, plumones y toallas de baño y piscina.</p>
+      </article>
+      <article class="b rv" style="--d:2">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M10 5.2C8.7 3.8 6 4.2 5.5 6.5 4 7 3.5 9 4.6 10.2L10 16l5.4-5.8c1.1-1.2.6-3.2-.9-3.7C14 4.2 11.3 3.8 10 5.2z"/><path d="M17 14l4 4M20 14l-3 4"/></svg></div>
+        <h3>Mascotas pequeñas</h3>
+        <p>Bienvenidas en Quillay y Peumo, avisando al reservar.</p>
+      </article>
+      <article class="b rv" style="--d:3">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M4 9h16M8 6h.01M8 13v4"/></svg></div>
+        <h3>Cocina equipada</h3>
+        <p>Refrigerador, encimera, microondas, hervidor, cafetera y vajilla completa.</p>
+      </article>
+      <article class="b rv" style="--d:4">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M12 21V11M12 11c0-4 3-7 7-7 0 4-3 7-7 7zM12 14c0-3-2.5-5-6-5 0 3 2.5 5 6 5z"/></svg></div>
+        <h3>Huerto propio</h3>
+        <p>Huevos de campo y verduras de temporada para comprar en el predio.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="calcu" id="precios">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Calcula tu estadía</span>
+      <h2>Sabe cuánto pagas antes de escribirnos</h2>
+      <p class="lead">Elige cabaña, temporada y noches. El total incluye aseo final, leña y acceso a piscina y quincho.</p>
+    </div>
+    <div class="calcu-grid">
+      <form class="panel-calc rv" id="calc" onsubmit="return false">
+        <fieldset>
+          <legend>1. Cabaña</legend>
+          <div class="opciones">
+            <div class="opcion"><input type="radio" name="cab" id="o-quillay" value="quillay" checked><label for="o-quillay"><b>Quillay</b><span>2 personas</span></label></div>
+            <div class="opcion"><input type="radio" name="cab" id="o-peumo" value="peumo"><label for="o-peumo"><b>Peumo</b><span>4 personas</span></label></div>
+            <div class="opcion"><input type="radio" name="cab" id="o-litre" value="litre"><label for="o-litre"><b>Litre</b><span>6 personas</span></label></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2. Temporada</legend>
+          <div class="opciones temporadas">
+            <div class="opcion"><input type="radio" name="tem" id="t-baja" value="baja" checked><label for="t-baja"><b>Baja</b><span>Mar a nov</span></label></div>
+            <div class="opcion"><input type="radio" name="tem" id="t-alta" value="alta"><label for="t-alta"><b>Alta</b><span>Dic a feb y feriados largos</span></label></div>
+          </div>
+        </fieldset>
+        <fieldset style="margin-bottom:0">
+          <legend>3. Noches</legend>
+          <div class="pasos-noche">
+            <div class="contador">
+              <button type="button" id="menos" aria-label="Quitar una noche">−</button>
+              <input type="number" id="noches" value="2" min="1" max="14" inputmode="numeric" aria-label="Cantidad de noches">
+              <button type="button" id="mas" aria-label="Agregar una noche">+</button>
+            </div>
+            <small>Desde 7 noches: 10% de descuento</small>
+          </div>
+        </fieldset>
+        <ul class="reglas">
+          <li>Check-in 15:00, check-out 12:00</li>
+          <li>Reserva con 30% de abono</li>
+          <li>Mínimo 2 noches en temporada alta</li>
+        </ul>
+      </form>
+
+      <aside class="boleta rv" style="--d:1" aria-live="polite">
+        <h3>Tu estadía</h3>
+        <p class="sub" id="b-sub">Cabaña Quillay · temporada baja</p>
+        <div class="linea"><span>Valor por noche</span><span id="b-noche">$55.000</span></div>
+        <div class="linea"><span id="b-cant">2 noches</span><span id="b-subt">$110.000</span></div>
+        <div class="linea desc" id="b-desc-fila" hidden><span>Descuento 7+ noches (10%)</span><span id="b-desc">−$0</span></div>
+        <div class="total"><span>Total</span><b id="b-total">$110.000</b></div>
+        <p class="aviso-min" id="b-min" hidden>En temporada alta la estadía mínima es de 2 noches. Ajustamos el cálculo.</p>
+        <a class="btn btn-ambar" id="b-wsp" href="https://wa.me/56912345678" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Reservar por WhatsApp</a>
+        <p class="letra">Valor referencial. Confirmamos disponibilidad y fechas por WhatsApp.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="nosotros">
+  <div class="wrap nos">
+    <div class="retrato rv">
+      <svg viewBox="0 0 400 400" aria-hidden="true">
+        <rect width="400" height="400" fill="#DCE6D8"/>
+        <circle cx="300" cy="110" r="50" fill="#F7C77F"/>
+        <path d="M0 260 L80 200 L150 240 L240 160 L320 220 L400 180 V400 H0Z" fill="#B9C7B4"/>
+        <path d="M0 300 C120 270 260 300 400 276 V400 H0Z" fill="#86A584"/>
+        <!-- huerto -->
+        <g stroke="#5C7D62" stroke-width="6" stroke-linecap="round"><path d="M40 330h120M40 352h120M40 374h120"/></g>
+        <g fill="#2F5D46"><circle cx="60" cy="322" r="8"/><circle cx="100" cy="322" r="8"/><circle cx="140" cy="322" r="8"/><circle cx="80" cy="344" r="8"/><circle cx="120" cy="344" r="8"/></g>
+        <!-- anfitriones esquemáticos -->
+        <g transform="translate(220 230)">
+          <circle cx="30" cy="0" r="20" fill="#E7B993"/><path d="M10 26 h40 v70 h-40z" fill="#2F5D46" rx="10"/>
+          <circle cx="90" cy="10" r="18" fill="#D9A47C"/><path d="M72 34 h36 v62 h-36z" fill="#E09A3E"/>
+          <path d="M14 -10c4-16 30-18 34 0-10-6-24-6-34 0z" fill="#3B2A20"/>
+          <path d="M72 6c0-22 36-22 36 0-4-8-30-8-36 0z" fill="#6E4630"/>
+        </g>
+      </svg>
+    </div>
+    <div class="rv" style="--d:1">
+      <span class="eyebrow">Quiénes somos</span>
+      <h2>Una familia que abrió su campo a los viajeros</h2>
+      <p class="lead" style="margin-bottom:28px">Somos Carmen y Rodrigo. Llegamos a Hijuelas a cultivar flores y terminamos construyendo cabañas para que más gente viera estos atardeceres.</p>
+      <p class="cita">Te recibimos en persona, te mostramos el huerto y te dejamos tranquilo el resto del fin de semana.</p>
+      <ol class="linea-t">
+        <li><b>2014 · La primera cabaña</b><span>Quillay, construida con madera de la zona.</span></li>
+        <li><b>2018 · Piscina y quincho</b><span>Para disfrutar el verano sin salir del predio.</span></li>
+        <li><b>2023 · Cabañas familiares</b><span>Peumo y Litre, pensadas para grupos grandes.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="seccion papel" id="actividades">
+  <div class="wrap">
+    <div class="act-cab">
+      <div class="cabecera rv">
+        <span class="eyebrow">Qué hacer cerca</span>
+        <h2>Cerros, flores y buena mesa</h2>
+        <p class="lead">Tiempos aproximados en auto desde las cabañas.</p>
+      </div>
+      <div class="ctrl rv">
+        <button type="button" class="prev" aria-label="Actividad anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="next" aria-label="Actividad siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="pista rv" tabindex="0" aria-label="Actividades cercanas">
+      <article class="act">
+        <svg viewBox="0 0 340 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="340" height="190" fill="#F2DDBB"/><path d="M0 130 L80 60 L140 100 L210 40 L280 100 L340 70 V190 H0Z" fill="#7E9B7E"/><path d="M210 40 L232 60 L210 56 L196 58Z" fill="#fff"/><g fill="#2F5D46"><path d="M40 170 v-40" stroke="#6E4630" stroke-width="5"/><circle cx="40" cy="118" r="20"/><path d="M90 170 v-46" stroke="#6E4630" stroke-width="5"/><circle cx="90" cy="118" r="16"/><path d="M90 120 l-18-16 M90 120 l18-16 M90 120 l0 -22" stroke="#2F5D46" stroke-width="5"/></g><path d="M0 170 H340 V190 H0Z" fill="#5C7D62"/></svg>
+        <div><span class="dist">25 min</span><h3>Parque Nacional La Campana</h3><p>Sector Ocoa, con su bosque de palmas chilenas y senderos para todos los niveles.</p></div>
+      </article>
+      <article class="act">
+        <svg viewBox="0 0 340 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="340" height="190" fill="#F8E3E3"/><g transform="translate(0 0)"><path d="M0 140 H340 V190 H0Z" fill="#9CBF8E"/><g fill="#D9546A"><circle cx="40" cy="120" r="12"/><circle cx="90" cy="110" r="14"/><circle cx="150" cy="122" r="11"/><circle cx="210" cy="108" r="14"/><circle cx="270" cy="118" r="12"/><circle cx="320" cy="110" r="10"/></g><g fill="#F2A541"><circle cx="66" cy="130" r="10"/><circle cx="120" cy="134" r="9"/><circle cx="182" cy="132" r="10"/><circle cx="240" cy="134" r="9"/><circle cx="296" cy="132" r="9"/></g></g><rect x="120" y="30" width="100" height="56" rx="8" fill="#fff" opacity=".85"/><path d="M130 76 L170 40 L210 76Z" fill="#B7D4C2"/></svg>
+        <div><span class="dist">10 min</span><h3>Viveros de Hijuelas</h3><p>La capital de las flores: decenas de viveros abiertos al público para llevarte plantas a buen precio.</p></div>
+      </article>
+      <article class="act">
+        <svg viewBox="0 0 340 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="340" height="190" fill="#D9E7EE"/><path d="M0 110 C80 90 160 120 340 96 V190 H0Z" fill="#A9C3A0"/><path d="M0 150 C100 130 200 160 340 138 V190 H0Z" fill="#6E94B3"/><g class="ola" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"><path d="M30 166 q15-8 30 0 t30 0"/><path d="M200 160 q15-8 30 0 t30 0"/></g></svg>
+        <div><span class="dist">15 min</span><h3>Riberas del Aconcagua</h3><p>Picnic, caminatas al atardecer y avistamiento de aves junto al río.</p></div>
+      </article>
+      <article class="act">
+        <svg viewBox="0 0 340 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="340" height="190" fill="#FBEBD3"/><g transform="translate(110 40)"><ellipse cx="60" cy="110" rx="80" ry="14" fill="#E2C79E"/><path d="M10 50 h100 a50 50 0 0 1 -100 0z" fill="#fff"/><path d="M10 50 h100" stroke="#C27A1A" stroke-width="4"/><circle cx="44" cy="40" r="10" fill="#4F6E5E"/><circle cx="66" cy="36" r="12" fill="#7E9B7E"/><circle cx="80" cy="44" r="8" fill="#E09A3E"/></g></svg>
+        <div><span class="dist">20 min</span><h3>Paltas y fruta de La Cruz</h3><p>Ferias y puestos camineros de palta Hass, chirimoyas y lúcumas del valle.</p></div>
+      </article>
+      <article class="act">
+        <svg viewBox="0 0 340 190" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="340" height="190" fill="#1F3B4D"/><g fill="#fff"><circle class="estrella" cx="40" cy="30" r="2"/><circle class="estrella" cx="100" cy="60" r="1.4"/><circle class="estrella" cx="180" cy="26" r="1.8"/><circle class="estrella" cx="260" cy="50" r="1.4"/><circle class="estrella" cx="310" cy="20" r="2"/><circle class="estrella" cx="220" cy="80" r="1.2"/></g><circle cx="280" cy="40" r="16" fill="#F7E7C0"/><path d="M0 150 L90 100 L170 140 L250 90 L340 130 V190 H0Z" fill="#15261D"/></svg>
+        <div><span class="dist">En la cabaña</span><h3>Noche de estrellas</h3><p>Lejos de las luces de la ciudad: te prestamos mantas y una guía del cielo austral.</p></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Galería</span>
+      <h2>Así se ve un fin de semana aquí</h2>
+    </div>
+    <div class="galeria">
+      <figure class="foto g1 rv">
+        <svg viewBox="0 0 600 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="gg1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F3C98F"/><stop offset="1" stop-color="#F7E6CB"/></linearGradient></defs>
+          <rect width="600" height="500" fill="url(#gg1)"/>
+          <path d="M0 260 L100 190 L190 240 L300 150 L400 230 L500 180 L600 220 V500 H0Z" fill="#B8A79A"/>
+          <path d="M0 320 C160 280 360 320 600 290 V500 H0Z" fill="#86A584"/>
+          <rect x="0" y="360" width="600" height="140" fill="#D9C8A8"/>
+          <g stroke="#B79E7A" stroke-width="3"><path d="M0 390h600M0 430h600M0 470h600"/></g>
+          <g transform="translate(120 300)"><rect x="0" y="40" width="160" height="12" rx="6" fill="#6E4630"/><path d="M10 52v50M150 52v50" stroke="#6E4630" stroke-width="8"/><rect x="40" y="16" width="16" height="24" rx="3" fill="#C9485B"/><rect x="62" y="22" width="14" height="18" rx="3" fill="#C9485B" opacity=".8"/></g>
+          <g transform="translate(340 260)"><rect x="0" y="70" width="70" height="40" rx="8" fill="#F7F3EA"/><rect x="0" y="20" width="16" height="70" rx="6" fill="#F7F3EA"/><rect x="100" y="70" width="70" height="40" rx="8" fill="#F7F3EA"/><rect x="100" y="20" width="16" height="70" rx="6" fill="#F7F3EA"/></g>
+        </svg>
+        <figcaption>Terraza al atardecer</figcaption>
+      </figure>
+      <figure class="foto rv" style="--d:1">
+        <svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="240" fill="#5DB6C9"/><g class="ola" fill="none" stroke="#fff" stroke-opacity=".6" stroke-width="4" stroke-linecap="round"><path d="M20 80 q20-10 40 0 t40 0 t40 0"/><path d="M140 150 q20-10 40 0 t40 0 t40 0"/></g><circle cx="80" cy="170" r="26" fill="#F7F3EA"/><circle cx="80" cy="170" r="14" fill="#5DB6C9"/><path d="M58 160 l44 20" stroke="#E09A3E" stroke-width="6"/></svg>
+        <figcaption>Piscina</figcaption>
+      </figure>
+      <figure class="foto rv" style="--d:2">
+        <svg viewBox="0 0 300 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="240" fill="#3B2A20"/><rect x="40" y="40" width="220" height="140" rx="10" fill="#6E4630"/><rect x="70" y="70" width="160" height="80" rx="40" fill="#2B1E16"/><path class="llama" d="M150 86 C168 104 172 120 164 140 H136 C128 120 132 104 150 86Z" fill="#E09A3E"/><path class="llama b2" d="M150 106 C158 116 160 126 156 140 H144 C140 126 142 116 150 106Z" fill="#FFCB72"/></svg>
+        <figcaption>Horno de barro</figcaption>
+      </figure>
+      <figure class="foto g4 rv" style="--d:3">
+        <svg viewBox="0 0 600 240" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="600" height="240" fill="#F7F3EA"/><rect x="0" y="180" width="600" height="60" fill="#D9C8A8"/><rect x="60" y="40" width="150" height="110" rx="6" fill="#BFD7E0"/><path d="M60 120 L110 80 L150 106 L210 70 V150 H60Z" fill="#8C93AE"/><path d="M135 40v110M60 95h150" stroke="#F7F3EA" stroke-width="6"/><rect x="280" y="110" width="240" height="70" rx="14" fill="#2F5D46"/><rect x="290" y="90" width="100" height="36" rx="12" fill="#3C7058"/><rect x="400" y="90" width="110" height="36" rx="12" fill="#3C7058"/><rect x="420" y="40" width="70" height="40" rx="4" fill="#E09A3E" opacity=".25"/></svg>
+        <figcaption>Living de Peumo</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="resenas" id="opiniones" aria-label="Opiniones de huéspedes">
+  <div class="wrap">
+    <div class="cabecera centro rv">
+      <span class="eyebrow">Opiniones de huéspedes</span>
+      <h2>Vuelven, y traen a la familia</h2>
+    </div>
+  </div>
+  <div class="marq rv">
+    <div class="carril">
+      <div class="grupo">
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“La vista desde la cama de Quillay es impagable. Carmen nos dejó pan amasado de bienvenida. Volvemos para el aniversario.”</p><footer><i>JM</i><div><b>Javiera y Martín</b>Viña del Mar · Cabaña Quillay</div></footer></article>
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Fuimos con tres niños y no quisieron salir de la piscina. Todo limpio, la cocina completa y el quincho impecable.”</p><footer><i style="background:#E09A3E;color:#15261D">CR</i><div><b>Claudia R.</b>Santiago · Cabaña Peumo</div></footer></article>
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Celebramos los 60 de mi papá en Litre. Doce personas en el quincho, asado y estrellas. Organización perfecta.”</p><footer><i style="background:#4F6E5E">FA</i><div><b>Felipe A.</b>Quillota · Cabaña Litre</div></footer></article>
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★☆</div><p>“Muy tranquilo y bien ubicado para ir a La Campana. El camino tiene un tramo de tierra, pero se llega sin problema.”</p><footer><i style="background:#8A5A3B">PS</i><div><b>Pablo S.</b>Valparaíso · Cabaña Peumo</div></footer></article>
+      </div>
+      <div class="grupo" aria-hidden="true">
+        <article class="res"><div class="estrellas">★★★★★</div><p>“La vista desde la cama de Quillay es impagable. Carmen nos dejó pan amasado de bienvenida. Volvemos para el aniversario.”</p><footer><i>JM</i><div><b>Javiera y Martín</b>Viña del Mar · Cabaña Quillay</div></footer></article>
+        <article class="res"><div class="estrellas">★★★★★</div><p>“Fuimos con tres niños y no quisieron salir de la piscina. Todo limpio, la cocina completa y el quincho impecable.”</p><footer><i style="background:#E09A3E;color:#15261D">CR</i><div><b>Claudia R.</b>Santiago · Cabaña Peumo</div></footer></article>
+        <article class="res"><div class="estrellas">★★★★★</div><p>“Celebramos los 60 de mi papá en Litre. Doce personas en el quincho, asado y estrellas. Organización perfecta.”</p><footer><i style="background:#4F6E5E">FA</i><div><b>Felipe A.</b>Quillota · Cabaña Litre</div></footer></article>
+        <article class="res"><div class="estrellas">★★★★☆</div><p>“Muy tranquilo y bien ubicado para ir a La Campana. El camino tiene un tramo de tierra, pero se llega sin problema.”</p><footer><i style="background:#8A5A3B">PS</i><div><b>Pablo S.</b>Valparaíso · Cabaña Peumo</div></footer></article>
+      </div>
+    </div>
+  </div>
+  <div class="marq inv rv" style="--d:1">
+    <div class="carril">
+      <div class="grupo">
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Fui a teletrabajar una semana y el wifi funcionó perfecto. En las tardes, piscina y atardecer. Lo recomiendo.”</p><footer><i style="background:#2B4A5E">DV</i><div><b>Daniela V.</b>Santiago · Cabaña Quillay</div></footer></article>
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Reservar por WhatsApp fue rapidísimo. Nos mandaron la ubicación y hasta recomendaciones de dónde comprar paltas.”</p><footer><i style="background:#C9485B">GL</i><div><b>Gonzalo L.</b>Los Andes · Cabaña Peumo</div></footer></article>
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“Llevamos a nuestro perro y fue bienvenido. Mucho espacio para correr y cero ruido en la noche.”</p><footer><i style="background:#2F5D46">AM</i><div><b>Antonia M.</b>Concón · Cabaña Quillay</div></footer></article>
+        <article class="res"><div class="estrellas" aria-label="5 de 5">★★★★★</div><p>“La estufa a leña en invierno es otra cosa. Nos dejaron la leña lista. Es nuestro panorama fijo de julio.”</p><footer><i style="background:#6E4630">RT</i><div><b>Roberto T.</b>Quilpué · Cabaña Litre</div></footer></article>
+      </div>
+      <div class="grupo" aria-hidden="true">
+        <article class="res"><div class="estrellas">★★★★★</div><p>“Fui a teletrabajar una semana y el wifi funcionó perfecto. En las tardes, piscina y atardecer. Lo recomiendo.”</p><footer><i style="background:#2B4A5E">DV</i><div><b>Daniela V.</b>Santiago · Cabaña Quillay</div></footer></article>
+        <article class="res"><div class="estrellas">★★★★★</div><p>“Reservar por WhatsApp fue rapidísimo. Nos mandaron la ubicación y hasta recomendaciones de dónde comprar paltas.”</p><footer><i style="background:#C9485B">GL</i><div><b>Gonzalo L.</b>Los Andes · Cabaña Peumo</div></footer></article>
+        <article class="res"><div class="estrellas">★★★★★</div><p>“Llevamos a nuestro perro y fue bienvenido. Mucho espacio para correr y cero ruido en la noche.”</p><footer><i style="background:#2F5D46">AM</i><div><b>Antonia M.</b>Concón · Cabaña Quillay</div></footer></article>
+        <article class="res"><div class="estrellas">★★★★★</div><p>“La estufa a leña en invierno es otra cosa. Nos dejaron la leña lista. Es nuestro panorama fijo de julio.”</p><footer><i style="background:#6E4630">RT</i><div><b>Roberto T.</b>Quilpué · Cabaña Litre</div></footer></article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion papel" id="preguntas">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Antes de armar el bolso</h2>
+    </div>
+    <div class="faq-grid rv">
+      <div>
+        <details open><summary>¿Cómo reservo?</summary><p>Escríbenos por WhatsApp con la cabaña y las fechas. Te confirmamos disponibilidad y reservas con un abono del 30% por transferencia.</p></details>
+        <details><summary>¿Qué fechas son temporada alta?</summary><p>Del 15 de diciembre al 28 de febrero, Fiestas Patrias, Semana Santa y fines de semana largos. El resto del año es temporada baja.</p></details>
+        <details><summary>¿Puedo cancelar?</summary><p>Hasta 10 días antes de la llegada te devolvemos el abono completo. Después, puedes cambiar la fecha una vez sin costo dentro de los 6 meses siguientes.</p></details>
+      </div>
+      <div>
+        <details><summary>¿El camino es de tierra?</summary><p>Los últimos 2 km son de tierra compactada, aptos para cualquier auto. Te enviamos la ubicación exacta al confirmar la reserva.</p></details>
+        <details><summary>¿Se aceptan mascotas?</summary><p>Sí, mascotas pequeñas en Quillay y Peumo, avisando al reservar. Te pedimos traer su cama y mantenerlas fuera de la piscina.</p></details>
+        <details><summary>¿Hay almacén cerca?</summary><p>A 10 minutos tienes almacenes y un supermercado en el centro de Hijuelas. También vendemos huevos de campo y verduras del huerto según temporada.</p></details>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="contacto">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Contacto</span>
+      <h2>Te esperamos camino a la cordillera</h2>
+      <p class="lead">A 10 minutos del centro de Hijuelas, saliendo de la Ruta 5 Norte.</p>
+    </div>
+    <div class="contacto">
+      <div class="mapa rv" role="img" aria-label="Mapa ilustrado: desde la Ruta 5 Norte por Hijuelas hasta Cabañas Valle Alto, al pie de los cerros">
+        <svg viewBox="0 0 640 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="640" height="460" fill="#E9E4D6"/>
+          <path d="M380 0 L640 0 L640 460 L520 460 C500 380 460 330 470 260 C480 180 420 120 380 0Z" fill="#CFD8C3"/>
+          <g fill="#B8C6AB"><path d="M470 120 l40-60 40 60z"/><path d="M540 170 l36-54 36 54z"/><path d="M500 240 l30-44 30 44z"/></g>
+          <path d="M60 0 C80 120 40 220 70 320 C90 390 70 430 80 460" fill="none" stroke="#9CC4D6" stroke-width="18" stroke-linecap="round"/>
+          <path d="M150 0 V460" stroke="#fff" stroke-width="22"/>
+          <path d="M150 0 V460" stroke="#E7C46A" stroke-width="4" stroke-dasharray="14 12"/>
+          <path d="M150 250 C240 250 280 200 340 200 C400 200 420 170 470 150" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+          <path d="M150 250 C240 250 280 200 340 200 C400 200 420 170 470 150" fill="none" stroke="#2F5D46" stroke-width="4" stroke-linecap="round" stroke-dasharray="2 10"/>
+          <g fill="#D8CDB7"><rect x="180" y="270" width="40" height="30" rx="4"/><rect x="230" y="276" width="30" height="24" rx="4"/><rect x="190" y="310" width="60" height="26" rx="4"/></g>
+          <text x="166" y="30" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#535C55">Ruta 5 Norte</text>
+          <text x="180" y="356" font-family="Karla, sans-serif" font-size="14" font-weight="700" fill="#535C55">Hijuelas centro</text>
+          <text x="250" y="186" font-family="Karla, sans-serif" font-size="13" font-weight="700" fill="#2F5D46">Camino de ejemplo</text>
+          <text x="40" y="450" font-family="Karla, sans-serif" font-size="13" font-weight="700" fill="#4B7F96">Río Aconcagua</text>
+          <g transform="translate(470 150)"><ellipse cx="0" cy="4" rx="16" ry="5" fill="#15261D" opacity=".2"/><g class="pin"><path d="M0 0c-16-18-24-28-24-42a24 24 0 0 1 48 0c0 14-8 24-24 42z" fill="#E09A3E"/><circle cx="0" cy="-42" r="9" fill="#15261D"/></g></g>
+          <g transform="translate(390 172)"><rect width="160" height="40" rx="12" fill="#FFFDF8" stroke="#D8CDB7"/><text x="80" y="25" text-anchor="middle" font-family="Zilla Slab, serif" font-size="15" font-weight="700" fill="#15261D">Cabañas Valle Alto</text></g>
+        </svg>
+      </div>
+      <div class="form rv" style="--d:1">
+        <h3>Escríbenos</h3>
+        <p>Formulario de muestra. Para reservar usa WhatsApp.</p>
+        <label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled>
+        <label for="f">Fechas</label><input id="f" placeholder="Ej.: 14 al 16 de febrero" disabled>
+        <label for="m">Mensaje</label><textarea id="m" placeholder="¿Cuántas personas vienen?" disabled></textarea>
+        <a class="btn btn-primario" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20reservar%20una%20caba%C3%B1a%20en%20Valle%20Alto" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Reservar por WhatsApp</a>
+        <div class="datos">
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Dirección</small>Camino de ejemplo km 4, Hijuelas</div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Teléfono y WhatsApp</small><a href="https://wa.me/56912345678" target="_blank" rel="noopener">+56 9 1234 5678</a></div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><small>Correo</small><a href="mailto:reservas@cabanasvallealto.cl">reservas@cabanasvallealto.cl</a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="wrap">
+    <div><h4>Cabañas Valle Alto</h4><p>Cabañas para 2, 4 y 6 personas en Hijuelas, camino a la cordillera.</p></div>
+    <div><h4>Visítanos</h4><p>Camino de ejemplo km 4, Hijuelas</p><p>Check-in 15:00 · Check-out 12:00</p></div>
+    <div><h4>Contacto</h4><p><a href="https://wa.me/56912345678" target="_blank" rel="noopener">+56 9 1234 5678</a></p><p><a href="mailto:reservas@cabanasvallealto.cl">reservas@cabanasvallealto.cl</a></p></div>
+    <div><h4>Explora</h4><p><a href="#servicios">Cabañas</a></p><p><a href="#precios">Calcula tu estadía</a></p><p><a href="#actividades">Qué hacer</a></p></div>
+    <div class="legal">© 2026 Cabañas Valle Alto · Sitio de demostración con datos ficticios · Diseño de OgasDigital.</div>
+  </div>
+</footer>
+
+<div style="position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:#14181F;color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font:500 13px Inter,system-ui,sans-serif;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)"><span><b>Proyecto de demostración</b> · negocio ficticio</span><a href="../#trabajos" style="background:#fff;color:#14181F;text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap">Volver a OgasDigital</a></div>
+<a class="btn flotante" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20reservar%20una%20caba%C3%B1a%20en%20Valle%20Alto" target="_blank" rel="noopener" aria-label="Reservar por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span>Reservar</span></a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var fmt = function(n){ return '$' + Math.round(n).toLocaleString('es-CL'); };
+
+  // Menú móvil
+  var bt = document.querySelector('.hamb'), mn = document.getElementById('menu');
+  function cerrar(){ bt.setAttribute('aria-expanded','false'); bt.setAttribute('aria-label','Abrir menú'); mn.classList.remove('abierto'); }
+  bt.addEventListener('click', function(){
+    var abierto = bt.getAttribute('aria-expanded') === 'true';
+    if (abierto) { cerrar(); return; }
+    bt.setAttribute('aria-expanded','true'); bt.setAttribute('aria-label','Cerrar menú'); mn.classList.add('abierto');
+  });
+  mn.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', cerrar); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mn.classList.contains('abierto')){ cerrar(); bt.focus(); } });
+
+  // Aparición al hacer scroll
+  var rvs = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) { rvs.forEach(function(el){ el.classList.add('on'); }); }
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    rvs.forEach(function(el){ io.observe(el); });
+  }
+
+  // Contadores
+  if (!reduce && 'IntersectionObserver' in window) {
+    var ioC = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(!e.isIntersecting) return; ioC.unobserve(e.target);
+      var el = e.target, fin = +el.dataset.to, t0 = null, dur = 1500;
+      function paso(t){ if(!t0) t0 = t; var p = Math.min((t - t0)/dur, 1); el.textContent = Math.round(fin * (1 - Math.pow(1 - p, 3))).toLocaleString('es-CL'); if(p < 1) requestAnimationFrame(paso); }
+      el.textContent = '0'; requestAnimationFrame(paso);
+    }); }, {threshold:.6});
+    document.querySelectorAll('.cnt').forEach(function(c){ ioC.observe(c); });
+  }
+
+  // Parallax suave del paisaje
+  var capas = document.querySelectorAll('.capa'), hero = document.querySelector('.hero');
+  if (!reduce) {
+    var pend = false;
+    window.addEventListener('scroll', function(){
+      if (pend) return; pend = true;
+      requestAnimationFrame(function(){
+        var y = window.scrollY;
+        if (y < hero.offsetHeight + 200) capas.forEach(function(c){ c.style.transform = 'translate3d(0,' + (y * +c.dataset.vel) + 'px,0)'; });
+        pend = false;
+      });
+    }, {passive:true});
+  }
+
+  // Calculadora de estadía
+  var tarifas = { quillay:{nombre:'Quillay', baja:55000, alta:70000}, peumo:{nombre:'Peumo', baja:75000, alta:95000}, litre:{nombre:'Litre', baja:95000, alta:125000} };
+  var form = document.getElementById('calc'), inp = document.getElementById('noches');
+  var el = function(id){ return document.getElementById(id); };
+  function calcular(){
+    var cab = form.querySelector('input[name="cab"]:checked').value;
+    var tem = form.querySelector('input[name="tem"]:checked').value;
+    var n = parseInt(inp.value, 10); if (isNaN(n)) n = 1; n = Math.max(1, Math.min(14, n));
+    var ajustado = false;
+    if (tem === 'alta' && n < 2) { n = 2; ajustado = true; }
+    inp.value = n;
+    var noche = tarifas[cab][tem], subt = noche * n, desc = n >= 7 ? Math.round(subt * 0.10) : 0, total = subt - desc;
+    el('b-sub').textContent = 'Cabaña ' + tarifas[cab].nombre + ' · temporada ' + tem;
+    el('b-noche').textContent = fmt(noche);
+    el('b-cant').textContent = n + (n === 1 ? ' noche' : ' noches');
+    el('b-subt').textContent = fmt(subt);
+    el('b-desc-fila').hidden = desc === 0;
+    el('b-desc').textContent = '−' + fmt(desc);
+    el('b-min').hidden = !ajustado;
+    var tot = el('b-total'); tot.textContent = fmt(total);
+    if (!reduce) { tot.classList.add('pulsa'); setTimeout(function(){ tot.classList.remove('pulsa'); }, 220); }
+    var msg = 'Hola, quiero reservar la cabaña ' + tarifas[cab].nombre + ' por ' + n + (n === 1 ? ' noche' : ' noches') + ' en temporada ' + tem + ' (total estimado ' + fmt(total) + '). ¿Tienen disponibilidad?';
+    el('b-wsp').href = 'https://wa.me/56912345678?text=' + encodeURIComponent(msg);
+  }
+  form.addEventListener('change', calcular);
+  inp.addEventListener('input', function(){ if (inp.value !== '') calcular(); });
+  el('menos').addEventListener('click', function(){ inp.value = Math.max(1, (parseInt(inp.value,10)||1) - 1); calcular(); });
+  el('mas').addEventListener('click', function(){ inp.value = Math.min(14, (parseInt(inp.value,10)||1) + 1); calcular(); });
+  document.querySelectorAll('[data-cabana]').forEach(function(a){
+    a.addEventListener('click', function(){ var r = document.getElementById('o-' + a.dataset.cabana); r.checked = true; calcular(); });
+  });
+  calcular();
+
+  // Actividades: botones del carrusel
+  var pista = document.querySelector('.pista');
+  function mover(dir){
+    var w = pista.querySelector('.act').getBoundingClientRect().width + 20;
+    pista.scrollBy({left: dir * w, behavior: reduce ? 'auto' : 'smooth'});
+  }
+  document.querySelector('.ctrl .prev').addEventListener('click', function(){ mover(-1); });
+  document.querySelector('.ctrl .next').addEventListener('click', function(){ mover(1); });
+})();
+</script>
+</body>
+</html>

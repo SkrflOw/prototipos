@@ -1,0 +1,919 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kaiyo Sushi · Sushi y delivery en Quillota</title>
+<meta name="description" content="Kaiyo Sushi: rolls, hand rolls, gyozas y promos para compartir. Delivery en Quillota de martes a domingo. Arma tu pedido y envíalo por WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@600;800&family=Work+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#C8372D; --acento-osc:#16202E; --fondo:#F4EFE6; --papel:#FBF8F2;
+  --tinta:#15171C; --suave:#585450; --borde:rgba(21,23,28,.11); --blanco:#fff;
+  --salmon:#F08A68; --palta:#8DB255; --oro:#D9A441; --nori:#1F2A24; --arroz:#FFFBF3;
+  --titulo:'Shippori Mincho B1',Georgia,serif; --radio:18px;
+  --suave-ease:cubic-bezier(.22,.61,.36,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:'Work Sans',system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:clip}
+a{color:inherit}
+img,svg{display:block}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);letter-spacing:-.01em;margin:0;font-weight:800}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--acento);margin-bottom:16px}
+.eyebrow:before{content:"";width:26px;height:2px;background:currentColor}
+:focus-visible{outline:3px solid var(--oro);outline-offset:3px;border-radius:6px}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+.aviso{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:var(--tinta);color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font-size:13px;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)}
+.aviso b{font-weight:600}
+.aviso a{background:#fff;color:var(--tinta);text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;font-family:inherit;transition:transform .25s var(--suave-ease),background-color .25s ease,box-shadow .25s ease,color .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:19px;height:19px;flex:none}
+.btn-primario{background:var(--acento);color:#fff;box-shadow:0 14px 30px -14px rgba(200,55,45,.8)}
+.btn-primario:hover{background:#A92A21}
+.btn-claro{border-color:rgba(255,255,255,.45);color:#fff}
+.btn-claro:hover{background:rgba(255,255,255,.1)}
+.btn-borde{border-color:currentColor}
+.btn-chico{padding:10px 18px;font-size:14px}
+
+/* Barra y navegación */
+.barra-sup{background:var(--acento);color:#fff;font-size:13px}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:36px;align-items:center;overflow:hidden;white-space:nowrap}
+.barra-sup b{font-weight:600}
+nav{position:sticky;top:0;z-index:40;background:var(--acento-osc);color:#fff;border-bottom:1px solid rgba(255,255,255,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:42px;height:42px}
+.logo span{font:800 1.25rem var(--titulo);white-space:nowrap}
+.logo small{display:block;font:500 11px 'Work Sans',sans-serif;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.6)}
+.menu{display:flex;gap:28px;font-size:15px}
+.menu a{text-decoration:none;color:rgba(255,255,255,.78);position:relative;padding:6px 0}
+.menu a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--acento);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--suave-ease)}
+.menu a:hover{color:#fff}
+.menu a:hover:after{transform:scaleX(1)}
+.nav-der{display:flex;align-items:center;gap:10px}
+.hamb{display:none;width:44px;height:44px;border-radius:12px;border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;cursor:pointer;place-items:center}
+.hamb svg{width:22px;height:22px}
+
+/* Hero */
+.hero{position:relative;background:var(--acento-osc);color:#fff;overflow:hidden;min-height:calc(100vh - 108px);display:flex;align-items:center;padding:56px 0 0}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;width:100%}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4.5rem);line-height:1.04}
+.hero h1 em{font-style:normal;color:var(--salmon)}
+.hero .bajada{font-size:1.15rem;color:rgba(255,255,255,.78);max-width:31em;margin:24px 0 34px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.hero-datos{display:flex;gap:34px;margin-top:44px;padding-top:26px;border-top:1px solid rgba(255,255,255,.14);flex-wrap:wrap}
+.hero-datos div{font-size:13px;color:rgba(255,255,255,.66)}
+.hero-datos strong{display:block;font:800 1.7rem var(--titulo);color:#fff}
+.kanji{position:absolute;right:18px;top:40px;writing-mode:vertical-rl;font:800 clamp(4rem,9vw,8rem)/1 var(--titulo);color:rgba(255,255,255,.04);z-index:1;user-select:none}
+.arte{position:relative;padding-bottom:40px}
+.arte svg{width:100%;height:auto;overflow:visible}
+.etiqueta{position:absolute;background:#fff;color:var(--tinta);border-radius:16px;padding:12px 16px;box-shadow:0 18px 36px -16px rgba(0,0,0,.55);font-size:14px;line-height:1.35}
+.etiqueta small{display:block;color:var(--suave);font-size:12px}
+.etiqueta.a{right:4%;top:4%}
+.etiqueta.b{right:2%;bottom:16%}
+.estrellas{color:var(--oro);letter-spacing:1px}
+/* animaciones hero */
+@keyframes deriva{from{transform:translateX(0)}to{transform:translateX(-200px)}}
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+@keyframes vapor{0%{opacity:0;transform:translateY(8px)}40%{opacity:.7}100%{opacity:0;transform:translateY(-26px)}}
+@keyframes late{0%,100%{transform:scale(1);opacity:.95}50%{transform:scale(1.04);opacity:1}}
+@keyframes pulso{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+.ola1{animation:deriva 14s linear infinite}
+.ola2{animation:deriva 20s linear infinite reverse}
+.ola3{animation:deriva 26s linear infinite}
+.flota{animation:flota 6s ease-in-out infinite;transform-box:fill-box}
+.flota.d2{animation-delay:-2s}
+.flota.d3{animation-delay:-4s}
+.vapor path{animation:vapor 3.2s ease-out infinite;transform-box:fill-box}
+.vapor path:nth-child(2){animation-delay:1s}
+.vapor path:nth-child(3){animation-delay:2s}
+.sol{animation:late 7s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.etiqueta{animation:flota 7s ease-in-out infinite}
+.etiqueta.b{animation-delay:-3s}
+
+/* Marquesina */
+.marquesina{background:var(--acento);color:#fff;overflow:hidden;padding:16px 0;white-space:nowrap}
+.marquesina .pista{display:inline-flex;gap:40px;animation:deriva-m 32s linear infinite}
+.marquesina span{font:800 1.3rem var(--titulo);display:inline-flex;align-items:center;gap:40px}
+.marquesina span:after{content:"";width:10px;height:10px;border-radius:50%;background:var(--oro)}
+@keyframes deriva-m{to{transform:translateX(-50%)}}
+
+/* Secciones */
+.seccion{padding:110px 0}
+.cabecera{max-width:660px;margin-bottom:48px}
+.cabecera.centro{margin-left:auto;margin-right:auto;text-align:center}
+.cabecera.centro .eyebrow:after{content:"";width:26px;height:2px;background:currentColor}
+h2{font-size:clamp(2rem,4.2vw,3.3rem);line-height:1.08}
+.cabecera p{color:var(--suave);font-size:1.08rem;margin:16px 0 0}
+
+/* Bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:minmax(200px,auto);gap:18px}
+.celda{background:var(--blanco);border:1px solid var(--borde);border-radius:var(--radio);padding:28px;position:relative;overflow:hidden;transition:transform .35s var(--suave-ease),box-shadow .35s ease}
+.celda:hover{transform:translateY(-5px);box-shadow:0 26px 44px -26px rgba(22,32,46,.45)}
+.celda h3{font-size:1.35rem;margin:0 0 8px}
+.celda p{margin:0;color:var(--suave)}
+.celda.grande{grid-column:span 2;grid-row:span 2;background:var(--acento-osc);color:#fff;display:flex;flex-direction:column;justify-content:flex-end;min-height:420px}
+.celda.grande p{color:rgba(255,255,255,.75);max-width:26em}
+.celda.grande svg.fondo{position:absolute;inset:0;width:100%;height:100%}
+.celda.grande .txt{position:relative}
+.celda.ancha{grid-column:span 2}
+.celda.roja{background:var(--acento);color:#fff;border:0}
+.celda.roja p{color:rgba(255,255,255,.85)}
+.cifra{font:800 3.2rem/1 var(--titulo);margin-bottom:10px;display:block}
+.celda .cifra small{font-size:1.4rem}
+.celda.ancha{display:grid;grid-template-columns:1fr 150px;gap:18px;align-items:center}
+.celda.ancha svg{width:150px;height:auto}
+
+/* Carta con pestañas */
+.carta-fondo{background:var(--papel);border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
+.carta{display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:start}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:26px;padding:6px;background:#fff;border:1px solid var(--borde);border-radius:999px;width:max-content;max-width:100%}
+.tab{font:600 15px 'Work Sans',sans-serif;padding:11px 20px;border-radius:999px;border:0;background:transparent;color:var(--suave);cursor:pointer;transition:background-color .25s ease,color .25s ease}
+.tab:hover{color:var(--tinta)}
+.tab[aria-selected="true"]{background:var(--acento-osc);color:#fff}
+.panel{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.panel[hidden]{display:none}
+.panel.entra .plato{animation:entra .5s var(--suave-ease) both}
+.panel.entra .plato:nth-child(2){animation-delay:.06s}
+.panel.entra .plato:nth-child(3){animation-delay:.12s}
+.panel.entra .plato:nth-child(4){animation-delay:.18s}
+.panel.entra .plato:nth-child(5){animation-delay:.24s}
+.panel.entra .plato:nth-child(6){animation-delay:.3s}
+@keyframes entra{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.plato{display:grid;grid-template-columns:86px 1fr;gap:16px;background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:16px;transition:transform .3s var(--suave-ease),box-shadow .3s ease}
+.plato:hover{transform:translateY(-4px);box-shadow:0 22px 36px -24px rgba(22,32,46,.5)}
+.plato .mini{width:86px;height:86px;border-radius:14px;background:var(--fondo);display:grid;place-items:center}
+.plato .mini svg{width:70px;height:70px;transition:transform .5s var(--suave-ease)}
+.plato:hover .mini svg{transform:rotate(-12deg) scale(1.06)}
+.plato h3{font-size:1.12rem;margin:0}
+.plato p{margin:4px 0 10px;font-size:14px;color:var(--suave);line-height:1.5}
+.plato .pie{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.precio{font:800 1.15rem var(--titulo)}
+.plato .tag{font-size:12px;color:var(--suave);margin-left:6px;font-family:'Work Sans',sans-serif;font-weight:500}
+.agregar{font:600 13px 'Work Sans',sans-serif;border:1.5px solid var(--acento);color:var(--acento);background:#fff;border-radius:999px;padding:7px 14px;cursor:pointer;transition:background-color .2s ease,color .2s ease,transform .2s ease}
+.agregar:hover{background:var(--acento);color:#fff}
+.agregar.ok{background:var(--palta);border-color:var(--palta);color:#16202E}
+.destacado{grid-column:1/-1;grid-template-columns:140px 1fr;background:var(--acento-osc);color:#fff;border:0}
+.destacado p{color:rgba(255,255,255,.75)}
+.destacado .mini{width:140px;height:110px;background:rgba(255,255,255,.06)}
+.destacado .mini svg{width:120px;height:100px}
+.destacado .agregar{background:transparent;color:#fff;border-color:#fff}
+.destacado .agregar:hover{background:#fff;color:var(--acento-osc)}
+
+/* Pedido */
+.pedido{position:sticky;top:96px;background:#fff;border:1px solid var(--borde);border-radius:22px;padding:24px;box-shadow:0 24px 50px -34px rgba(22,32,46,.5)}
+.pedido h3{font-size:1.35rem;display:flex;justify-content:space-between;align-items:center}
+.pedido h3 span{font:600 12px 'Work Sans',sans-serif;background:var(--fondo);padding:4px 10px;border-radius:999px;color:var(--suave)}
+.pedido ul{list-style:none;margin:16px 0;padding:0;max-height:300px;overflow:auto}
+.pedido li{display:flex;align-items:center;gap:10px;padding:10px 0;border-bottom:1px dashed var(--borde);font-size:14px}
+.pedido li b{flex:1;font-weight:500}
+.cant{display:flex;align-items:center;gap:6px}
+.cant button{width:28px;height:28px;border-radius:50%;border:1px solid var(--borde);background:var(--fondo);cursor:pointer;font:600 15px 'Work Sans',sans-serif;color:var(--tinta)}
+.cant button:hover{border-color:var(--acento);color:var(--acento)}
+.vacio{color:var(--suave);font-size:14px;padding:18px;background:var(--fondo);border-radius:14px;text-align:center;margin:16px 0}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding-top:6px;font-weight:600}
+.total strong{font:800 1.6rem var(--titulo)}
+.pedido .nota{font-size:12.5px;color:var(--suave);margin:6px 0 16px}
+.pedido .btn{width:100%}
+.btn[aria-disabled="true"]{opacity:.45;pointer-events:none;box-shadow:none}
+
+/* Delivery */
+.delivery{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.mapa-cob{background:#fff;border:1px solid var(--borde);border-radius:26px;padding:14px;box-shadow:0 30px 60px -40px rgba(22,32,46,.6)}
+.mapa-cob svg{width:100%;height:auto;border-radius:18px}
+.zona{transition:opacity .35s ease}
+.mapa-cob.foco .zona{opacity:.25}
+.mapa-cob.foco .zona.activa{opacity:1}
+.pin-pulso{animation:pulso 2.4s ease-out infinite;transform-box:fill-box;transform-origin:center}
+.zonas{display:grid;gap:12px;margin-bottom:28px}
+.zonas button{display:grid;grid-template-columns:16px 1fr auto;gap:14px;align-items:center;text-align:left;width:100%;background:#fff;border:1px solid var(--borde);border-radius:16px;padding:16px 18px;cursor:pointer;font:inherit;color:inherit;transition:transform .3s var(--suave-ease),border-color .3s ease}
+.zonas button:hover,.zonas button[aria-pressed="true"]{transform:translateX(6px);border-color:var(--acento)}
+.zonas i{width:16px;height:16px;border-radius:50%}
+.zonas b{display:block;font-weight:600}
+.zonas small{color:var(--suave);font-size:13.5px}
+.zonas .costo{font:800 1.2rem var(--titulo)}
+.horario{background:var(--acento-osc);color:#fff;border-radius:22px;padding:24px}
+.horario-top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:12px;flex-wrap:wrap}
+.horario h3{font-size:1.25rem}
+.estado{font-size:13px;font-weight:600;padding:5px 12px;border-radius:999px;background:rgba(255,255,255,.12);display:inline-flex;align-items:center;gap:8px}
+.estado:before{content:"";width:8px;height:8px;border-radius:50%;background:#9aa3ad}
+.estado.abierto:before{background:var(--palta)}
+.dias{display:grid;gap:2px;font-size:14.5px}
+.dias div{display:flex;justify-content:space-between;gap:14px;padding:8px 12px;border-radius:10px;color:rgba(255,255,255,.8)}
+.dias div.hoy{background:rgba(255,255,255,.1);color:#fff;font-weight:600}
+.dias div.hoy span:first-child:after{content:" · hoy";color:var(--salmon)}
+
+/* Nosotros zigzag */
+.zig{display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:center}
+.zig + .zig{margin-top:96px}
+.zig.inv .zig-arte{order:2}
+.zig-arte{border-radius:28px;overflow:hidden;background:var(--acento-osc);box-shadow:0 40px 70px -46px rgba(22,32,46,.8)}
+.zig-arte svg{width:100%;height:auto}
+.zig p{color:var(--suave);font-size:1.06rem}
+.lista-check{list-style:none;padding:0;margin:22px 0 0;display:grid;gap:12px}
+.lista-check li{display:flex;gap:12px;align-items:flex-start}
+.lista-check svg{flex:none;width:22px;height:22px;color:var(--acento);margin-top:2px}
+
+/* Reseñas */
+.resenas{background:var(--acento-osc);color:#fff;padding:110px 0;overflow:hidden}
+.resenas .cabecera p{color:rgba(255,255,255,.72)}
+.resenas .eyebrow{color:var(--salmon)}
+.res-top{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+.res-top .cabecera{margin:0}
+.flechas{display:flex;gap:10px}
+.flechas button{width:52px;height:52px;border-radius:50%;border:1px solid rgba(255,255,255,.3);background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center;transition:background-color .25s ease,transform .25s ease}
+.flechas button:hover{background:rgba(255,255,255,.1);transform:translateY(-2px)}
+.flechas svg{width:20px;height:20px}
+.pista-res{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:4px 2px 8px;scroll-behavior:smooth}
+.pista-res::-webkit-scrollbar{display:none}
+.res{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:22px;padding:30px;display:flex;flex-direction:column;gap:18px;transition:transform .35s var(--suave-ease),background-color .35s ease}
+.res:hover{transform:translateY(-5px);background:rgba(255,255,255,.09)}
+.res blockquote{margin:0;font:600 1.18rem/1.5 var(--titulo)}
+.res footer{all:unset;display:flex;align-items:center;gap:12px;margin-top:auto;font-size:14px}
+.res footer i{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:800 1rem var(--titulo);font-style:normal;color:var(--acento-osc)}
+.res footer small{display:block;color:rgba(255,255,255,.6)}
+.puntos{display:flex;gap:8px;justify-content:center;margin-top:26px}
+.puntos button{width:9px;height:9px;padding:0;border-radius:999px;border:0;background:rgba(255,255,255,.3);cursor:pointer;transition:width .3s ease,background-color .3s ease}
+.puntos button[aria-current="true"]{width:28px;background:var(--salmon)}
+
+/* Galería */
+.galeria{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:150px;gap:16px}
+.obra{position:relative;border-radius:22px;overflow:hidden;margin:0}
+.obra svg{width:100%;height:100%;transition:transform .7s var(--suave-ease)}
+.obra:hover svg{transform:scale(1.05)}
+.obra figcaption{position:absolute;left:14px;bottom:14px;background:rgba(255,255,255,.94);color:var(--tinta);font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.g1{grid-column:span 3;grid-row:span 3}
+.g2{grid-column:span 3;grid-row:span 2}
+.g3{grid-column:span 2;grid-row:span 2}
+.g4{grid-column:span 1;grid-row:span 2}
+.g5{grid-column:span 3;grid-row:span 1}
+
+/* Preguntas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:64px;align-items:start}
+.faq-grid .cabecera{position:sticky;top:110px}
+details{border-bottom:1px solid var(--borde);padding:22px 0}
+details:first-child{border-top:1px solid var(--borde)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font:800 1.15rem var(--titulo)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:30px;height:30px;border-radius:50%;background:var(--fondo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23C8372D' stroke-width='2.4' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;border:1px solid var(--borde);transition:transform .3s var(--suave-ease)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--suave);max-width:40em}
+
+/* Contacto */
+.contacto-fondo{background:var(--papel);border-top:1px solid var(--borde)}
+.cta-gran{background:var(--acento);color:#fff;border-radius:30px;padding:56px;display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center;position:relative;overflow:hidden;margin-bottom:56px}
+.cta-gran h2{font-size:clamp(2rem,4vw,3.2rem)}
+.cta-gran p{color:rgba(255,255,255,.85);font-size:1.08rem;margin:14px 0 26px;max-width:30em}
+.cta-gran .btn{background:#fff;color:var(--acento)}
+.cta-gran .btn:hover{background:var(--acento-osc);color:#fff}
+.cta-gran svg.deco{width:100%;max-width:280px;justify-self:center}
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.ubic{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:14px;display:flex;flex-direction:column}
+.ubic svg{width:100%;height:auto;border-radius:12px}
+.form{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:30px}
+.form h3{font-size:1.4rem;margin-bottom:6px}
+.form > p{margin:0 0 6px;color:var(--suave);font-size:14px}
+.form label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.form input,.form textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--borde);border-radius:10px;background:var(--fondo);color:var(--suave)}
+.form textarea{min-height:90px;resize:none}
+.form .btn{width:100%;margin-top:18px}
+.datos{display:grid;gap:4px;padding:10px 8px 4px}
+.dato{display:flex;gap:14px;padding:10px 0;font-size:15px}
+.dato svg{flex:none;width:20px;height:20px;color:var(--acento);margin-top:2px}
+.dato small{display:block;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+
+/* Pie */
+footer.pie{background:var(--tinta);color:rgba(255,255,255,.72);padding:64px 0 110px;font-size:14px}
+footer.pie .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer.pie h4{color:#fff;font:800 1.15rem var(--titulo);margin:0 0 12px}
+footer.pie p{margin:0 0 6px}
+footer.pie a{text-decoration:none}
+footer.pie a:hover{color:#fff}
+footer.pie .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;box-shadow:0 14px 30px -10px rgba(0,0,0,.45)}
+.flotante .cuenta{display:none;min-width:22px;height:22px;padding:0 6px;border-radius:999px;background:#fff;color:var(--acento);font-size:12px;font-weight:700;align-items:center;justify-content:center}
+.flotante.con .cuenta{display:inline-flex}
+
+/* Aparición al hacer scroll */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .7s var(--suave-ease),transform .7s var(--suave-ease);transition-delay:var(--d,0s)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (max-width:1020px){
+  .carta{grid-template-columns:1fr}
+  .pedido{position:static}
+  .bento{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .hamb{display:grid}
+  .menu{position:absolute;left:0;right:0;top:72px;flex-direction:column;gap:0;background:var(--acento-osc);padding:8px 24px 20px;border-bottom:1px solid rgba(255,255,255,.1);display:none}
+  nav.abierto .menu{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+  .nav-der .btn{display:none}
+  .barra-sup .ocultar{display:none}
+  .hero{min-height:0;padding-top:44px}
+  .hero .wrap,.delivery,.zig,.contacto,.cta-gran,.faq-grid{grid-template-columns:1fr;gap:36px}
+  .zig.inv .zig-arte{order:0}
+  .faq-grid .cabecera{position:static}
+  .seccion,.resenas{padding:76px 0}
+  .res{flex-basis:86%}
+  .galeria{grid-template-columns:repeat(2,1fr);grid-auto-rows:150px}
+  .g1{grid-column:span 2;grid-row:span 2}.g2{grid-column:span 2;grid-row:span 2}.g3{grid-column:span 1;grid-row:span 2}.g4{grid-column:span 1;grid-row:span 2}.g5{grid-column:span 2;grid-row:span 1}
+  footer.pie .wrap{grid-template-columns:1fr}
+  .flotante .txt{display:none}
+  .cta-gran{padding:36px 26px}
+  .cta-gran svg.deco{max-width:130px;justify-self:start}
+}
+@media (max-width:600px){
+  .panel{grid-template-columns:1fr}
+  .bento{grid-template-columns:1fr}
+  .celda.grande,.celda.ancha{grid-column:auto}
+  .celda.grande{grid-row:auto;min-height:480px}
+  .celda.ancha{grid-template-columns:1fr 84px}
+  .celda.ancha svg{width:84px}
+  .tabs{width:100%;border-radius:18px}
+  .tab{flex:1 1 auto;padding:10px 12px}
+  .destacado{grid-template-columns:96px 1fr}
+  .destacado .mini{width:96px;height:96px}
+  .destacado .mini svg{width:84px;height:72px}
+  .hero-datos{gap:22px}
+  .etiqueta{font-size:13px;padding:9px 12px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+  .pista-res{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="s-roll" viewBox="0 0 100 100">
+      <ellipse cx="50" cy="88" rx="36" ry="6" fill="#000" opacity=".12"/>
+      <circle cx="50" cy="48" r="40" fill="var(--ext,#1F2A24)"/>
+      <circle cx="50" cy="48" r="34" fill="var(--anillo,#FFFBF3)"/>
+      <g fill="#E9E1D2"><circle cx="30" cy="36" r="1.6"/><circle cx="68" cy="30" r="1.6"/><circle cx="72" cy="60" r="1.6"/><circle cx="28" cy="62" r="1.6"/><circle cx="50" cy="22" r="1.6"/><circle cx="44" cy="74" r="1.6"/></g>
+      <path d="M36 50c0-9 6-16 14-16 5 0 9 3 11 7l-11 9z" fill="var(--f1,#F08A68)"/>
+      <path d="M50 50l11-9c2 3 3 6 3 9 0 4-2 8-5 11z" fill="var(--f2,#8DB255)"/>
+      <path d="M36 50h14l9 11c-3 2-6 3-9 3-8 0-14-6-14-14z" fill="var(--f3,#FFF1D6)"/>
+      <path d="M38 42c2-4 6-6 10-6" stroke="#fff" stroke-width="2" stroke-linecap="round" fill="none" opacity=".55"/>
+    </symbol>
+    <symbol id="s-handroll" viewBox="0 0 100 100">
+      <ellipse cx="52" cy="92" rx="22" ry="4" fill="#000" opacity=".12"/>
+      <path d="M22 26l30 66 30-66z" fill="#1F2A24"/>
+      <path d="M22 26l30 66 6-13z" fill="#2C3A32"/>
+      <ellipse cx="52" cy="26" rx="30" ry="12" fill="#FFFBF3"/>
+      <path d="M32 22c6-10 16-12 22-6-6 2-12 6-14 12z" fill="var(--f1,#F08A68)"/>
+      <path d="M54 14c8-4 16 0 18 8-6-2-12-2-16 2z" fill="var(--f2,#8DB255)"/>
+      <path d="M50 20c4-6 10-6 12-2-4 2-8 4-10 8z" fill="var(--f3,#FFF1D6)"/>
+      <path d="M40 30l12 26" stroke="#fff" stroke-width="1.5" opacity=".18"/>
+    </symbol>
+    <symbol id="s-gyoza" viewBox="0 0 100 100">
+      <ellipse cx="50" cy="80" rx="38" ry="7" fill="#000" opacity=".12"/>
+      <path d="M12 66c0-22 17-38 38-38s38 16 38 38z" fill="#F6E6C8"/>
+      <path d="M12 66c4 6 14 10 38 10s34-4 38-10z" fill="var(--f1,#D9A441)"/>
+      <path d="M24 44c4 4 4 8 2 12M36 34c4 5 4 10 1 15M50 30c3 5 3 11 0 16M64 34c-3 5-3 10 0 15M76 44c-3 4-3 8-1 12" stroke="#E2CDA5" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+      <path d="M22 60c10-14 24-20 40-18" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round" opacity=".5"/>
+    </symbol>
+    <symbol id="s-tabla" viewBox="0 0 140 100">
+      <ellipse cx="70" cy="88" rx="62" ry="7" fill="#000" opacity=".15"/>
+      <rect x="8" y="58" width="124" height="22" rx="6" fill="#B07A45"/>
+      <rect x="8" y="58" width="124" height="7" rx="3" fill="#C9935C"/>
+      <rect x="20" y="78" width="12" height="8" fill="#8C5D33"/><rect x="108" y="78" width="12" height="8" fill="#8C5D33"/>
+      <g><circle cx="34" cy="44" r="16" fill="#1F2A24"/><circle cx="34" cy="44" r="12" fill="#FFFBF3"/><circle cx="34" cy="44" r="6" fill="#F08A68"/><circle cx="37" cy="46" r="3" fill="#8DB255"/></g>
+      <g><circle cx="66" cy="40" r="16" fill="#8DB255"/><circle cx="66" cy="40" r="12" fill="#FFFBF3"/><circle cx="66" cy="40" r="6" fill="#F08A68"/><circle cx="63" cy="38" r="3" fill="#FFF1D6"/></g>
+      <g><circle cx="98" cy="44" r="16" fill="#F08A68"/><circle cx="98" cy="44" r="12" fill="#FFFBF3"/><circle cx="98" cy="44" r="6" fill="#E35C40"/><circle cx="101" cy="41" r="3" fill="#8DB255"/></g>
+      <path d="M118 22l-6 30" stroke="#8DB255" stroke-width="4" stroke-linecap="round"/><circle cx="120" cy="54" r="6" fill="#F7B5A0"/>
+    </symbol>
+  </defs>
+</svg>
+
+<div class="barra-sup"><div class="wrap"><span><b>Delivery hoy</b> · Mar a Dom desde las 12:30</span><span class="ocultar">Envío gratis en zona Centro sobre $25.000</span></div></div>
+
+<nav id="nav">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Kaiyo Sushi, inicio">
+      <svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#C8372D"/><circle cx="21" cy="19" r="9" fill="#FFFBF3"/><path d="M8 30c4-4 8-4 13 0s9 4 13 0" stroke="#FFFBF3" stroke-width="2.6" fill="none" stroke-linecap="round"/><circle cx="21" cy="19" r="4" fill="#F08A68"/></svg>
+      <span>Kaiyo Sushi<small>Quillota</small></span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#carta">Carta</a>
+      <a href="#precios">Delivery</a>
+      <a href="#nosotros">Nosotros</a>
+      <a href="#galeria">Galería</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-der">
+      <a class="btn btn-primario btn-chico" href="#carta">Armar pedido</a>
+      <button class="hamb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="kanji" aria-hidden="true">海洋</div>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv" style="color:var(--salmon)">Sushi de autor · Delivery en Quillota</span>
+      <h1 class="rv" style="--d:.08s">Sushi recién enrollado, <em>en tu puerta</em> en 40 minutos.</h1>
+      <p class="bajada rv" style="--d:.16s">Arroz preparado cada mañana, salmón cortado al momento y una carta pensada para compartir. Arma tu pedido aquí y envíalo por WhatsApp con un toque.</p>
+      <div class="acciones rv" style="--d:.24s">
+        <a class="btn btn-primario" href="#carta"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h10"/></svg> Ver la carta</a>
+        <a class="btn btn-claro" href="https://wa.me/56912345678?text=Hola%20Kaiyo%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Pedir por WhatsApp</a>
+      </div>
+      <div class="hero-datos rv" style="--d:.32s">
+        <div><strong><span data-count="4.8" data-dec="1">4.8</span>★</strong>312 reseñas en Google</div>
+        <div><strong><span data-count="38">38</span> min</strong>Tiempo promedio de entrega</div>
+        <div><strong><span data-count="3">3</span> zonas</strong>Cubrimos todo Quillota urbano</div>
+      </div>
+    </div>
+
+    <div class="arte rv" style="--d:.2s" aria-hidden="true">
+      <svg viewBox="0 0 600 560">
+        <defs>
+          <radialGradient id="h-sol" cx="50%" cy="45%" r="55%"><stop offset="0" stop-color="#E5533F"/><stop offset="1" stop-color="#C8372D"/></radialGradient>
+          <linearGradient id="h-mesa" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#C9935C"/><stop offset="1" stop-color="#9C6A3B"/></linearGradient>
+          <filter id="h-sombra" x="-20%" y="-20%" width="140%" height="160%"><feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#05080d" flood-opacity=".55"/></filter>
+          <clipPath id="h-clip"><circle cx="300" cy="250" r="230"/></clipPath>
+        </defs>
+        <circle class="sol" cx="300" cy="230" r="200" fill="url(#h-sol)"/>
+        <g clip-path="url(#h-clip)">
+          <g class="ola3"><path d="M-40 330c40-28 80-28 120 0s80 28 120 0 80-28 120 0 80 28 120 0 80-28 120 0 80 28 120 0v240H-40z" fill="#27405A" opacity=".9"/></g>
+          <g class="ola2"><path d="M-200 370c50-30 100-30 150 0s100 30 150 0 100-30 150 0 100 30 150 0 100-30 150 0 100 30 150 0v200H-200z" fill="#1E3349"/></g>
+          <g class="ola1"><path d="M-20 410c35-22 70-22 100 0s65 22 100 0 70-22 100 0 65 22 100 0 70-22 100 0 65 22 100 0 70-22 100 0v160H-20z" fill="#16202E"/>
+            <path d="M-20 410c35-22 70-22 100 0s65 22 100 0 70-22 100 0 65 22 100 0 70-22 100 0 65 22 100 0 70-22 100 0" stroke="#FFFBF3" stroke-width="3" fill="none" opacity=".25"/></g>
+        </g>
+        <!-- tabla con rolls -->
+        <g class="flota" filter="url(#h-sombra)">
+          <rect x="88" y="384" width="424" height="54" rx="14" fill="url(#h-mesa)"/>
+          <rect x="88" y="384" width="424" height="14" rx="7" fill="#D7A46B"/>
+          <rect x="128" y="434" width="34" height="22" rx="3" fill="#7E5230"/><rect x="438" y="434" width="34" height="22" rx="3" fill="#7E5230"/>
+          <g transform="translate(118 300)"><use href="#s-roll" width="100" height="100" style="--ext:#1F2A24"/></g>
+          <g transform="translate(212 296)"><use href="#s-roll" width="104" height="104" style="--ext:#F08A68;--f1:#E35C40;--f2:#8DB255"/></g>
+          <g transform="translate(310 300)"><use href="#s-roll" width="100" height="100" style="--ext:#8DB255;--f1:#F08A68;--f2:#FFF1D6;--f3:#8DB255"/></g>
+          <g transform="translate(404 304)"><use href="#s-roll" width="94" height="94" style="--ext:#1F2A24;--f1:#E9A24A;--f2:#8DB255"/></g>
+        </g>
+        <!-- palillos -->
+        <g class="flota d2"><rect x="70" y="250" width="250" height="9" rx="4.5" fill="#E7D3B0" transform="rotate(-24 195 254)"/><rect x="78" y="268" width="250" height="9" rx="4.5" fill="#D8BF95" transform="rotate(-20 203 272)"/></g>
+        <!-- gyoza con vapor -->
+        <g transform="translate(430 150)">
+          <g class="vapor" stroke="#FFFBF3" stroke-width="4" fill="none" stroke-linecap="round" opacity=".8">
+            <path d="M40 20c-8-10 8-16 0-28"/><path d="M58 18c-8-10 8-16 0-28"/><path d="M76 20c-8-10 8-16 0-28"/>
+          </g>
+          <g class="flota d3"><use href="#s-gyoza" x="0" y="10" width="120" height="120" style="--f1:#C98A33"/></g>
+        </g>
+        <!-- hand roll -->
+        <g transform="translate(40 120)"><g class="flota d3"><use href="#s-handroll" width="130" height="130"/></g></g>
+        <!-- sésamo flotando -->
+        <g fill="#FFFBF3" opacity=".7"><ellipse class="flota" cx="230" cy="110" rx="4" ry="2.5"/><ellipse class="flota d2" cx="380" cy="90" rx="4" ry="2.5"/><ellipse class="flota d3" cx="520" cy="300" rx="4" ry="2.5"/><ellipse class="flota" cx="60" cy="330" rx="4" ry="2.5"/></g>
+      </svg>
+      <div class="etiqueta a"><span class="estrellas">★★★★★</span><small>“Llegó caliente el panko”</small></div>
+      <div class="etiqueta b"><small>Promo Dúo · 30 piezas</small><b>$15.990</b></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquesina" aria-hidden="true"><div class="pista">
+  <span>Rolls</span><span>Hand rolls</span><span>Gyozas</span><span>Promos para compartir</span><span>Delivery en Quillota</span><span>Arroz del día</span>
+  <span>Rolls</span><span>Hand rolls</span><span>Gyozas</span><span>Promos para compartir</span><span>Delivery en Quillota</span><span>Arroz del día</span>
+</div></div>
+
+<section class="seccion" id="servicios">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Por qué Kaiyo</span>
+      <h2>Lo que hace que vuelvas a pedir</h2>
+      <p>No somos una cadena: somos un equipo chico que cuida cada pieza como si fuera para la casa.</p>
+    </div>
+    <div class="bento">
+      <div class="celda grande rv">
+        <svg class="fondo" viewBox="0 0 400 420" preserveAspectRatio="xMidYMin slice" aria-hidden="true">
+          <circle cx="300" cy="120" r="150" fill="#C8372D" opacity=".9"/>
+          <g class="flota"><use href="#s-tabla" x="120" y="30" width="280" height="200"/></g>
+          <rect x="0" y="230" width="400" height="190" fill="url(#bento-g)"/>
+          <defs><linearGradient id="bento-g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#16202E" stop-opacity="0"/><stop offset=".5" stop-color="#16202E"/></linearGradient></defs>
+        </svg>
+        <div class="txt">
+          <span class="eyebrow" style="color:var(--salmon)">Hecho al momento</span>
+          <h3 style="font-size:1.9rem">Enrollamos cuando tú pides, no antes.</h3>
+          <p>Nada de bandejas armadas desde la tarde. Tu pedido entra a la barra y sale en menos de 15 minutos.</p>
+        </div>
+      </div>
+      <div class="celda roja rv" style="--d:.08s"><span class="cifra"><span data-count="38">38</span><small> min</small></span><h3>Entrega promedio</h3><p>Medido en los últimos 3 meses, en las 3 zonas.</p></div>
+      <div class="celda rv" style="--d:.14s"><span class="cifra"><span data-count="4.8" data-dec="1">4.8</span><small>★</small></span><h3>312 reseñas</h3><p>Los vecinos de Quillota nos recomiendan.</p></div>
+      <div class="celda ancha rv" style="--d:.2s">
+        <div><h3>Bolsa térmica sellada</h3><p>Los fritos van separados de los fríos para que el panko llegue crujiente y el salmón, fresco.</p></div>
+        <svg viewBox="0 0 150 130" aria-hidden="true"><g class="flota"><rect x="30" y="34" width="90" height="84" rx="10" fill="#C8372D"/><path d="M50 34c0-18 50-18 50 0" stroke="#16202E" stroke-width="7" fill="none" stroke-linecap="round"/><rect x="30" y="34" width="90" height="16" rx="6" fill="#A92A21"/><circle cx="75" cy="82" r="18" fill="#FFFBF3"/><path d="M63 86c4-4 8-4 12 0s8 4 12 0" stroke="#C8372D" stroke-width="3" fill="none" stroke-linecap="round"/><circle cx="75" cy="76" r="5" fill="#C8372D"/></g><ellipse cx="75" cy="124" rx="44" ry="5" fill="#000" opacity=".1"/></svg>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion carta-fondo" id="carta">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Carta</span>
+      <h2>Elige, suma y envía tu pedido</h2>
+      <p>Toca <b>Agregar</b> en lo que se te antoje. Tu pedido se arma al costado y lo mandas por WhatsApp ya escrito, sin dictar nada por teléfono.</p>
+    </div>
+    <div class="carta">
+      <div>
+        <div class="tabs rv" role="tablist" aria-label="Categorías de la carta">
+          <button class="tab" role="tab" id="t-rolls" aria-controls="p-rolls" aria-selected="true">Rolls</button>
+          <button class="tab" role="tab" id="t-hand" aria-controls="p-hand" aria-selected="false" tabindex="-1">Hand rolls</button>
+          <button class="tab" role="tab" id="t-gyozas" aria-controls="p-gyozas" aria-selected="false" tabindex="-1">Gyozas</button>
+          <button class="tab" role="tab" id="t-promos" aria-controls="p-promos" aria-selected="false" tabindex="-1">Promos para compartir</button>
+        </div>
+
+        <div class="panel rv" role="tabpanel" id="p-rolls" aria-labelledby="t-rolls" tabindex="0">
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--ext:#8DB255"/></svg></div><div><h3>Kaiyo Roll</h3><p>Salmón, queso crema y cebollín, envuelto en palta.</p><div class="pie"><span class="precio">$7.490<span class="tag">10 piezas</span></span><button class="agregar" data-n="Kaiyo Roll" data-p="7490">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--ext:#FFFBF3;--anillo:#F6EBD5;--f1:#F7B5A0"/></svg></div><div><h3>California sésamo</h3><p>Kanikama, palta y pepino, por fuera sésamo tostado.</p><div class="pie"><span class="precio">$5.990<span class="tag">10 piezas</span></span><button class="agregar" data-n="California sésamo" data-p="5990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--ext:#D9A441;--f1:#F7B5A0"/></svg></div><div><h3>Ebi Panko</h3><p>Camarón apanado, queso crema y cebollín. Frito al momento.</p><div class="pie"><span class="precio">$6.990<span class="tag">10 piezas</span></span><button class="agregar" data-n="Ebi Panko" data-p="6990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--ext:#F08A68;--f1:#E35C40"/></svg></div><div><h3>Acevichado</h3><p>Salmón y palta, cubierto con salsa acevichada y ciboulette.</p><div class="pie"><span class="precio">$7.990<span class="tag">10 piezas</span></span><button class="agregar" data-n="Acevichado" data-p="7990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--ext:#C9935C;--f1:#E9C38A"/></svg></div><div><h3>Furai Tori</h3><p>Pollo apanado, queso crema y palta, en tempura.</p><div class="pie"><span class="precio">$5.990<span class="tag">10 piezas</span></span><button class="agregar" data-n="Furai Tori" data-p="5990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--f1:#E9A24A;--f3:#B7D48A"/></svg></div><div><h3>Veggie Huerto</h3><p>Palta, pepino, zanahoria y espárrago, envuelto en nori.</p><div class="pie"><span class="precio">$5.490<span class="tag">10 piezas</span></span><button class="agregar" data-n="Veggie Huerto" data-p="5490">Agregar</button></div></div></article>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-hand" aria-labelledby="t-hand" tabindex="0" hidden>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-handroll"/></svg></div><div><h3>Salmón palta queso</h3><p>El clásico: salmón fresco, palta y queso crema.</p><div class="pie"><span class="precio">$3.990</span><button class="agregar" data-n="Hand roll salmón palta queso" data-p="3990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-handroll" style="--f1:#E9C38A;--f2:#8DB255"/></svg></div><div><h3>Camarón tempura</h3><p>Camarón crujiente, palta y mayo spicy suave.</p><div class="pie"><span class="precio">$3.990</span><button class="agregar" data-n="Hand roll camarón tempura" data-p="3990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-handroll" style="--f1:#B9733A;--f2:#8DB255"/></svg></div><div><h3>Pollo teriyaki</h3><p>Pollo salteado en teriyaki de la casa, palta y cebollín.</p><div class="pie"><span class="precio">$3.490</span><button class="agregar" data-n="Hand roll pollo teriyaki" data-p="3490">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-handroll" style="--f1:#F7B5A0;--f2:#8DB255"/></svg></div><div><h3>Kanikama palta</h3><p>Kanikama, palta y un toque de sésamo. Ideal para niños.</p><div class="pie"><span class="precio">$3.290</span><button class="agregar" data-n="Hand roll kanikama palta" data-p="3290">Agregar</button></div></div></article>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-gyozas" aria-labelledby="t-gyozas" tabindex="0" hidden>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-gyoza"/></svg></div><div><h3>Gyozas de cerdo</h3><p>Cerdo y ciboulette, selladas a la plancha. Con salsa ponzu.</p><div class="pie"><span class="precio">$3.990<span class="tag">5 unidades</span></span><button class="agregar" data-n="Gyozas de cerdo (5)" data-p="3990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-gyoza" style="--f1:#E3A35C"/></svg></div><div><h3>Gyozas de camarón</h3><p>Camarón, jengibre y repollo, doradas por abajo.</p><div class="pie"><span class="precio">$4.490<span class="tag">5 unidades</span></span><button class="agregar" data-n="Gyozas de camarón (5)" data-p="4490">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-gyoza" style="--f1:#A9C46F"/></svg></div><div><h3>Gyozas de verduras</h3><p>Repollo, zanahoria, champiñón y cebollín. Opción vegana.</p><div class="pie"><span class="precio">$3.690<span class="tag">5 unidades</span></span><button class="agregar" data-n="Gyozas de verduras (5)" data-p="3690">Agregar</button></div></div></article>
+        </div>
+
+        <div class="panel" role="tabpanel" id="p-promos" aria-labelledby="t-promos" tabindex="0" hidden>
+          <article class="plato destacado"><div class="mini"><svg viewBox="0 0 140 100" aria-hidden="true"><use href="#s-tabla"/></svg></div><div><h3>Promo Kaiyo · 70 piezas</h3><p>7 rolls a elección del itamae, 2 hand rolls y salsas. Para 5 a 6 personas.</p><div class="pie"><span class="precio">$32.990</span><button class="agregar" data-n="Promo Kaiyo 70 piezas" data-p="32990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg viewBox="0 0 140 100" aria-hidden="true" style="width:76px"><use href="#s-tabla"/></svg></div><div><h3>Promo Dúo · 30 piezas</h3><p>3 rolls a elección. Perfecta para dos.</p><div class="pie"><span class="precio">$15.990</span><button class="agregar" data-n="Promo Dúo 30 piezas" data-p="15990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg viewBox="0 0 140 100" aria-hidden="true" style="width:76px"><use href="#s-tabla"/></svg></div><div><h3>Promo Familiar · 50 piezas</h3><p>5 rolls a elección más 5 gyozas de cerdo.</p><div class="pie"><span class="precio">$24.990</span><button class="agregar" data-n="Promo Familiar 50 piezas" data-p="24990">Agregar</button></div></div></article>
+          <article class="plato"><div class="mini"><svg aria-hidden="true"><use href="#s-roll" style="--ext:#8DB255;--f1:#E9A24A;--f3:#B7D48A"/></svg></div><div><h3>Promo Veggie · 40 piezas</h3><p>4 rolls sin proteína animal y 5 gyozas de verduras.</p><div class="pie"><span class="precio">$17.990</span><button class="agregar" data-n="Promo Veggie 40 piezas" data-p="17990">Agregar</button></div></div></article>
+        </div>
+      </div>
+
+      <aside class="pedido rv" id="tu-pedido" style="--d:.1s" aria-labelledby="ped-t">
+        <h3 id="ped-t">Tu pedido <span id="ped-n">0 productos</span></h3>
+        <div class="vacio" id="ped-vacio">Aún no agregas nada. Empieza por una promo si son varios.</div>
+        <ul id="ped-lista" aria-live="polite"></ul>
+        <div class="total"><span>Total productos</span><strong id="ped-total">$0</strong></div>
+        <p class="nota">El delivery se suma según tu zona ($1.500 a $3.500). Pagas al recibir con efectivo, débito o transferencia.</p>
+        <a class="btn btn-primario" id="ped-enviar" href="https://wa.me/56912345678" target="_blank" rel="noopener" aria-disabled="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Enviar pedido por WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="precios">
+  <div class="wrap">
+    <div class="delivery">
+      <div class="mapa-cob rv" id="mapa-cob">
+        <svg viewBox="0 0 520 420" role="img" aria-label="Mapa ilustrado de las tres zonas de delivery de Kaiyo Sushi en Quillota">
+          <rect width="520" height="420" fill="#EFE8DA"/>
+          <g stroke="#E2D8C5" stroke-width="2"><path d="M0 60h520M0 120h520M0 180h520M0 240h520M0 300h520M0 360h520M60 0v420M130 0v420M200 0v420M270 0v420M340 0v420M410 0v420M480 0v420"/></g>
+          <g stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"><path d="M-10 215C120 200 220 230 530 190"/><path d="M262 -10C250 120 280 260 250 430"/><path d="M40 -10l220 230 240 210"/></g>
+          <path d="M-10 380C90 350 170 400 260 372S420 330 530 352" stroke="#9EC3D6" stroke-width="18" fill="none" stroke-linecap="round"/>
+          <text x="400" y="340" font-family="Work Sans" font-size="12" fill="#4E7488" font-weight="600">Río Aconcagua</text>
+          <path class="zona z3" d="M60 110C80 40 220 20 330 40s170 70 160 170-60 170-200 170S40 330 40 230c0-50 8-90 20-120z" fill="#D9A441" fill-opacity=".28" stroke="#B9852C" stroke-width="2" stroke-dasharray="6 6"/>
+          <path class="zona z2" d="M130 140c30-50 120-70 190-50s100 70 90 130-60 100-150 96-150-40-150-100c0-30 8-56 20-76z" fill="#F08A68" fill-opacity=".35" stroke="#D86A47" stroke-width="2" stroke-dasharray="6 6"/>
+          <path class="zona z1" d="M200 170c20-24 70-30 100-14s40 50 28 80-50 44-84 38-60-28-60-58c0-18 6-34 16-46z" fill="#C8372D" fill-opacity=".45" stroke="#C8372D" stroke-width="2.5"/>
+          <g font-family="Work Sans" font-weight="600" fill="#15171C" font-size="13">
+            <text x="235" y="160">Centro</text><text x="150" y="128">El Bajío</text><text x="365" y="150">Boco</text><text x="330" y="300">Aconcagua</text><text x="90" y="260">San Pedro</text><text x="390" y="250">La Palma</text>
+          </g>
+          <circle class="pin-pulso" cx="262" cy="214" r="14" fill="#C8372D"/>
+          <path d="M262 232s16-14 16-28a16 16 0 1 0-32 0c0 14 16 28 16 28z" fill="#16202E"/><circle cx="262" cy="203" r="6" fill="#fff"/>
+          <rect x="16" y="16" width="150" height="34" rx="17" fill="#fff"/><text x="34" y="38" font-family="Work Sans" font-size="13" font-weight="600" fill="#15171C">Kaiyo · Quillota</text>
+        </svg>
+      </div>
+      <div>
+        <div class="cabecera rv" style="margin-bottom:28px">
+          <span class="eyebrow">Delivery · zonas y horario</span>
+          <h2>¿Llegamos a tu casa? Casi seguro que sí.</h2>
+          <p>Toca una zona para verla en el mapa. Si estás en el límite, escríbenos y lo resolvemos.</p>
+        </div>
+        <div class="zonas rv" style="--d:.08s">
+          <button type="button" data-z="z1" aria-pressed="false"><i style="background:#C8372D"></i><span><b>Zona 1 · Centro</b><small>Hasta 2 km · 25–35 min · gratis sobre $25.000</small></span><span class="costo">$1.500</span></button>
+          <button type="button" data-z="z2" aria-pressed="false"><i style="background:#F08A68"></i><span><b>Zona 2 · El Bajío, Boco, Aconcagua</b><small>2 a 4 km · 35–45 min</small></span><span class="costo">$2.500</span></button>
+          <button type="button" data-z="z3" aria-pressed="false"><i style="background:#D9A441"></i><span><b>Zona 3 · San Pedro, La Palma</b><small>4 a 7 km · 45–55 min</small></span><span class="costo">$3.500</span></button>
+        </div>
+        <div class="horario rv" style="--d:.16s">
+          <div class="horario-top"><h3>Horario de delivery</h3><span class="estado" id="estado">Revisando horario…</span></div>
+          <div class="dias" id="dias">
+            <div data-d="1"><span>Lunes</span><span>Cerrado</span></div>
+            <div data-d="2"><span>Martes</span><span>12:30–15:30 · 18:30–22:30</span></div>
+            <div data-d="3"><span>Miércoles</span><span>12:30–15:30 · 18:30–22:30</span></div>
+            <div data-d="4"><span>Jueves</span><span>12:30–15:30 · 18:30–22:30</span></div>
+            <div data-d="5"><span>Viernes</span><span>12:30–15:30 · 18:30–23:30</span></div>
+            <div data-d="6"><span>Sábado</span><span>12:30–23:30 corrido</span></div>
+            <div data-d="0"><span>Domingo</span><span>13:00–22:00 corrido</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion carta-fondo" id="nosotros">
+  <div class="wrap">
+    <div class="zig">
+      <div class="zig-arte rv">
+        <svg viewBox="0 0 560 440" aria-hidden="true">
+          <rect width="560" height="440" fill="#16202E"/>
+          <circle cx="420" cy="110" r="150" fill="#C8372D" opacity=".85"/>
+          <g fill="none" stroke="#27405A" stroke-width="3" opacity=".8"><path d="M0 360c60-30 120-30 180 0s120 30 180 0 120-30 200 0"/><path d="M0 390c60-30 120-30 180 0s120 30 180 0 120-30 200 0"/></g>
+          <g class="flota" filter="url(#h-sombra)">
+            <rect x="70" y="250" width="420" height="70" rx="16" fill="#C9935C"/><rect x="70" y="250" width="420" height="16" rx="8" fill="#DDAE77"/>
+            <path d="M120 238c40-40 150-50 210-30 30 10 40 30 20 40-60 20-180 20-230-10z" fill="#F08A68"/>
+            <g stroke="#FFF1E8" stroke-width="5" stroke-linecap="round" opacity=".85"><path d="M160 218l22 30M200 210l20 36M240 206l18 40M280 208l16 38"/></g>
+            <rect x="330" y="200" width="150" height="16" rx="6" fill="#D9DEE3" transform="rotate(-12 405 208)"/><rect x="460" y="176" width="62" height="20" rx="8" fill="#1F2A24" transform="rotate(-12 491 186)"/>
+          </g>
+          <g class="flota d2"><use href="#s-roll" x="90" y="70" width="110" height="110"/></g>
+          <text x="40" y="420" font-family="Shippori Mincho B1" font-weight="800" font-size="22" fill="#FFFBF3" opacity=".6">板前 · itamae</text>
+        </svg>
+      </div>
+      <div class="rv" style="--d:.1s">
+        <span class="eyebrow">Nosotros</span>
+        <h2>Una barra chica, con oficio grande</h2>
+        <p>Kaiyo nació en 2019 en una cocina de Quillota con una idea simple: sushi bien hecho no tiene por qué ser caro ni llegar frío. Seguimos siendo cuatro personas, y el que corta el salmón es el mismo que prueba el arroz cada mañana.</p>
+        <ul class="lista-check">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Salmón entregado tres veces por semana</b>, nunca congelado en la barra.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Arroz con vinagre propio</b>, preparado en tandas cortas durante el día.</span></li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg><span><b>Repartidores propios</b> que conocen Quillota calle por calle.</span></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="resenas" aria-labelledby="res-t">
+  <div class="wrap">
+    <div class="res-top">
+      <div class="cabecera rv">
+        <span class="eyebrow">Reseñas</span>
+        <h2 id="res-t">4.8 de 5, según quienes ya pidieron</h2>
+        <p>Algunas opiniones de clientes de distintos sectores de Quillota.</p>
+      </div>
+      <div class="flechas rv">
+        <button type="button" id="res-prev" aria-label="Reseña anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+        <button type="button" id="res-next" aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+      </div>
+    </div>
+    <div class="pista-res rv" id="pista-res" tabindex="0" aria-label="Reseñas de clientes">
+      <article class="res"><span class="estrellas">★★★★★</span><blockquote>“Pedimos la Promo Kaiyo para un cumpleaños y sobró. El Ebi Panko llegó crujiente, cosa que en otros lados nunca pasa.”</blockquote><footer><i style="background:#F08A68">C</i><span>Camila Rojas<small>El Bajío</small></span></footer></article>
+      <article class="res"><span class="estrellas">★★★★★</span><blockquote>“Me encanta armar el pedido en la página y mandarlo listo. Cero confusiones con lo que pedí.”</blockquote><footer><i style="background:#8DB255">D</i><span>Diego Muñoz<small>Centro</small></span></footer></article>
+      <article class="res"><span class="estrellas">★★★★★</span><blockquote>“Llegó en 35 minutos un viernes a las nueve. El acevichado es lo mejor que he probado en Quillota.”</blockquote><footer><i style="background:#D9A441">F</i><span>Fernanda Tapia<small>San Pedro</small></span></footer></article>
+      <article class="res"><span class="estrellas">★★★★★</span><blockquote>“Soy vegetariana y la Promo Veggie no es relleno: tiene sabor de verdad. Las gyozas de verduras, top.”</blockquote><footer><i style="background:#F7B5A0">P</i><span>Paula Vergara<small>La Palma</small></span></footer></article>
+      <article class="res"><span class="estrellas">★★★★☆</span><blockquote>“Un día se atrasaron por lluvia y me avisaron antes por WhatsApp. Ese detalle hace que siga pidiendo.”</blockquote><footer><i style="background:#9EC3D6">M</i><span>Matías Lagos<small>Boco</small></span></footer></article>
+    </div>
+    <div class="puntos" id="puntos" aria-label="Elegir reseña"></div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Galería</span>
+      <h2>Así se ve un pedido Kaiyo</h2>
+      <p>Ilustraciones de nuestra barra. En la versión final, aquí van las fotos reales de tus platos.</p>
+    </div>
+    <div class="galeria">
+      <figure class="obra g1 rv">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="460" fill="#16202E"/><circle cx="300" cy="230" r="210" fill="#1E3349"/>
+          <g class="flota"><circle cx="300" cy="230" r="170" fill="#1F2A24"/><circle cx="300" cy="230" r="150" fill="#FFFBF3"/>
+          <g fill="#EFE6D4"><circle cx="210" cy="180" r="6"/><circle cx="390" cy="170" r="6"/><circle cx="400" cy="300" r="6"/><circle cx="200" cy="300" r="6"/><circle cx="300" cy="110" r="6"/><circle cx="300" cy="350" r="6"/><circle cx="240" cy="130" r="5"/><circle cx="360" cy="340" r="5"/></g>
+          <path d="M230 240c0-44 30-80 70-80 26 0 46 14 56 34l-56 46z" fill="#F08A68"/><path d="M250 200c20-24 40-30 60-30" stroke="#FFD2C2" stroke-width="6" fill="none" stroke-linecap="round" opacity=".8"/>
+          <path d="M300 240l56-46c8 14 12 30 12 46 0 22-10 42-26 56z" fill="#8DB255"/>
+          <path d="M230 240h70l42 56c-12 10-26 14-42 14-40 0-70-30-70-70z" fill="#FFF1D6"/></g>
+        </svg>
+        <figcaption>Corte del Kaiyo Roll</figcaption>
+      </figure>
+      <figure class="obra g2 rv" style="--d:.08s">
+        <svg viewBox="0 0 600 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="300" fill="#C8372D"/><circle cx="480" cy="60" r="120" fill="#E35C40"/>
+          <g class="flota"><use href="#s-tabla" x="70" y="30" width="460" height="300"/></g>
+        </svg>
+        <figcaption>Promo para compartir</figcaption>
+      </figure>
+      <figure class="obra g3 rv" style="--d:.14s">
+        <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="300" fill="#F6E6C8"/>
+          <ellipse cx="150" cy="190" rx="130" ry="80" fill="#2A2F35"/><ellipse cx="150" cy="182" rx="116" ry="68" fill="#3A4149"/>
+          <g class="vapor" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" opacity=".9"><path d="M110 90c-10-12 10-20 0-34"/><path d="M150 84c-10-12 10-20 0-34"/><path d="M190 90c-10-12 10-20 0-34"/></g>
+          <use href="#s-gyoza" x="40" y="110" width="110" height="110"/><use href="#s-gyoza" x="110" y="120" width="110" height="110" style="--f1:#C98A33"/><use href="#s-gyoza" x="160" y="104" width="100" height="100"/>
+        </svg>
+        <figcaption>Gyozas a la plancha</figcaption>
+      </figure>
+      <figure class="obra g4 rv" style="--d:.2s">
+        <svg viewBox="0 0 300 300" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="300" height="300" fill="#8DB255"/><g class="flota"><use href="#s-handroll" x="60" y="40" width="190" height="190"/></g></svg>
+        <figcaption>Hand roll</figcaption>
+      </figure>
+      <figure class="obra g5 rv" style="--d:.24s">
+        <svg viewBox="0 0 900 300" preserveAspectRatio="xMaxYMid slice" aria-hidden="true">
+          <rect width="900" height="300" fill="#EFE8DA"/>
+          <g stroke="#E2D8C5" stroke-width="4"><path d="M0 230h900"/></g>
+          <g class="flota"><rect x="520" y="110" width="200" height="120" rx="20" fill="#16202E"/><rect x="560" y="70" width="110" height="70" rx="12" fill="#C8372D"/><circle cx="560" cy="236" r="34" fill="#15171C"/><circle cx="560" cy="236" r="14" fill="#D9DEE3"/><circle cx="700" cy="236" r="34" fill="#15171C"/><circle cx="700" cy="236" r="14" fill="#D9DEE3"/><path d="M720 150h50l20 40" stroke="#16202E" stroke-width="10" stroke-linecap="round" fill="none"/></g>
+          <g stroke="#C8372D" stroke-width="5" stroke-linecap="round" opacity=".5"><path d="M300 140h170M360 170h140M280 200h200M400 110h60"/></g>
+          
+        </svg>
+        <figcaption>Repartidores propios</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="seccion carta-fondo" id="preguntas">
+  <div class="wrap faq-grid">
+    <div class="cabecera rv">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Antes de pedir</h2>
+      <p>¿Otra duda? Escríbenos al WhatsApp y te respondemos en minutos durante el horario de atención.</p>
+    </div>
+    <div class="rv" style="--d:.1s">
+      <details><summary>¿Cómo pago mi pedido?</summary><p>Al recibir, con efectivo o débito (el repartidor lleva máquina). También puedes pagar por transferencia antes del despacho; te enviamos los datos por WhatsApp.</p></details>
+      <details><summary>¿Puedo cambiar ingredientes de un roll?</summary><p>Sí. Puedes cambiar palta por queso crema o pedir sin cebollín sin costo. Cambiar a proteína frita tiene un recargo de $1.000 por roll.</p></details>
+      <details><summary>¿Hacen retiro en local?</summary><p>Sí, y tiene 10% de descuento. Al enviar tu pedido escribe “retiro” y te avisamos cuando esté listo en Calle de ejemplo 456, Quillota.</p></details>
+      <details><summary>¿Aceptan pedidos programados?</summary><p>Claro. Puedes dejar tu pedido para más tarde el mismo día o para el fin de semana; para más de 100 piezas te pedimos 24 horas de anticipación.</p></details>
+      <details><summary>¿Tienen opciones sin gluten?</summary><p>Usamos salsa de soya sin gluten a pedido y los rolls sin tempura ni panko no llevan harina. Avísanos al pedir para preparar en tabla separada.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="seccion contacto-fondo" id="contacto">
+  <div class="wrap">
+    <div class="cta-gran rv">
+      <div>
+        <h2>¿Antojo de sushi? Te lo llevamos hoy.</h2>
+        <p>Escríbenos tu pedido o arma uno en la carta. Respondemos al instante y te confirmamos la hora estimada de llegada.</p>
+        <a class="btn" href="https://wa.me/56912345678?text=Hola%20Kaiyo%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Escribir al +56 9 1234 5678</a>
+      </div>
+      <svg class="deco flota" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="92" fill="#A92A21"/><use href="#s-roll" x="30" y="26" width="140" height="140" style="--ext:#FFFBF3;--anillo:#F6EBD5"/></svg>
+    </div>
+    <div class="contacto">
+      <div class="ubic rv">
+        <svg viewBox="0 0 520 300" role="img" aria-label="Plano ilustrado de la ubicación del local en Quillota">
+          <rect width="520" height="300" fill="#EFE8DA"/>
+          <g fill="#E2D8C5"><rect x="20" y="20" width="150" height="90" rx="8"/><rect x="200" y="20" width="120" height="90" rx="8"/><rect x="350" y="20" width="150" height="90" rx="8"/><rect x="20" y="170" width="150" height="110" rx="8"/><rect x="350" y="170" width="150" height="110" rx="8"/></g>
+          <rect x="200" y="170" width="120" height="110" rx="8" fill="#F08A68" opacity=".35"/>
+          <g stroke="#fff" stroke-width="22"><path d="M0 140h520M185 0v300M335 0v300"/></g>
+          <circle class="pin-pulso" cx="260" cy="200" r="14" fill="#C8372D"/>
+          <path d="M260 222s18-16 18-32a18 18 0 1 0-36 0c0 16 18 32 18 32z" fill="#16202E"/><circle cx="260" cy="190" r="7" fill="#fff"/>
+          <text x="214" y="262" font-family="Work Sans" font-weight="600" font-size="13" fill="#15171C">Kaiyo Sushi</text>
+        </svg>
+        <div class="datos">
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Dirección (retiro)</small>Calle de ejemplo 456, Quillota</div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg><div><small>WhatsApp y teléfono</small>+56 9 1234 5678</div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><small>Correo</small>pedidos@kaiyosushi.cl</div></div>
+        </div>
+      </div>
+      <div class="form rv" style="--d:.1s">
+        <h3>Eventos y pedidos grandes</h3>
+        <p>¿Más de 100 piezas para una oficina o celebración? Déjanos tus datos.</p>
+        <label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled>
+        <label for="t">Teléfono</label><input id="t" placeholder="+56 9" disabled>
+        <label for="m">¿Qué necesitas?</label><textarea id="m" placeholder="Ej: 150 piezas para el sábado a las 20:00" disabled></textarea>
+        <a class="btn btn-primario" href="https://wa.me/56912345678?text=Hola%20Kaiyo%2C%20quiero%20cotizar%20un%20pedido%20grande" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Cotizar por WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="pie">
+  <div class="wrap">
+    <div><h4>Kaiyo Sushi</h4><p>Sushi hecho al momento y delivery en Quillota.</p></div>
+    <div><h4>Delivery</h4><p>Mar a Dom desde las 12:30</p><p>Lunes cerrado</p></div>
+    <div><h4>Contacto</h4><p><a href="https://wa.me/56912345678" target="_blank" rel="noopener">+56 9 1234 5678</a></p><p>pedidos@kaiyosushi.cl</p><p>Calle de ejemplo 456, Quillota</p></div>
+    <div class="legal">© 2026 Kaiyo Sushi · Sitio de demostración con datos ficticios · Diseño de OgasDigital.</div>
+  </div>
+</footer>
+
+<div style="position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:#14181F;color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font:500 13px Inter,system-ui,sans-serif;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)"><span><b>Proyecto de demostración</b> · negocio ficticio</span><a href="../#trabajos" style="background:#fff;color:#14181F;text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap">Volver a OgasDigital</a></div>
+<a class="btn btn-primario flotante" href="https://wa.me/56912345678?text=Hola%20Kaiyo%2C%20quiero%20hacer%20un%20pedido" target="_blank" rel="noopener" id="flotante" aria-label="Pedir por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span class="txt">Pedir por WhatsApp</span><b class="cuenta" aria-hidden="true">0</b></a>
+
+<script>
+(function(){
+  var d=document, quieto=matchMedia('(prefers-reduced-motion: reduce)').matches;
+  d.documentElement.classList.add('js');
+  var clp=function(n){return '$'+n.toLocaleString('es-CL')};
+
+  /* Menú móvil */
+  var nav=d.getElementById('nav'), hamb=nav.querySelector('.hamb');
+  hamb.addEventListener('click',function(){var a=nav.classList.toggle('abierto');hamb.setAttribute('aria-expanded',a);hamb.setAttribute('aria-label',a?'Cerrar menú':'Abrir menú')});
+  nav.querySelectorAll('.menu a').forEach(function(a){a.addEventListener('click',function(){nav.classList.remove('abierto');hamb.setAttribute('aria-expanded','false')})});
+
+  /* Aparición y contadores */
+  function contar(el){
+    var fin=parseFloat(el.dataset.count), dec=+(el.dataset.dec||0);
+    if(quieto){el.textContent=fin.toFixed(dec);return}
+    var t0=null;
+    function paso(t){t0=t0||t;var p=Math.min((t-t0)/1200,1);p=1-Math.pow(1-p,3);el.textContent=(fin*p).toFixed(dec);if(p<1)requestAnimationFrame(paso)}
+    requestAnimationFrame(paso);
+  }
+  var cuenta=d.querySelectorAll('[data-count]');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
+    d.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+    var ioc=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){contar(e.target);ioc.unobserve(e.target)}})},{threshold:.6});
+    cuenta.forEach(function(el){if(!quieto)el.textContent='0';ioc.observe(el)});
+  } else {d.querySelectorAll('.rv').forEach(function(el){el.classList.add('in')})}
+
+  /* Pestañas */
+  var tabs=[].slice.call(d.querySelectorAll('[role=tab]'));
+  function activar(tab,foco){
+    tabs.forEach(function(t){var on=t===tab;t.setAttribute('aria-selected',on);t.tabIndex=on?0:-1;var p=d.getElementById(t.getAttribute('aria-controls'));p.hidden=!on;if(on){p.classList.add('in');p.classList.remove('entra');void p.offsetWidth;p.classList.add('entra')}});
+    if(foco)tab.focus();
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){activar(t)});
+    t.addEventListener('keydown',function(e){var k=e.key,j=null;if(k==='ArrowRight')j=(i+1)%tabs.length;if(k==='ArrowLeft')j=(i-1+tabs.length)%tabs.length;if(k==='Home')j=0;if(k==='End')j=tabs.length-1;if(j!==null){e.preventDefault();activar(tabs[j],true)}});
+  });
+
+  /* Pedido */
+  var pedido={}, lista=d.getElementById('ped-lista'), env=d.getElementById('ped-enviar');
+  function pintar(){
+    var claves=Object.keys(pedido), total=0, n=0, txt='Hola Kaiyo, quiero pedir:\n';
+    lista.innerHTML='';
+    claves.forEach(function(k){var it=pedido[k];total+=it.p*it.c;n+=it.c;
+      var li=d.createElement('li');
+      li.innerHTML='<b></b><span class="cant"><button type="button" aria-label="Quitar uno">−</button><span></span><button type="button" aria-label="Sumar uno">+</button></span>';
+      li.querySelector('b').textContent=k;li.querySelector('.cant span').textContent=it.c;
+      var bs=li.querySelectorAll('button');
+      bs[0].setAttribute('aria-label','Quitar uno de '+k);bs[1].setAttribute('aria-label','Sumar uno de '+k);
+      bs[0].onclick=function(){it.c--;if(!it.c)delete pedido[k];pintar()};
+      bs[1].onclick=function(){it.c++;pintar()};
+      lista.appendChild(li);
+      txt+='• '+it.c+' x '+k+' ('+clp(it.p*it.c)+')\n';
+    });
+    txt+='Total productos: '+clp(total)+'. Mi dirección es: ';
+    d.getElementById('ped-total').textContent=clp(total);
+    d.getElementById('ped-n').textContent=n+(n===1?' producto':' productos');
+    d.getElementById('ped-vacio').style.display=n?'none':'block';
+    env.href='https://wa.me/56912345678?text='+encodeURIComponent(txt);
+    env.setAttribute('aria-disabled',n?'false':'true');
+    var fl=d.getElementById('flotante');fl.classList.toggle('con',n>0);fl.querySelector('.cuenta').textContent=n;
+    if(n){fl.href='#tu-pedido';fl.removeAttribute('target');fl.querySelector('.txt').textContent='Ver mi pedido';fl.setAttribute('aria-label','Ver mi pedido, '+n+(n===1?' producto':' productos'))}
+    else{fl.href='https://wa.me/56912345678?text=Hola%20Kaiyo%2C%20quiero%20hacer%20un%20pedido';fl.target='_blank';fl.querySelector('.txt').textContent='Pedir por WhatsApp';fl.setAttribute('aria-label','Pedir por WhatsApp')}
+  }
+  d.querySelectorAll('.agregar').forEach(function(b){
+    b.addEventListener('click',function(){
+      var k=b.dataset.n;pedido[k]=pedido[k]||{p:+b.dataset.p,c:0};pedido[k].c++;pintar();
+      b.classList.add('ok');b.textContent='Agregado';
+      setTimeout(function(){b.classList.remove('ok');b.textContent='Agregar'},1300);
+    });
+  });
+  pintar();
+
+  /* Zonas en el mapa */
+  var mapa=d.getElementById('mapa-cob'), zb=d.querySelectorAll('.zonas button');
+  zb.forEach(function(b){
+    b.addEventListener('click',function(){
+      var ya=b.getAttribute('aria-pressed')==='true';
+      zb.forEach(function(x){x.setAttribute('aria-pressed','false')});
+      mapa.querySelectorAll('.zona').forEach(function(z){z.classList.remove('activa')});
+      if(ya){mapa.classList.remove('foco');return}
+      b.setAttribute('aria-pressed','true');mapa.classList.add('foco');mapa.querySelector('.'+b.dataset.z).classList.add('activa');
+    });
+  });
+
+  /* Horario: hoy y estado */
+  var ahora=new Date(), dia=ahora.getDay(), min=ahora.getHours()*60+ahora.getMinutes();
+  var fila=d.querySelector('#dias [data-d="'+dia+'"]'); if(fila)fila.classList.add('hoy');
+  var tramos={0:[[780,1320]],1:[],2:[[750,930],[1110,1350]],3:[[750,930],[1110,1350]],4:[[750,930],[1110,1350]],5:[[750,930],[1110,1410]],6:[[750,1410]]};
+  var abierto=tramos[dia].some(function(r){return min>=r[0]&&min<r[1]});
+  var est=d.getElementById('estado');est.textContent=abierto?'Abierto ahora':'Cerrado ahora';if(abierto)est.classList.add('abierto');
+
+  /* Carrusel de reseñas */
+  var pista=d.getElementById('pista-res'), tarjetas=pista.querySelectorAll('.res'), puntos=d.getElementById('puntos'), idx=0;
+  tarjetas.forEach(function(_,i){var b=d.createElement('button');b.type='button';b.setAttribute('aria-label','Ver reseña '+(i+1));b.onclick=function(){ir(i)};puntos.appendChild(b)});
+  function ir(i){idx=(i+tarjetas.length)%tarjetas.length;pista.scrollTo({left:tarjetas[idx].offsetLeft-pista.offsetLeft,behavior:quieto?'auto':'smooth'})}
+  function marcar(){var w=tarjetas[0].offsetWidth+20, i=Math.round(pista.scrollLeft/w);idx=i;puntos.querySelectorAll('button').forEach(function(b,j){b.setAttribute('aria-current',j===i)})}
+  pista.addEventListener('scroll',function(){clearTimeout(pista._t);pista._t=setTimeout(marcar,80)});
+  d.getElementById('res-prev').onclick=function(){ir(idx-1)};
+  d.getElementById('res-next').onclick=function(){var max=pista.scrollWidth-pista.clientWidth-4;ir(pista.scrollLeft>=max?0:idx+1)};
+  marcar();
+  if(!quieto){
+    var pausa=false;
+    ['mouseenter','focusin','touchstart'].forEach(function(ev){pista.parentNode.addEventListener(ev,function(){pausa=true},{passive:true})});
+    ['mouseleave','focusout'].forEach(function(ev){pista.parentNode.addEventListener(ev,function(){pausa=false})});
+    setInterval(function(){if(!pausa&&!d.hidden)d.getElementById('res-next').click()},6000);
+  }
+})();
+</script>
+</body>
+</html>

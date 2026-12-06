@@ -1,0 +1,971 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Centro Kinésico Movimiento · Kinesiología en La Cruz</title>
+<meta name="description" content="Centro Kinésico Movimiento: kinesiología traumatológica, deportiva, respiratoria y de adulto mayor en La Cruz. Atención particular y con bono Fonasa o Isapre. Agenda por WhatsApp.">
+<meta name="robots" content="noindex">
+<script>document.documentElement.classList.add('js')</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&family=Nunito+Sans:opsz,wght@6..12,400;6..12,600;6..12,700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#2457A6; --acento-osc:#0E2546; --menta:#3FB39A; --menta-suave:#E3F4EF; --cielo:#E8F0FB;
+  --fondo:#F5F8FC; --tinta:#0F1B2D; --suave:#4E5B6E; --borde:rgba(15,27,45,.10); --blanco:#fff;
+  --titulo:'Lexend',system-ui,sans-serif; --texto:'Nunito Sans',system-ui,sans-serif; --radio:22px;
+  --sombra:0 24px 48px -28px rgba(14,37,70,.35);
+  --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:var(--texto);color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;font-size:16.5px}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3,h4{font-family:var(--titulo);letter-spacing:-.025em;margin:0;font-weight:600;line-height:1.1}
+h2{font-size:clamp(2rem,4vw,3.1rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font:600 12.5px var(--titulo);letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin-bottom:16px}
+.eyebrow:before{content:"";width:22px;height:2px;background:var(--menta);border-radius:2px}
+.lead{font-size:1.12rem;color:var(--suave);margin:16px 0 0;max-width:36em}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px;border-radius:6px}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+
+/* Barra y navegación */
+.barra-sup{background:var(--acento-osc);color:rgba(255,255,255,.9);font-size:13.5px}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:40px;align-items:center;white-space:nowrap;overflow:hidden}
+.estado{display:inline-flex;align-items:center;gap:8px}
+.estado i{width:8px;height:8px;border-radius:50%;background:var(--menta);box-shadow:0 0 0 0 rgba(63,179,154,.6);animation:latido 2s infinite}
+.estado.cerrado i{background:#F59E0B;animation:none}
+@keyframes latido{0%{box-shadow:0 0 0 0 rgba(63,179,154,.55)}70%{box-shadow:0 0 0 8px rgba(63,179,154,0)}100%{box-shadow:0 0 0 0 rgba(63,179,154,0)}}
+nav{position:sticky;top:0;z-index:40;background:rgba(245,248,252,.94);border-bottom:1px solid var(--borde)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:42px;height:42px}
+.logo span{font:600 1.08rem/1.1 var(--titulo);letter-spacing:-.02em}
+.logo small{display:block;font:500 11px var(--texto);letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
+.menu{display:flex;gap:28px;font-size:15px;font-weight:600}
+.menu a{text-decoration:none;color:var(--suave);position:relative;padding:6px 0}
+.menu a:after{content:"";position:absolute;left:0;right:0;bottom:0;height:2px;background:var(--acento);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--ease)}
+.menu a:hover{color:var(--tinta)}
+.menu a:hover:after{transform:scaleX(1)}
+.nav-der{display:flex;align-items:center;gap:10px}
+.hamb{display:none;width:46px;height:46px;border-radius:12px;border:1px solid var(--borde);background:#fff;cursor:pointer;place-items:center}
+.hamb span{display:block;width:20px;height:2px;background:var(--tinta);border-radius:2px;position:relative;transition:transform .3s var(--ease)}
+.hamb span:before,.hamb span:after{content:"";position:absolute;left:0;width:20px;height:2px;background:var(--tinta);border-radius:2px;transition:transform .3s var(--ease)}
+.hamb span:before{transform:translateY(-6px)}.hamb span:after{transform:translateY(6px)}
+.hamb[aria-expanded="true"] span{background:transparent}
+.hamb[aria-expanded="true"] span:before{transform:rotate(45deg)}
+.hamb[aria-expanded="true"] span:after{transform:rotate(-45deg)}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:14px;font:600 15.5px var(--titulo);text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .25s var(--ease),box-shadow .25s var(--ease),background-color .25s ease}
+.btn svg{width:19px;height:19px;flex:none}
+.btn:hover{transform:translateY(-2px)}
+.btn-primario{background:var(--acento);color:#fff;box-shadow:0 12px 24px -12px rgba(36,87,166,.7)}
+.btn-primario:hover{background:#1B4688;box-shadow:0 18px 30px -14px rgba(36,87,166,.8)}
+.btn-wsp{background:#128C4A;color:#fff;box-shadow:0 12px 24px -12px rgba(18,140,74,.7)}
+.btn-wsp:hover{background:#0E7A40}
+.btn-borde{border-color:rgba(15,27,45,.2);background:#fff}
+.btn-borde:hover{border-color:var(--tinta)}
+.btn-chico{padding:11px 18px;font-size:14px;border-radius:12px}
+
+/* Hero partido */
+.hero{position:relative;padding:64px 0 40px;overflow:hidden}
+.hero:before{content:"";position:absolute;width:720px;height:720px;right:-220px;top:-260px;border-radius:50%;background:radial-gradient(circle,var(--cielo) 0%,transparent 68%);z-index:-1}
+.hero .wrap{display:grid;grid-template-columns:1.02fr .98fr;gap:48px;align-items:center}
+h1{font-size:clamp(2.6rem,5.6vw,4.7rem);line-height:1.02;letter-spacing:-.04em;font-weight:700}
+h1 em{font-style:normal;color:var(--acento);position:relative;white-space:nowrap}
+h1 em svg{position:absolute;left:0;bottom:-.18em;width:100%;height:.32em;overflow:visible}
+.hero .lead{font-size:1.2rem;margin:24px 0 32px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.garantias{display:flex;flex-wrap:wrap;gap:10px 22px;margin:30px 0 0;padding:0;list-style:none;font-size:14.5px;color:var(--suave);font-weight:600}
+.garantias li{display:flex;align-items:center;gap:8px}
+.garantias svg{width:18px;height:18px;color:var(--menta)}
+.escena{position:relative}
+.escena-marco{position:relative;border-radius:36px;background:linear-gradient(160deg,#fff 0%,var(--cielo) 100%);border:1px solid var(--borde);box-shadow:var(--sombra);overflow:hidden;aspect-ratio:1/1.02}
+.escena-marco svg{display:block;width:100%;height:100%}
+.ficha{position:absolute;background:#fff;border-radius:16px;padding:13px 16px;box-shadow:0 18px 36px -18px rgba(14,37,70,.45);border:1px solid var(--borde);font-size:13.5px;line-height:1.35;display:flex;gap:12px;align-items:center}
+.ficha b{display:block;font:600 15px var(--titulo)}
+.ficha small{color:var(--suave)}
+.ficha .ic{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;flex:none}
+.ficha .ic svg{width:20px;height:20px}
+.ficha.f1{left:-26px;top:30%}
+.ficha.f2{right:-18px;bottom:12%}
+.flota{animation:flotar 6s ease-in-out infinite}
+.flota.lenta{animation-duration:7.5s;animation-delay:-2s}
+@keyframes flotar{0%,100%{transform:translateY(0)}50%{transform:translateY(-10px)}}
+
+/* Animaciones de la ilustración */
+.pierna{transform-box:view-box;transform-origin:268px 352px;animation:flexion 4.2s var(--ease) infinite}
+@keyframes flexion{0%,12%{transform:rotate(0)}48%,60%{transform:rotate(78deg)}96%,100%{transform:rotate(0)}}
+.aguja{transform-box:view-box;transform-origin:392px 168px;animation:aguja 4.2s var(--ease) infinite}
+@keyframes aguja{0%,12%{transform:rotate(-70deg)}48%,60%{transform:rotate(8deg)}96%,100%{transform:rotate(-70deg)}}
+.pelota{transform-box:fill-box;transform-origin:center bottom;animation:rebote 2.1s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes rebote{0%,100%{transform:translateY(0) scale(1.04,.96)}50%{transform:translateY(-26px) scale(1,1)}}
+.sombra-pelota{transform-box:fill-box;transform-origin:center;animation:sombra 2.1s cubic-bezier(.5,0,.5,1) infinite}
+@keyframes sombra{0%,100%{transform:scaleX(1);opacity:.22}50%{transform:scaleX(.7);opacity:.1}}
+.pulso{animation:viaja 3.2s linear infinite}
+@keyframes viaja{0%{transform:translateX(0);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateX(150px);opacity:0}}
+.respira{transform-box:fill-box;transform-origin:center;animation:respira 4s ease-in-out infinite}
+@keyframes respira{0%,100%{transform:scale(1);opacity:.55}50%{transform:scale(1.12);opacity:.25}}
+
+/* Marquesina de convenios */
+.marquesina{border-block:1px solid var(--borde);background:#fff;overflow:hidden;padding:20px 0}
+.marquesina .pista{display:flex;width:max-content;animation:desliza 38s linear infinite}
+.marquesina:hover .pista{animation-play-state:paused}
+.marquesina ul{display:flex;gap:56px;margin:0;padding:0 28px;list-style:none;align-items:center}
+.marquesina li{display:flex;align-items:center;gap:12px;font:500 16px var(--titulo);color:var(--suave);white-space:nowrap}
+.marquesina li svg{width:22px;height:22px;color:var(--menta)}
+@keyframes desliza{to{transform:translateX(-50%)}}
+
+/* Secciones */
+.seccion{padding:112px 0}
+.blanca{background:#fff}
+.cabecera{max-width:660px;margin-bottom:52px}
+.cabecera.centro{margin-inline:auto;text-align:center}
+.cabecera.centro .eyebrow{justify-content:center}
+.cabecera.centro .lead{margin-inline:auto}
+.cab-fila{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:52px;flex-wrap:wrap}
+.cab-fila .cabecera{margin:0}
+
+/* Bento de especialidades */
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(250px,auto);gap:18px}
+.celda{position:relative;border-radius:var(--radio);padding:30px;background:var(--fondo);border:1px solid var(--borde);overflow:hidden;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.celda:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.celda h3{font-size:1.45rem;margin:0 0 10px}
+.celda p{margin:0;color:var(--suave)}
+.celda .num{font:600 13px var(--titulo);color:var(--acento);letter-spacing:.1em}
+.celda ul{margin:16px 0 0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.celda li{font-size:13px;font-weight:600;background:#fff;border:1px solid var(--borde);padding:5px 11px;border-radius:999px}
+.c-trauma{grid-column:span 4;grid-row:span 2;background:linear-gradient(150deg,var(--acento) 0%,var(--acento-osc) 100%);color:#fff;border:0;display:flex;flex-direction:column;justify-content:flex-end;min-height:520px}
+.c-trauma p{color:rgba(255,255,255,.82);max-width:30em}
+.c-trauma .num{color:#9FE3D3}
+.c-trauma li{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.2);color:#fff}
+.c-trauma h3{font-size:2rem}
+.c-trauma .ilus{position:absolute;right:-20px;top:-10px;width:62%;max-width:420px;opacity:.95}
+.c-depor{grid-column:span 2;background:var(--menta-suave)}
+.c-adulto{grid-column:span 2;background:#FFF5E6}
+.c-resp{grid-column:span 6;display:grid;grid-template-columns:1.1fr 1fr;gap:28px;align-items:center;background:#fff}
+.c-resp .pulm{height:200px}
+.mini-ilus{height:84px;margin-bottom:18px}
+.mini-ilus svg{height:100%;width:auto}
+
+/* Contadores */
+.cifras{background:var(--acento-osc);color:#fff;padding:84px 0;position:relative;overflow:hidden}
+.cifras:before{content:"";position:absolute;inset:0;background:radial-gradient(60% 120% at 100% 0%,rgba(63,179,154,.25),transparent 60%),radial-gradient(50% 100% at 0% 100%,rgba(36,87,166,.5),transparent 60%)}
+.cifras .wrap{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:28px}
+.cifra{border-left:1px solid rgba(255,255,255,.18);padding-left:24px}
+.cifra strong{display:block;font:700 clamp(2.6rem,5vw,3.8rem)/1 var(--titulo);letter-spacing:-.04em}
+.cifra strong sup{font-size:.45em;color:#9FE3D3;vertical-align:top;margin-left:2px}
+.cifra>span{display:block;margin-top:10px;color:rgba(255,255,255,.78);font-size:15px;max-width:14em}
+
+/* Precios con pestañas */
+.pestanas{display:inline-flex;background:#fff;border:1px solid var(--borde);border-radius:16px;padding:6px;gap:4px}
+.pestanas button{font:600 15px var(--titulo);border:0;background:transparent;color:var(--suave);padding:12px 20px;border-radius:11px;cursor:pointer;transition:background-color .25s ease,color .25s ease}
+.pestanas button[aria-selected="true"]{background:var(--acento);color:#fff}
+.panel{animation:entra .45s var(--ease)}
+.panel[hidden]{display:none}
+@keyframes entra{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+.precios{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.precio{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:30px;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.precio:hover{transform:translateY(-5px);box-shadow:var(--sombra)}
+.precio h3{font-size:1.2rem}
+.precio .dur{font-size:14px;color:var(--suave);margin:4px 0 18px}
+.precio .valor{font:700 2.4rem/1 var(--titulo);letter-spacing:-.04em}
+.precio .valor small{font:500 14px var(--texto);color:var(--suave);letter-spacing:0;margin-left:4px}
+.precio p{color:var(--suave);font-size:15px;margin:16px 0 0;flex:1}
+.precio.destacado{background:var(--acento-osc);color:#fff;border:0;position:relative}
+.precio.destacado .dur,.precio.destacado p,.precio.destacado .valor small{color:rgba(255,255,255,.78)}
+.precio .sello{position:absolute;top:22px;right:22px;background:var(--menta);color:var(--acento-osc);font:600 12px var(--titulo);padding:5px 10px;border-radius:999px}
+.lista-extra{margin-top:18px;background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:8px 30px}
+.fila{display:flex;align-items:baseline;gap:12px;padding:16px 0;border-bottom:1px dashed var(--borde)}
+.fila:last-child{border-bottom:0}
+.fila b{font-weight:700}
+.fila i{flex:1;border-bottom:2px dotted var(--borde);transform:translateY(-4px)}
+.fila span{font:600 1.05rem var(--titulo)}
+.convenios{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.conv{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:30px}
+.conv .tag{display:inline-block;font:600 12px var(--titulo);letter-spacing:.08em;text-transform:uppercase;padding:6px 12px;border-radius:999px;background:var(--cielo);color:var(--acento);margin-bottom:18px}
+.conv h3{font-size:1.3rem;margin-bottom:10px}
+.conv p{color:var(--suave);margin:0 0 14px;font-size:15px}
+.conv ol{margin:0;padding-left:20px;color:var(--suave);font-size:15px}
+.conv ol li{margin:4px 0}
+.nota-legal{font-size:13.5px;color:var(--suave);margin-top:18px}
+
+/* Proceso */
+.pasos{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;position:relative;counter-reset:paso}
+.pasos:before{content:"";position:absolute;left:4%;right:4%;top:27px;height:2px;background:repeating-linear-gradient(90deg,var(--acento) 0 8px,transparent 8px 16px);opacity:.35}
+.paso{position:relative}
+.paso .bolita{width:56px;height:56px;border-radius:50%;background:#fff;border:2px solid var(--acento);display:grid;place-items:center;font:700 1.15rem var(--titulo);color:var(--acento);margin-bottom:22px;transition:transform .35s var(--ease),background-color .3s,color .3s}
+.paso:hover .bolita{transform:scale(1.08);background:var(--acento);color:#fff}
+.paso h3{font-size:1.2rem;margin-bottom:8px}
+.paso p{color:var(--suave);margin:0;font-size:15.5px}
+
+/* Equipo */
+.equipo{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.pro{background:var(--fondo);border:1px solid var(--borde);border-radius:var(--radio);padding:28px;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.pro:hover{transform:translateY(-6px);box-shadow:var(--sombra)}
+.avatar{width:86px;height:86px;border-radius:26px;display:grid;place-items:center;font:700 1.7rem var(--titulo);color:#fff;letter-spacing:-.02em;margin-bottom:22px;position:relative}
+.avatar:after{content:"";position:absolute;right:-6px;bottom:-6px;width:26px;height:26px;border-radius:9px;background:#fff;border:1px solid var(--borde);background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%233FB39A' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.5 4.5L19 7.5'/%3E%3C/svg%3E");background-size:16px;background-repeat:no-repeat;background-position:center}
+.pro h3{font-size:1.15rem}
+.pro .cargo{font-size:14px;color:var(--acento);font-weight:700;margin:4px 0 12px}
+.pro p{margin:0;color:var(--suave);font-size:15px}
+
+/* Horario */
+.horario-grid{display:grid;grid-template-columns:1.35fr .65fr;gap:22px;align-items:stretch}
+.tabla-caja{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);overflow:hidden}
+table{width:100%;border-collapse:collapse;font-size:15.5px}
+caption{text-align:left;padding:22px 26px 6px;font:600 1.1rem var(--titulo)}
+th,td{text-align:left;padding:15px 26px;border-bottom:1px solid var(--borde)}
+thead th{font:600 12.5px var(--titulo);letter-spacing:.1em;text-transform:uppercase;color:var(--suave);background:var(--fondo)}
+tbody tr:last-child td,tbody tr:last-child th{border-bottom:0}
+tbody th{font-weight:700}
+tbody tr{transition:background-color .25s}
+tbody tr.hoy{background:var(--cielo)}
+tbody tr.hoy th:after{content:"Hoy";margin-left:10px;font:600 11px var(--titulo);letter-spacing:.06em;text-transform:uppercase;color:#fff;background:var(--acento);padding:3px 8px;border-radius:999px;vertical-align:2px}
+td.cerr{color:var(--suave)}
+.pill{display:inline-block;font-size:13px;font-weight:700;color:#1B6E5C;background:var(--menta-suave);padding:4px 10px;border-radius:999px}
+.agenda{background:linear-gradient(165deg,var(--acento) 0%,var(--acento-osc) 100%);color:#fff;border-radius:var(--radio);padding:34px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.agenda h3{font-size:1.7rem;margin-bottom:12px}
+.agenda p{color:rgba(255,255,255,.82);margin:0 0 22px}
+.agenda ul{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:12px;font-size:15px}
+.agenda li{display:flex;gap:10px;align-items:flex-start}
+.agenda li svg{width:20px;height:20px;flex:none;color:#9FE3D3;margin-top:2px}
+.agenda .btn{margin-top:auto;background:#fff;color:var(--acento-osc)}
+.agenda .burbuja{position:absolute;right:-40px;top:-40px;width:160px;height:160px;border-radius:50%;border:24px solid rgba(255,255,255,.07)}
+
+/* Galería */
+.galeria{display:grid;grid-template-columns:1.4fr 1fr 1fr;grid-template-rows:260px 260px;gap:18px}
+.foto{position:relative;border-radius:var(--radio);overflow:hidden;border:1px solid var(--borde);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
+.foto:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.foto svg{display:block;width:100%;height:100%;transition:transform .7s var(--ease)}
+.foto:hover svg{transform:scale(1.04)}
+.foto figcaption{position:absolute;left:16px;bottom:16px;background:rgba(255,255,255,.94);color:var(--tinta);font:600 13.5px var(--titulo);padding:7px 13px;border-radius:999px}
+.foto.grande{grid-row:span 2}
+.foto.ancha{grid-column:span 2}
+figure{margin:0}
+
+/* Reseñas carrusel */
+.carrusel{position:relative}
+.pista-res{display:flex;gap:20px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;padding:6px 2px 24px}
+.pista-res::-webkit-scrollbar{display:none}
+.resena{flex:0 0 calc((100% - 40px)/3);scroll-snap-align:start;background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:30px;display:flex;flex-direction:column;transition:transform .35s var(--ease),box-shadow .35s var(--ease)}
+.resena:hover{transform:translateY(-4px);box-shadow:var(--sombra)}
+.resena .estrellas{color:#D99A1E;letter-spacing:2px;font-size:17px}
+.resena blockquote{margin:14px 0 22px;font-size:16.5px;flex:1}
+.quien{display:flex;align-items:center;gap:12px;font-size:14px;color:var(--suave)}
+.quien b{display:block;color:var(--tinta);font:600 15px var(--titulo)}
+.quien i{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:600 14px var(--titulo);font-style:normal;color:#fff;background:var(--acento)}
+.ctrl{display:flex;gap:10px}
+.ctrl button{width:50px;height:50px;border-radius:14px;border:1px solid var(--borde);background:#fff;cursor:pointer;display:grid;place-items:center;transition:transform .25s var(--ease),background-color .25s,color .25s}
+.ctrl button:hover{background:var(--acento);color:#fff;transform:translateY(-2px)}
+.ctrl svg{width:20px;height:20px}
+.puntos{display:flex;gap:8px;justify-content:center;margin-top:8px}
+.puntos span{width:8px;height:8px;border-radius:999px;background:rgba(15,27,45,.18);transition:transform .3s var(--ease),background-color .3s}
+.puntos span.on{background:var(--acento);transform:scaleX(2.4)}
+
+/* Preguntas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+.faq-grid .cabecera{position:sticky;top:110px}
+details{background:#fff;border:1px solid var(--borde);border-radius:18px;padding:0 24px;margin-bottom:12px;transition:box-shadow .3s}
+details[open]{box-shadow:0 14px 30px -22px rgba(14,37,70,.45)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:20px;font:600 1.08rem var(--titulo);padding:22px 0}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:30px;height:30px;border-radius:10px;background:var(--cielo) url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%232457A6' stroke-width='2.5' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/16px no-repeat;transition:transform .3s var(--ease)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:0 0 22px;color:var(--suave)}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.mapa{position:relative;border-radius:var(--radio);overflow:hidden;border:1px solid var(--borde);min-height:440px;background:#EEF2F6}
+.mapa svg{position:absolute;inset:0;width:100%;height:100%}
+.marcador{transform-box:fill-box;transform-origin:center bottom;animation:salta 2.4s var(--ease) infinite}
+@keyframes salta{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+.onda{transform-box:fill-box;transform-origin:center;animation:onda 2.4s ease-out infinite}
+@keyframes onda{0%{transform:scale(.4);opacity:.6}100%{transform:scale(1.6);opacity:0}}
+.form{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:32px}
+.form h3{font-size:1.5rem;margin-bottom:6px}
+.form>p{color:var(--suave);margin:0 0 8px;font-size:15px}
+.form label{display:block;font-size:13.5px;font-weight:700;margin:14px 0 6px}
+.form input,.form textarea,.form select{width:100%;font:inherit;padding:13px 14px;border:1px solid var(--borde);border-radius:12px;background:var(--fondo);color:var(--suave)}
+.form textarea{min-height:90px;resize:none}
+.form .btn{width:100%;margin-top:18px}
+.form .aviso-form{font-size:13px;color:var(--suave);margin:10px 0 0;text-align:center}
+.datos{margin-top:22px;padding-top:6px;border-top:1px solid var(--borde)}
+.dato{display:flex;gap:14px;padding:11px 0;font-size:15px}
+.dato svg{flex:none;width:20px;height:20px;color:var(--acento);margin-top:2px}
+.dato small{display:block;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.06em;font-weight:700}
+.dato a{text-decoration:none}
+.dato a:hover{text-decoration:underline}
+
+/* CTA final */
+.cta-final{padding:0 0 112px}
+.cta-caja{border-radius:32px;background:linear-gradient(120deg,var(--acento) 0%,var(--acento-osc) 90%);color:#fff;padding:64px;display:grid;grid-template-columns:1.4fr auto;gap:32px;align-items:center;position:relative;overflow:hidden}
+.cta-caja:after{content:"";position:absolute;right:-80px;bottom:-140px;width:360px;height:360px;border-radius:50%;border:48px solid rgba(255,255,255,.06)}
+.cta-caja h2{font-size:clamp(1.9rem,3.6vw,2.7rem)}
+.cta-caja p{color:rgba(255,255,255,.82);margin:14px 0 0;font-size:1.1rem}
+.cta-caja .btn{position:relative;z-index:1;background:#fff;color:var(--acento-osc)}
+
+/* Pie */
+footer{background:var(--tinta);color:rgba(255,255,255,.75);padding:64px 0 120px;font-size:14.5px}
+footer .wrap{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font:600 1.05rem var(--titulo);margin:0 0 14px}
+footer p{margin:0 0 6px}
+footer a{text-decoration:none}
+footer a:hover{color:#fff;text-decoration:underline}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);border-radius:999px}
+
+/* Aparición al hacer scroll */
+.js .rv{opacity:0;transform:translateY(22px);transition:opacity .65s var(--ease),transform .65s var(--ease);transition-delay:calc(var(--d,0) * 90ms)}
+.js .rv.on{opacity:1;transform:none}
+
+@media (max-width:1000px){
+  .equipo{grid-template-columns:repeat(2,1fr)}
+  .precios,.convenios{grid-template-columns:1fr 1fr}
+  .cifras .wrap{grid-template-columns:repeat(2,1fr);row-gap:44px}
+}
+@media (max-width:900px){
+  .menu{position:absolute;left:0;right:0;top:76px;flex-direction:column;gap:0;background:#fff;border-bottom:1px solid var(--borde);padding:8px 24px 18px;box-shadow:0 24px 30px -24px rgba(14,37,70,.35);display:none}
+  .menu.abierto{display:flex;animation:entra .3s var(--ease)}
+  .menu a{padding:14px 0;border-bottom:1px solid var(--borde);font-size:16px}
+  .menu a:last-child{border-bottom:0}
+  .hamb{display:grid}
+  .nav-der .btn{display:none}
+  .barra-sup .ocultar{display:none}
+  .hero{padding:36px 0 32px}
+  .hero .wrap,.horario-grid,.contacto,.faq-grid,.cta-caja{grid-template-columns:1fr}
+  .escena{max-width:520px;margin:12px auto 0;width:100%}
+  .ficha.f1{left:-6px}.ficha.f2{right:-6px}
+  .seccion{padding:80px 0}
+  .bento{grid-template-columns:1fr 1fr}
+  .c-trauma,.c-resp{grid-column:span 2}
+  .c-depor,.c-adulto{grid-column:span 1}
+  .c-resp{grid-template-columns:1fr}
+  .pasos{grid-template-columns:1fr 1fr;row-gap:36px}
+  .pasos:before{display:none}
+  .resena{flex-basis:calc((100% - 20px)/2)}
+  .galeria{grid-template-columns:1fr 1fr;grid-template-rows:240px 180px 180px}
+  .foto.grande{grid-row:auto;grid-column:span 2}
+  .foto.ancha{grid-column:span 2}
+  .faq-grid .cabecera{position:static}
+  .cta-caja{padding:44px 32px}
+  footer .wrap{grid-template-columns:1fr 1fr}
+  .flotante span{display:none}
+  .flotante{padding:15px}
+}
+@media (max-width:600px){
+  body{font-size:16px}
+  .wrap{padding:0 20px}
+  .logo small{display:none}
+  .bento,.precios,.convenios,.equipo,.pasos{grid-template-columns:1fr}
+  .c-trauma,.c-resp,.c-depor,.c-adulto{grid-column:span 1}
+  .c-trauma{min-height:0;justify-content:flex-start}
+  .c-trauma .ilus{position:relative;width:100%;right:auto;top:auto;height:220px;margin:-10px 0 8px}
+  .cifras .wrap{grid-template-columns:1fr 1fr;gap:36px 18px}
+  .cifra{padding-left:16px}
+  .resena{flex-basis:88%}
+  .pestanas{display:flex;width:100%}
+  .pestanas button{flex:1;padding:12px 10px}
+  th,td{padding:13px 14px;font-size:14.5px}
+  caption{padding:20px 14px 6px}
+  thead th:nth-child(3),tbody td:nth-child(3){display:none}
+  .galeria{grid-template-columns:1fr;grid-template-rows:none;grid-auto-rows:220px}
+  .foto.grande,.foto.ancha{grid-column:auto}
+  .ficha{font-size:12.5px;padding:10px 12px}
+  .ficha .ic{width:32px;height:32px}
+  .ficha.f1{top:6%}
+  .mapa{min-height:340px}
+  footer .wrap{grid-template-columns:1fr}
+  .cta-caja{padding:36px 24px;border-radius:24px}
+  .form{padding:24px}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .rv{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+
+<div class="barra-sup"><div class="wrap"><span class="estado" id="estado"><i></i><span>Lun a Vie 8:00–20:00 · Sáb 9:00–13:00</span></span><span class="ocultar">Atendemos con bono Fonasa e Isapre · La Cruz</span></div></div>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Centro Kinésico Movimiento, inicio">
+      <svg viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="12" fill="#2457A6"/><path d="M9 27c4 0 5-12 9-12s4 12 8 12 4-8 7-8" fill="none" stroke="#fff" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="33" cy="19" r="3" fill="#3FB39A"/></svg>
+      <span>Movimiento<small>Centro Kinésico</small></span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#servicios">Especialidades</a>
+      <a href="#precios">Valores</a>
+      <a href="#nosotros">Equipo</a>
+      <a href="#horario">Horario</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-der">
+      <a class="btn btn-wsp btn-chico" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Centro%20Kin%C3%A9sico%20Movimiento" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Agendar hora</a>
+      <button class="hamb" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><span></span></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow rv">Kinesiología integral · La Cruz</span>
+      <h1 class="rv" style="--d:1">Vuelve a moverte <em>sin dolor<svg viewBox="0 0 200 20" preserveAspectRatio="none" aria-hidden="true"><path d="M2 14C50 4 120 4 198 12" fill="none" stroke="#3FB39A" stroke-width="5" stroke-linecap="round"/></svg></em>, a tu ritmo.</h1>
+      <p class="lead rv" style="--d:2">Evaluamos, explicamos y tratamos. Sesiones de 45 minutos uno a uno, con un plan que entiendes y metas que se miden. Atención particular o con bono Fonasa e Isapre.</p>
+      <div class="acciones rv" style="--d:3">
+        <a class="btn btn-wsp" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20kin%C3%A9sica" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Agenda por WhatsApp</a>
+        <a class="btn btn-borde" href="#precios">Ver valores</a>
+      </div>
+      <ul class="garantias rv" style="--d:4">
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Primera hora en 48 h</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Sesiones uno a uno</li>
+        <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Informe para tu médico</li>
+      </ul>
+    </div>
+
+    <div class="escena rv" style="--d:2">
+      <div class="escena-marco">
+        <svg viewBox="0 0 480 490" role="img" aria-label="Ilustración: paciente realiza ejercicio de flexión de rodilla junto a una espaldera mientras un goniómetro mide el ángulo">
+          <defs>
+            <linearGradient id="kg-piso" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#DCE7F5"/><stop offset="1" stop-color="#C9D9EE"/></linearGradient>
+            <linearGradient id="kg-pelota" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6FD0BA"/><stop offset="1" stop-color="#2C9A82"/></linearGradient>
+            <linearGradient id="kg-polera" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2F67BF"/><stop offset="1" stop-color="#2457A6"/></linearGradient>
+            <filter id="kg-sombra" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="8" stdDeviation="8" flood-color="#0E2546" flood-opacity=".16"/></filter>
+          </defs>
+          <!-- fondo -->
+          <circle cx="250" cy="230" r="170" fill="#fff" opacity=".9"/>
+          <circle class="respira" cx="250" cy="230" r="196" fill="none" stroke="#2457A6" stroke-opacity=".12" stroke-width="2"/>
+          <!-- ventana -->
+          <g opacity=".9"><rect x="300" y="44" width="140" height="96" rx="12" fill="#EAF2FC" stroke="#C8D7EC" stroke-width="3"/><path d="M370 44v96M300 92h140" stroke="#C8D7EC" stroke-width="3"/><path d="M318 128c14-18 26-24 40-12 10-14 24-18 40-4" fill="none" stroke="#9FE3D3" stroke-width="4" stroke-linecap="round"/></g>
+          <!-- piso -->
+          <path d="M0 418h480v72H0z" fill="url(#kg-piso)"/>
+          <path d="M0 418h480" stroke="#B7CAE4" stroke-width="2"/>
+          <!-- espaldera -->
+          <g filter="url(#kg-sombra)">
+            <rect x="96" y="70" width="12" height="350" rx="5" fill="#C98F5A"/>
+            <rect x="166" y="70" width="12" height="350" rx="5" fill="#C98F5A"/>
+            <g stroke="#B57A47" stroke-width="7" stroke-linecap="round">
+              <path d="M104 110h66M104 150h66M104 190h66M104 230h66M104 270h66M104 310h66M104 350h66M104 390h66"/>
+            </g>
+          </g>
+          <!-- colchoneta -->
+          <rect x="190" y="410" width="200" height="16" rx="8" fill="#2457A6" opacity=".18"/>
+          <!-- figura -->
+          <g filter="url(#kg-sombra)">
+            <!-- pierna de apoyo -->
+            <path d="M262 282 L258 352 L256 408" fill="none" stroke="#0E2546" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M246 412h34" stroke="#fff" stroke-width="14" stroke-linecap="round"/>
+            <path d="M246 412h34" stroke="#3FB39A" stroke-width="6" stroke-linecap="round" transform="translate(0 4)"/>
+            <!-- muslo que se mueve (fijo) -->
+            <path d="M272 282 L268 352" fill="none" stroke="#183A6B" stroke-width="26" stroke-linecap="round"/>
+            <!-- pierna en flexión -->
+            <g class="pierna">
+              <path d="M268 352 L268 404" fill="none" stroke="#183A6B" stroke-width="22" stroke-linecap="round"/>
+              <path d="M262 410h26" stroke="#fff" stroke-width="13" stroke-linecap="round"/>
+            </g>
+            <!-- torso -->
+            <path d="M262 168 C258 210 260 250 266 290" fill="none" stroke="url(#kg-polera)" stroke-width="54" stroke-linecap="round"/>
+            <!-- brazo hacia la espaldera -->
+            <path d="M252 186 L212 232 L176 228" fill="none" stroke="#F1C9A5" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M252 182 L232 206" stroke="#2F67BF" stroke-width="20" stroke-linecap="round"/>
+            <!-- cabeza -->
+            <circle cx="266" cy="124" r="27" fill="#F1C9A5"/>
+            <path d="M240 118c2-22 20-32 38-26 12 4 18 14 16 26-8-10-22-12-34-8-8 3-14 6-20 8z" fill="#1F2A3A"/>
+            <circle cx="282" cy="96" r="11" fill="#1F2A3A"/>
+          </g>
+          <!-- pelota -->
+          <ellipse class="sombra-pelota" cx="410" cy="420" rx="34" ry="6" fill="#0E2546"/>
+          <g class="pelota"><circle cx="410" cy="380" r="38" fill="url(#kg-pelota)"/><path d="M378 368c18 8 46 8 64 0" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="3"/><circle cx="398" cy="362" r="8" fill="#fff" opacity=".35"/></g>
+          <!-- goniómetro -->
+          <g transform="translate(0 0)">
+            <rect x="330" y="150" width="124" height="80" rx="16" fill="#fff" filter="url(#kg-sombra)"/>
+            <path d="M352 168a40 40 0 0 1 80 0" fill="none" stroke="#DCE7F5" stroke-width="8" stroke-linecap="round" transform="translate(0 28)"/>
+            <g stroke="#9AB0CF" stroke-width="2"><path d="M352 196h6M392 156v6M432 196h-6M364 168l4 4M420 168l-4 4"/></g>
+            <rect class="aguja" x="390" y="130" width="4" height="40" rx="2" fill="#2457A6"/>
+            <circle cx="392" cy="168" r="6" fill="#0E2546"/>
+            <text x="392" y="220" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" font-weight="600" fill="#4E5B6E">Rango de movimiento</text>
+          </g>
+          <!-- línea de pulso -->
+          <g transform="translate(24 426)">
+            <rect x="0" y="0" width="190" height="56" rx="14" fill="#fff" filter="url(#kg-sombra)"/>
+            <path d="M14 30h34l8-14 10 26 8-18 6 6h96" fill="none" stroke="#3FB39A" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="pulso" cx="16" cy="30" r="5" fill="#2457A6"/>
+          </g>
+        </svg>
+      </div>
+      <div class="ficha f1 flota"><span class="ic" style="background:var(--menta-suave);color:#1B6E5C"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v4M16 2v4M3 10h18"/><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M9 16l2 2 4-4"/></svg></span><div><b>Evaluación inicial</b><small>45 min · plan por escrito</small></div></div>
+      <div class="ficha f2 flota lenta"><span class="ic" style="background:var(--cielo);color:var(--acento)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.4-9.3-9A5.2 5.2 0 0 1 12 6.4 5.2 5.2 0 0 1 21.3 12C19 16.6 12 21 12 21z"/></svg></span><div><b>Bono Fonasa e Isapre</b><small>Pagas solo tu copago</small></div></div>
+    </div>
+  </div>
+</header>
+
+<div class="marquesina" aria-label="Atendemos con">
+  <div class="pista">
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Bono Fonasa libre elección</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Isapres en convenio</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Seguros complementarios</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Atención particular</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Visitas a domicilio en La Cruz y Quillota</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Boleta para reembolso</li>
+    </ul>
+    <ul aria-hidden="true">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Bono Fonasa libre elección</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Isapres en convenio</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Seguros complementarios</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Atención particular</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Visitas a domicilio en La Cruz y Quillota</li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>Boleta para reembolso</li>
+    </ul>
+  </div>
+</div>
+
+<section class="seccion blanca" id="servicios">
+  <div class="wrap">
+    <div class="cab-fila">
+      <div class="cabecera rv">
+        <span class="eyebrow">Especialidades</span>
+        <h2>Un tratamiento distinto para cada cuerpo</h2>
+        <p class="lead">Cuatro áreas, un mismo método: evaluar bien, explicarte qué pasa y avanzar con ejercicios que puedes seguir en casa.</p>
+      </div>
+      <a class="btn btn-borde rv" href="#precios">Ver valores por sesión</a>
+    </div>
+
+    <div class="bento">
+      <article class="celda c-trauma rv">
+        <svg class="ilus" viewBox="0 0 300 300" aria-hidden="true">
+          <circle cx="170" cy="130" r="110" fill="#fff" opacity=".06"/>
+          <circle cx="170" cy="130" r="72" fill="#fff" opacity=".06"/>
+          <!-- rodilla esquemática -->
+          <g transform="translate(110 30)">
+            <path d="M40 0 C36 50 34 80 46 110" stroke="#fff" stroke-opacity=".85" stroke-width="28" stroke-linecap="round" fill="none"/>
+            <ellipse cx="54" cy="122" rx="24" ry="18" fill="#9FE3D3"/>
+            <path d="M56 140 C66 180 70 210 66 250" stroke="#fff" stroke-opacity=".85" stroke-width="24" stroke-linecap="round" fill="none"/>
+            <circle cx="80" cy="112" r="11" fill="#fff"/>
+            <path d="M-10 118 h-20 M138 122 h20" stroke="#9FE3D3" stroke-width="3" stroke-linecap="round" stroke-dasharray="2 8"/>
+          </g>
+          <g class="flota"><rect x="20" y="190" width="104" height="44" rx="12" fill="#fff"/><text x="72" y="217" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#0E2546">Post operatorio</text></g>
+        </svg>
+        <span class="num">01 · Traumatológica</span>
+        <h3>Lesiones, cirugías y dolor que no se va</h3>
+        <p>Esguinces, tendinitis, lumbago, hombro doloroso y rehabilitación post operatoria de rodilla, cadera y columna. Terapia manual, ejercicio terapéutico y agentes físicos cuando suman.</p>
+        <ul><li>Ligamento cruzado</li><li>Manguito rotador</li><li>Lumbago y ciática</li><li>Fracturas</li></ul>
+      </article>
+      <article class="celda c-depor rv" style="--d:1">
+        <div class="mini-ilus"><svg viewBox="0 0 120 84" aria-hidden="true"><rect x="6" y="38" width="16" height="30" rx="4" fill="#2457A6"/><rect x="98" y="38" width="16" height="30" rx="4" fill="#2457A6"/><rect x="22" y="48" width="76" height="10" rx="5" fill="#0E2546"/><rect x="0" y="44" width="8" height="18" rx="3" fill="#183A6B"/><rect x="112" y="44" width="8" height="18" rx="3" fill="#183A6B"/><circle cx="60" cy="22" r="14" fill="#3FB39A"/><path d="M53 22h14M60 15v14" stroke="#fff" stroke-width="3" stroke-linecap="round"/></svg></div>
+        <span class="num">02 · Deportiva</span>
+        <h3>Vuelve a la cancha antes y mejor</h3>
+        <p>Readaptación, vendaje funcional y prevención para fútbol, running, pádel y CrossFit.</p>
+      </article>
+      <article class="celda c-adulto rv" style="--d:2">
+        <div class="mini-ilus"><svg viewBox="0 0 120 84" aria-hidden="true"><circle cx="40" cy="16" r="10" fill="#E2A64B"/><path d="M40 28 C36 44 38 56 42 70" stroke="#C47B1E" stroke-width="12" stroke-linecap="round" fill="none"/><path d="M44 36 L66 46" stroke="#C47B1E" stroke-width="7" stroke-linecap="round"/><path d="M68 40 L72 80" stroke="#0E2546" stroke-width="5" stroke-linecap="round"/><path d="M62 40h14" stroke="#0E2546" stroke-width="5" stroke-linecap="round"/><path d="M86 70h28" stroke="#E2A64B" stroke-width="4" stroke-linecap="round" stroke-dasharray="1 8"/></svg></div>
+        <span class="num">03 · Adulto mayor</span>
+        <h3>Más equilibrio, menos caídas</h3>
+        <p>Fuerza, marcha y autonomía. En el centro o a domicilio en La Cruz y Quillota.</p>
+      </article>
+      <article class="celda c-resp rv" style="--d:1">
+        <div>
+          <span class="num">04 · Respiratoria</span>
+          <h3>Respira con calma, de los 0 a los 90</h3>
+          <p>Kinesiterapia respiratoria infantil y adulta: bronquiolitis, neumonía, asma, post COVID y EPOC. En invierno abrimos bloques extra por la mañana para lactantes.</p>
+          <ul><li>Lactantes y niños</li><li>Adultos y EPOC</li><li>Bloques extra en invierno</li></ul>
+        </div>
+        <svg class="pulm" viewBox="0 0 320 200" aria-hidden="true">
+          <circle class="respira" cx="160" cy="100" r="92" fill="#E3F4EF"/>
+          <g class="respira" style="animation-duration:4s">
+            <path d="M152 46v44c0 30-20 50-48 64-16 8-36 2-36-22 0-40 22-78 52-90 14-6 32-6 32 4z" fill="#3FB39A" opacity=".9"/>
+            <path d="M168 46v44c0 30 20 50 48 64 16 8 36 2 36-22 0-40-22-78-52-90-14-6-32-6-32 4z" fill="#2457A6" opacity=".9"/>
+          </g>
+          <path d="M160 20v70M160 90l-22 22M160 90l22 22" stroke="#0E2546" stroke-width="6" stroke-linecap="round" fill="none"/>
+        </svg>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cifras" aria-label="Centro Kinésico Movimiento en cifras">
+  <div class="wrap">
+    <div class="cifra rv"><strong><span class="cnt" data-to="12">12</span></strong><span>años atendiendo en La Cruz</span></div>
+    <div class="cifra rv" style="--d:1"><strong><span class="cnt" data-to="3800">3.800</span><sup>+</sup></strong><span>sesiones realizadas el último año</span></div>
+    <div class="cifra rv" style="--d:2"><strong><span class="cnt" data-to="48">48</span><sup>h</sup></strong><span>plazo máximo para tu primera hora</span></div>
+    <div class="cifra rv" style="--d:3"><strong><span class="cnt" data-to="96">96</span><sup>%</sup></strong><span>de pacientes nos recomendaría a su familia</span></div>
+  </div>
+</section>
+
+<section class="seccion" id="precios">
+  <div class="wrap">
+    <div class="cab-fila">
+      <div class="cabecera rv">
+        <span class="eyebrow">Valores</span>
+        <h2>Precios claros, antes de la primera sesión</h2>
+        <p class="lead">Sin cobros sorpresa. Si vienes con bono, te decimos cuánto pagas al reservar.</p>
+      </div>
+      <div class="pestanas rv" role="tablist" aria-label="Tipo de atención">
+        <button type="button" role="tab" id="tab-part" aria-controls="pan-part" aria-selected="true">Particular</button>
+        <button type="button" role="tab" id="tab-conv" aria-controls="pan-conv" aria-selected="false" tabindex="-1">Fonasa / Isapre</button>
+      </div>
+    </div>
+
+    <div class="panel" id="pan-part" role="tabpanel" aria-labelledby="tab-part">
+      <div class="precios">
+        <article class="precio rv"><h3>Evaluación kinésica</h3><div class="dur">45 min · primera visita</div><div class="valor">$20.000</div><p>Entrevista, pruebas de movilidad y fuerza, diagnóstico kinésico y plan de tratamiento por escrito.</p></article>
+        <article class="precio destacado rv" style="--d:1"><span class="sello">Más elegido</span><h3>Plan 10 sesiones</h3><div class="dur">Traumatológica o deportiva</div><div class="valor">$190.000</div><p>Equivale a $19.000 por sesión. Incluye reevaluación a la quinta sesión e informe para tu médico tratante.</p></article>
+        <article class="precio rv" style="--d:2"><h3>Sesión individual</h3><div class="dur">45 min · uno a uno</div><div class="valor">$22.000</div><p>Traumatológica, deportiva o adulto mayor en el centro. Pagas sesión a sesión, sin compromiso.</p></article>
+      </div>
+      <div class="lista-extra rv">
+        <div class="fila"><b>Kinesiterapia respiratoria (niños y adultos)</b><i></i><span>$18.000</span></div>
+        <div class="fila"><b>Sesión deportiva con vendaje funcional</b><i></i><span>$25.000</span></div>
+        <div class="fila"><b>Adulto mayor a domicilio (La Cruz y Quillota)</b><i></i><span>$30.000</span></div>
+        <div class="fila"><b>Vendaje neuromuscular (sin sesión)</b><i></i><span>$8.990</span></div>
+      </div>
+    </div>
+
+    <div class="panel" id="pan-conv" role="tabpanel" aria-labelledby="tab-conv" hidden>
+      <div class="convenios">
+        <article class="conv"><span class="tag">Fonasa</span><h3>Bono de libre elección</h3><p>Atendemos con bono Fonasa en modalidad libre elección. Pagas solo el copago que indique tu bono, según tu tramo.</p><ol><li>Trae tu orden médica de kinesiología.</li><li>Compra el bono en sucursal o en línea.</li><li>Agenda y entrega el bono el día de tu sesión.</li></ol></article>
+        <article class="conv"><span class="tag">Isapre</span><h3>Bono electrónico o reembolso</h3><p>Emitimos bono electrónico con las Isapres en convenio. Si la tuya no lo está, te damos boleta y detalle para que pidas el reembolso.</p><ol><li>Orden médica vigente.</li><li>Tu RUT y cédula al llegar.</li><li>Copago según tu plan de salud.</li></ol></article>
+        <article class="conv"><span class="tag">Seguros</span><h3>Seguros complementarios</h3><p>Te entregamos boleta, detalle de prestaciones y copia de la orden para que tramites tu seguro sin trámites extra.</p><ol><li>Paga la sesión con valor particular.</li><li>Recibe la documentación al instante.</li><li>Presenta el reembolso en tu seguro.</li></ol></article>
+      </div>
+      <p class="nota-legal">Los copagos dependen de tu tramo Fonasa o de tu plan de Isapre. Escríbenos por WhatsApp con una foto de tu orden y te confirmamos el valor antes de agendar.</p>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="proceso">
+  <div class="wrap">
+    <div class="cabecera centro rv">
+      <span class="eyebrow">Cómo trabajamos</span>
+      <h2>De la primera hora al alta, en 4 pasos</h2>
+      <p class="lead">Sabes en qué etapa estás y qué falta para terminar.</p>
+    </div>
+    <div class="pasos">
+      <div class="paso rv"><div class="bolita">1</div><h3>Agendas por WhatsApp</h3><p>Nos cuentas qué te pasa y te damos hora en menos de 48 horas hábiles.</p></div>
+      <div class="paso rv" style="--d:1"><div class="bolita">2</div><h3>Evaluación completa</h3><p>Medimos movilidad, fuerza y dolor. Sales con un diagnóstico y metas concretas.</p></div>
+      <div class="paso rv" style="--d:2"><div class="bolita">3</div><h3>Tratamiento uno a uno</h3><p>Sesiones de 45 minutos con tu mismo kinesiólogo y ejercicios para la casa.</p></div>
+      <div class="paso rv" style="--d:3"><div class="bolita">4</div><h3>Alta con informe</h3><p>Reevaluamos, te damos un plan de mantención y un informe para tu médico.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="nosotros">
+  <div class="wrap">
+    <div class="cab-fila">
+      <div class="cabecera rv">
+        <span class="eyebrow">Nuestro equipo</span>
+        <h2>Kinesiólogos que te conocen por tu nombre</h2>
+        <p class="lead">Cuatro profesionales titulados y con registro en la Superintendencia de Salud, cada uno con su área de especialización.</p>
+      </div>
+    </div>
+    <div class="equipo">
+      <article class="pro rv"><div class="avatar" style="background:linear-gradient(140deg,#2F67BF,#0E2546)" aria-hidden="true">MR</div><h3>Matías Rojas</h3><div class="cargo">Kinesiólogo · Traumatología</div><p>Rodilla, hombro y post operatorio. Director clínico del centro.</p></article>
+      <article class="pro rv" style="--d:1"><div class="avatar" style="background:linear-gradient(140deg,#3FB39A,#1B6E5C)" aria-hidden="true">CF</div><h3>Camila Fuentes</h3><div class="cargo">Kinesióloga · Respiratoria</div><p>Respiratoria infantil y adulta. Diplomada en kinesiología pediátrica.</p></article>
+      <article class="pro rv" style="--d:2"><div class="avatar" style="background:linear-gradient(140deg,#5B6CD6,#2A2F7A)" aria-hidden="true">JP</div><h3>Javier Pizarro</h3><div class="cargo">Kinesiólogo · Deportiva</div><p>Readaptación deportiva y vendaje funcional. Trabaja con clubes de la zona.</p></article>
+      <article class="pro rv" style="--d:3"><div class="avatar" style="background:linear-gradient(140deg,#E2A64B,#A8641A)" aria-hidden="true">VA</div><h3>Valentina Araya</h3><div class="cargo">Kinesióloga · Adulto mayor</div><p>Prevención de caídas, marcha y atención a domicilio.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="horario">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Horario semanal</span>
+      <h2>Horas de mañana, tarde y sábado</h2>
+      <p class="lead">Atendemos hasta las 20:00 para que no tengas que pedir permiso en el trabajo.</p>
+    </div>
+    <div class="horario-grid">
+      <div class="tabla-caja rv">
+        <table>
+          <caption>Horario de atención</caption>
+          <thead><tr><th scope="col">Día</th><th scope="col">Horario</th><th scope="col">Bloque destacado</th></tr></thead>
+          <tbody>
+            <tr data-dia="1"><th scope="row">Lunes</th><td>8:00–13:00 · 15:00–20:00</td><td><span class="pill">Deportiva vespertina</span></td></tr>
+            <tr data-dia="2"><th scope="row">Martes</th><td>8:00–13:00 · 15:00–20:00</td><td><span class="pill">Respiratoria infantil</span></td></tr>
+            <tr data-dia="3"><th scope="row">Miércoles</th><td>8:00–13:00 · 15:00–20:00</td><td><span class="pill">Domicilios adulto mayor</span></td></tr>
+            <tr data-dia="4"><th scope="row">Jueves</th><td>8:00–13:00 · 15:00–20:00</td><td><span class="pill">Deportiva vespertina</span></td></tr>
+            <tr data-dia="5"><th scope="row">Viernes</th><td>8:00–13:00 · 15:00–19:00</td><td><span class="pill">Post operatorio</span></td></tr>
+            <tr data-dia="6"><th scope="row">Sábado</th><td>9:00–13:00</td><td><span class="pill">Evaluaciones</span></td></tr>
+            <tr data-dia="0"><th scope="row">Domingo</th><td class="cerr">Cerrado</td><td class="cerr">—</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <aside class="agenda rv" style="--d:1">
+        <span class="burbuja" aria-hidden="true"></span>
+        <h3>Agenda en 2 minutos</h3>
+        <p>Escríbenos por WhatsApp y te respondemos dentro del horario de atención.</p>
+        <ul>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Cuéntanos tu lesión o diagnóstico</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Envía foto de tu orden médica si tienes</li>
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>Elige día y bloque, y listo</li>
+        </ul>
+        <a class="btn" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Centro%20Kin%C3%A9sico%20Movimiento" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Escribir por WhatsApp</a>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Galería</span>
+      <h2>Un espacio pensado para moverse</h2>
+      <p class="lead">120 m² con sala de ejercicios, tres boxes privados y acceso sin escalones.</p>
+    </div>
+    <div class="galeria">
+      <figure class="foto grande rv">
+        <svg viewBox="0 0 400 540" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <defs><linearGradient id="g1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#E8F0FB"/><stop offset="1" stop-color="#CFDEF3"/></linearGradient></defs>
+          <rect width="400" height="540" fill="url(#g1)"/>
+          <rect x="0" y="380" width="400" height="160" fill="#B9CDEA"/>
+          <rect x="40" y="60" width="150" height="200" rx="10" fill="#fff" opacity=".7"/><path d="M115 60v200M40 160h150" stroke="#CFDEF3" stroke-width="4"/>
+          <g transform="translate(230 80)"><rect width="12" height="300" rx="4" fill="#C98F5A"/><rect x="90" width="12" height="300" rx="4" fill="#C98F5A"/><path d="M6 40h90M6 80h90M6 120h90M6 160h90M6 200h90M6 240h90" stroke="#B57A47" stroke-width="7" stroke-linecap="round"/></g>
+          <rect x="30" y="400" width="220" height="22" rx="11" fill="#2457A6"/>
+          <circle cx="320" cy="420" r="50" fill="#3FB39A"/><circle cx="305" cy="402" r="12" fill="#fff" opacity=".35"/>
+          <g transform="translate(60 300)"><rect width="60" height="70" rx="8" fill="#0E2546"/><rect x="70" y="20" width="40" height="50" rx="8" fill="#183A6B"/><rect x="120" y="36" width="26" height="34" rx="6" fill="#2F67BF"/></g>
+        </svg>
+        <figcaption>Sala de ejercicios</figcaption>
+      </figure>
+      <figure class="foto rv" style="--d:1">
+        <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="260" fill="#E3F4EF"/>
+          <rect x="0" y="190" width="300" height="70" fill="#C3E8DE"/>
+          <rect x="40" y="130" width="200" height="26" rx="10" fill="#2457A6"/><rect x="50" y="156" width="10" height="44" fill="#0E2546"/><rect x="220" y="156" width="10" height="44" fill="#0E2546"/>
+          <rect x="40" y="118" width="50" height="18" rx="9" fill="#fff"/>
+          <path d="M250 40v110" stroke="#9AB0CF" stroke-width="4"/><rect x="226" y="40" width="48" height="10" rx="5" fill="#9AB0CF"/>
+          <rect x="30" y="34" width="80" height="60" rx="8" fill="#fff"/><path d="M42 74l14-14 12 10 18-20 14 14" fill="none" stroke="#3FB39A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <figcaption>Box de atención</figcaption>
+      </figure>
+      <figure class="foto rv" style="--d:2">
+        <svg viewBox="0 0 300 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="260" fill="#FFF5E6"/>
+          <rect x="0" y="196" width="300" height="64" fill="#F6DFBE"/>
+          <path d="M50 196V90h20v106M230 196V90h20v106" fill="#E2A64B"/>
+          <path d="M60 110h180M60 150h180" stroke="#C47B1E" stroke-width="8" stroke-linecap="round"/>
+          <circle cx="150" cy="60" r="22" fill="#fff"/><path d="M150 46v14l9 6" stroke="#C47B1E" stroke-width="4" stroke-linecap="round" fill="none"/>
+        </svg>
+        <figcaption>Barras de marcha</figcaption>
+      </figure>
+      <figure class="foto ancha rv" style="--d:3">
+        <svg viewBox="0 0 600 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="260" fill="#0E2546"/>
+          <circle cx="480" cy="70" r="120" fill="#2457A6" opacity=".45"/>
+          <rect x="0" y="200" width="600" height="60" fill="#183A6B"/>
+          <rect x="60" y="120" width="220" height="80" rx="12" fill="#2457A6"/><rect x="60" y="110" width="220" height="20" rx="10" fill="#2F67BF"/>
+          <rect x="90" y="70" width="70" height="40" rx="8" fill="#fff" opacity=".9"/><path d="M104 92h42" stroke="#3FB39A" stroke-width="5" stroke-linecap="round"/>
+          <g transform="translate(360 100)"><rect width="8" height="100" fill="#9AB0CF"/><ellipse cx="4" cy="0" rx="40" ry="10" fill="#3FB39A"/><path d="M-30 12c10 30 50 30 68 0" fill="none" stroke="#9FE3D3" stroke-width="3"/></g>
+          <rect x="460" y="130" width="90" height="70" rx="10" fill="#fff" opacity=".12"/>
+        </svg>
+        <figcaption>Recepción y sala de espera</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="opiniones">
+  <div class="wrap">
+    <div class="cab-fila">
+      <div class="cabecera rv">
+        <span class="eyebrow">Opiniones de pacientes</span>
+        <h2>4,9 de 5 en más de 180 opiniones</h2>
+      </div>
+      <div class="ctrl rv">
+        <button type="button" class="prev" aria-label="Opinión anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
+        <button type="button" class="next" aria-label="Opinión siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+      </div>
+    </div>
+    <div class="carrusel rv" aria-roledescription="carrusel" aria-label="Opiniones de pacientes">
+      <div class="pista-res" tabindex="0">
+        <article class="resena"><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Me operaron de ligamento cruzado y en 5 meses volví a jugar baby fútbol. Matías me explicó cada etapa y nunca me sentí uno más.”</blockquote><div class="quien"><i>RC</i><div><b>Rodrigo C.</b>Post operatorio de rodilla</div></div></article>
+        <article class="resena"><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Llevé a mi guagua con bronquiolitis y Camila tuvo una paciencia infinita. Nos dio hora el mismo día y atendimos con bono Fonasa.”</blockquote><div class="quien"><i style="background:#3FB39A">PG</i><div><b>Paula G.</b>Mamá de Tomás, 8 meses</div></div></article>
+        <article class="resena"><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Valentina viene a la casa a atender a mi papá. Ahora camina solo hasta la plaza y no se ha vuelto a caer.”</blockquote><div class="quien"><i style="background:#E2A64B">MT</i><div><b>Marisol T.</b>Hija de paciente a domicilio</div></div></article>
+        <article class="resena"><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Tenía lumbago hace meses. En la evaluación entendí por qué me dolía y con los ejercicios para la casa mejoré en tres semanas.”</blockquote><div class="quien"><i style="background:#5B6CD6">HS</i><div><b>Hernán S.</b>Lumbago crónico</div></div></article>
+        <article class="resena"><div class="estrellas" aria-label="5 de 5">★★★★★</div><blockquote>“Corro trail y me torcí el tobillo antes de una carrera. Javier me vendó, me dio un plan y llegué a la largada.”</blockquote><div class="quien"><i style="background:#183A6B">FM</i><div><b>Fernanda M.</b>Corredora de trail</div></div></article>
+        <article class="resena"><div class="estrellas" aria-label="5 de 5">★★★★☆</div><blockquote>“Buena atención y puntuales. Agendar por WhatsApp es muy cómodo, me respondieron en minutos.”</blockquote><div class="quien"><i style="background:#1B6E5C">IV</i><div><b>Ignacio V.</b>Tendinitis de hombro</div></div></article>
+      </div>
+      <div class="puntos" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="preguntas">
+  <div class="wrap faq-grid">
+    <div class="cabecera rv">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Lo que nos preguntan antes de venir</h2>
+      <p class="lead">¿Tienes otra duda? Escríbenos y te respondemos dentro del horario de atención.</p>
+    </div>
+    <div class="faq rv" style="--d:1">
+      <details open><summary>¿Necesito orden médica?</summary><p>Para atenderte con bono Fonasa o Isapre, sí. Si vienes particular puedes agendar directamente una evaluación kinésica, sin orden.</p></details>
+      <details><summary>¿Cuántas sesiones voy a necesitar?</summary><p>Depende de tu lesión. En la evaluación te damos un número estimado y lo revisamos a la quinta sesión. Un esguince simple suele resolverse en 6 a 8 sesiones.</p></details>
+      <details><summary>¿Qué ropa debo llevar?</summary><p>Ropa cómoda que permita mover y ver la zona a tratar: short para rodilla o tobillo, polera sin mangas para hombro. Tenemos camarín.</p></details>
+      <details><summary>¿Atienden a domicilio?</summary><p>Sí, para adultos mayores y pacientes post operatorios con movilidad reducida en La Cruz y Quillota. La sesión a domicilio cuesta $30.000.</p></details>
+      <details><summary>¿Cómo anulo o cambio una hora?</summary><p>Avísanos por WhatsApp con al menos 12 horas de anticipación y te reagendamos sin costo.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="contacto">
+  <div class="wrap">
+    <div class="cabecera rv">
+      <span class="eyebrow">Contacto</span>
+      <h2>Te esperamos en La Cruz</h2>
+      <p class="lead">A pasos de la plaza, con estacionamiento en la calle y acceso para silla de ruedas.</p>
+    </div>
+    <div class="contacto">
+      <div class="mapa rv" role="img" aria-label="Mapa ilustrado de la ubicación del centro en La Cruz">
+        <svg viewBox="0 0 600 460" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+          <rect width="600" height="460" fill="#EEF2F6"/>
+          <g fill="#E1E8F0"><rect x="30" y="30" width="150" height="110" rx="10"/><rect x="220" y="30" width="160" height="110" rx="10"/><rect x="420" y="30" width="150" height="110" rx="10"/><rect x="30" y="190" width="150" height="100" rx="10"/><rect x="420" y="190" width="150" height="100" rx="10"/><rect x="30" y="340" width="150" height="100" rx="10"/><rect x="220" y="340" width="160" height="100" rx="10"/><rect x="420" y="340" width="150" height="100" rx="10"/></g>
+          <rect x="220" y="190" width="160" height="100" rx="14" fill="#CDEBDF"/>
+          <g fill="#9ED6C2"><circle cx="250" cy="215" r="12"/><circle cx="350" cy="220" r="14"/><circle cx="260" cy="265" r="14"/><circle cx="345" cy="265" r="11"/></g>
+          <circle cx="300" cy="240" r="14" fill="#fff" stroke="#9ED6C2" stroke-width="4"/>
+          <g stroke="#fff" stroke-width="22" stroke-linecap="round"><path d="M0 165h600M0 315h600M200 0v460M400 0v460"/></g>
+          <path d="M0 165h600" stroke="#F3D79B" stroke-width="10"/>
+          <text x="40" y="160" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#4E5B6E">Av. de ejemplo</text>
+          <text x="40" y="310" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#4E5B6E">Calle de ejemplo</text>
+          <text x="300" y="304" text-anchor="middle" font-family="Lexend, sans-serif" font-size="12" font-weight="600" fill="#1B6E5C">Plaza</text>
+          <g transform="translate(470 290)"><circle class="onda" cx="0" cy="22" r="30" fill="#2457A6" opacity=".4"/></g>
+          <g class="marcador" transform="translate(470 290)"><path d="M0 22c-14-16-22-26-22-40a22 22 0 0 1 44 0c0 14-8 24-22 40z" fill="#2457A6"/><circle cx="0" cy="-18" r="8" fill="#fff"/></g>
+          <g transform="translate(400 210)"><rect width="150" height="40" rx="12" fill="#fff" stroke="#DCE7F5"/><text x="75" y="25" text-anchor="middle" font-family="Lexend, sans-serif" font-size="13" font-weight="600" fill="#0E2546">Kine Movimiento</text></g>
+        </svg>
+      </div>
+      <div class="form rv" style="--d:1">
+        <h3>Escríbenos</h3>
+        <p>Formulario de muestra. Para agendar usa WhatsApp.</p>
+        <label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled>
+        <label for="e">Especialidad</label><select id="e" disabled><option>Traumatológica</option></select>
+        <label for="m">Mensaje</label><textarea id="m" placeholder="Cuéntanos qué te pasa" disabled></textarea>
+        <a class="btn btn-wsp" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Centro%20Kin%C3%A9sico%20Movimiento" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Agendar por WhatsApp</a>
+        <div class="datos">
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Dirección</small>Calle de ejemplo 456, La Cruz</div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><small>Teléfono y WhatsApp</small><a href="https://wa.me/56912345678" target="_blank" rel="noopener">+56 9 1234 5678</a></div></div>
+          <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg><div><small>Correo</small><a href="mailto:contacto@kinemovimiento.cl">contacto@kinemovimiento.cl</a></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta-final blanca">
+  <div class="wrap">
+    <div class="cta-caja rv">
+      <div><h2>¿Te duele hace más de dos semanas?</h2><p>No esperes a que se vuelva crónico. Agenda tu evaluación y sal con un plan claro.</p></div>
+      <a class="btn" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20agendar%20una%20evaluaci%C3%B3n%20kin%C3%A9sica" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Agendar evaluación</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>Centro Kinésico Movimiento</h4><p>Kinesiología traumatológica, deportiva, respiratoria y de adulto mayor en La Cruz.</p></div>
+    <div><h4>Visítanos</h4><p>Calle de ejemplo 456, La Cruz</p><p>Lun a Vie 8:00–20:00</p><p>Sáb 9:00–13:00</p></div>
+    <div><h4>Contacto</h4><p><a href="https://wa.me/56912345678" target="_blank" rel="noopener">+56 9 1234 5678</a></p><p><a href="mailto:contacto@kinemovimiento.cl">contacto@kinemovimiento.cl</a></p></div>
+    <div><h4>Explora</h4><p><a href="#servicios">Especialidades</a></p><p><a href="#precios">Valores</a></p><p><a href="#horario">Horario</a></p></div>
+    <div class="legal">© 2026 Centro Kinésico Movimiento · Sitio de demostración con datos ficticios · Diseño de OgasDigital.</div>
+  </div>
+</footer>
+
+<div style="position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:#14181F;color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font:500 13px Inter,system-ui,sans-serif;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)"><span><b>Proyecto de demostración</b> · negocio ficticio</span><a href="../#trabajos" style="background:#fff;color:#14181F;text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap">Volver a OgasDigital</a></div>
+<a class="btn btn-wsp flotante" href="https://wa.me/56912345678?text=Hola%2C%20quiero%20agendar%20una%20hora%20en%20Centro%20Kin%C3%A9sico%20Movimiento" target="_blank" rel="noopener" aria-label="Agendar por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span>Agendar</span></a>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Menú móvil
+  var bt = document.querySelector('.hamb'), mn = document.getElementById('menu');
+  bt.addEventListener('click', function(){
+    var abierto = bt.getAttribute('aria-expanded') === 'true';
+    bt.setAttribute('aria-expanded', String(!abierto));
+    bt.setAttribute('aria-label', abierto ? 'Abrir menú' : 'Cerrar menú');
+    mn.classList.toggle('abierto', !abierto);
+  });
+  mn.querySelectorAll('a').forEach(function(a){ a.addEventListener('click', function(){ bt.setAttribute('aria-expanded','false'); bt.setAttribute('aria-label','Abrir menú'); mn.classList.remove('abierto'); }); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mn.classList.contains('abierto')){ bt.click(); bt.focus(); } });
+
+  // Aparición al hacer scroll
+  var rvs = document.querySelectorAll('.rv');
+  if (reduce || !('IntersectionObserver' in window)) { rvs.forEach(function(el){ el.classList.add('on'); }); }
+  else {
+    var io = new IntersectionObserver(function(es){ es.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('on'); io.unobserve(e.target); } }); }, {threshold:.12, rootMargin:'0px 0px -40px 0px'});
+    rvs.forEach(function(el){ io.observe(el); });
+  }
+
+  // Contadores
+  var fmt = function(n){ return n.toLocaleString('es-CL'); };
+  var cnts = document.querySelectorAll('.cnt');
+  if (!reduce && 'IntersectionObserver' in window) {
+    var ioC = new IntersectionObserver(function(es){ es.forEach(function(e){
+      if(!e.isIntersecting) return; ioC.unobserve(e.target);
+      var el = e.target, fin = +el.dataset.to, t0 = null, dur = 1400;
+      function paso(t){ if(!t0) t0 = t; var p = Math.min((t - t0)/dur, 1); var v = Math.round(fin * (1 - Math.pow(1 - p, 3))); el.textContent = fmt(v); if(p < 1) requestAnimationFrame(paso); }
+      el.textContent = '0'; requestAnimationFrame(paso);
+    }); }, {threshold:.6});
+    cnts.forEach(function(c){ ioC.observe(c); });
+  }
+
+  // Pestañas de valores
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('[role="tab"]'));
+  function activar(tab){
+    tabs.forEach(function(t){ var on = t === tab; t.setAttribute('aria-selected', String(on)); t.tabIndex = on ? 0 : -1; document.getElementById(t.getAttribute('aria-controls')).hidden = !on; });
+    var panel = document.getElementById(tab.getAttribute('aria-controls'));
+    panel.querySelectorAll('.rv').forEach(function(el){ el.classList.add('on'); });
+  }
+  tabs.forEach(function(t, i){
+    t.addEventListener('click', function(){ activar(t); });
+    t.addEventListener('keydown', function(e){
+      if(e.key === 'ArrowRight' || e.key === 'ArrowLeft'){ var n = tabs[(i + (e.key === 'ArrowRight' ? 1 : -1) + tabs.length) % tabs.length]; activar(n); n.focus(); e.preventDefault(); }
+    });
+  });
+
+  // Horario: marcar hoy y estado abierto/cerrado
+  var horario = {1:[[8,13],[15,20]],2:[[8,13],[15,20]],3:[[8,13],[15,20]],4:[[8,13],[15,20]],5:[[8,13],[15,19]],6:[[9,13]],0:[]};
+  var ahora = new Date(), dia = ahora.getDay(), h = ahora.getHours() + ahora.getMinutes()/60;
+  var fila = document.querySelector('tr[data-dia="' + dia + '"]'); if (fila) fila.classList.add('hoy');
+  var abierto = horario[dia].some(function(r){ return h >= r[0] && h < r[1]; });
+  var est = document.getElementById('estado');
+  est.querySelector('span').textContent = abierto ? 'Abierto ahora · Lun a Vie 8:00–20:00 · Sáb 9:00–13:00' : 'Cerrado ahora · Lun a Vie 8:00–20:00 · Sáb 9:00–13:00';
+  if (!abierto) est.classList.add('cerrado');
+
+  // Carrusel de opiniones
+  var pista = document.querySelector('.pista-res'), items = pista.querySelectorAll('.resena'), puntos = document.querySelector('.puntos');
+  function ancho(){ return items[0].getBoundingClientRect().width + 20; }
+  function armarPuntos(){
+    var n = Math.round((pista.scrollWidth - pista.clientWidth) / ancho()) + 1;
+    puntos.innerHTML = '';
+    for (var k = 0; k < n; k++) puntos.appendChild(document.createElement('span'));
+    marcar();
+  }
+  window.addEventListener('resize', armarPuntos);
+  function indice(){ return Math.round(pista.scrollLeft / ancho()); }
+  function marcar(){ var i = indice(); puntos.querySelectorAll('span').forEach(function(s, k){ s.classList.toggle('on', k === i); }); }
+  function mover(dir){
+    var max = pista.scrollWidth - pista.clientWidth - 4;
+    var destino = pista.scrollLeft + dir * ancho();
+    if (destino > max + ancho()/2) destino = 0; else if (destino < -ancho()/2) destino = max;
+    pista.scrollTo({left: destino, behavior: reduce ? 'auto' : 'smooth'});
+  }
+  document.querySelector('.ctrl .prev').addEventListener('click', function(){ mover(-1); });
+  document.querySelector('.ctrl .next').addEventListener('click', function(){ mover(1); });
+  pista.addEventListener('scroll', function(){ window.requestAnimationFrame(marcar); }, {passive:true});
+  armarPuntos();
+  if (!reduce) {
+    var pausa = false, car = document.querySelector('.carrusel');
+    ['mouseenter','focusin','touchstart'].forEach(function(ev){ car.addEventListener(ev, function(){ pausa = true; }, {passive:true}); });
+    ['mouseleave','focusout'].forEach(function(ev){ car.addEventListener(ev, function(){ pausa = false; }); });
+    setInterval(function(){ if(!pausa && !document.hidden) mover(1); }, 6000);
+  }
+})();
+</script>
+</body>
+</html>

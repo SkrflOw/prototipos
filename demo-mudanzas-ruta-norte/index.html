@@ -1,0 +1,998 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mudanzas Ruta Norte · Mudanzas y fletes en Hijuelas</title>
+<meta name="description" content="Mudanzas Ruta Norte: fletes, mudanzas completas y embalaje desde Hijuelas a toda la V Región y Santiago. Cotiza en línea y reserva por WhatsApp.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Public+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --acento:#1D4ED8; --acento-osc:#0E1A3A; --amarillo:#FFC53D; --fondo:#F5F3EE; --crema:#ECE7DC;
+  --tinta:#111827; --suave:#4B5263; --borde:rgba(17,24,39,.11); --blanco:#fff;
+  --titulo:'Bricolage Grotesque',Georgia,sans-serif; --radio:20px;
+  --suave-mov:cubic-bezier(.22,.8,.3,1);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;font-family:'Public Sans',system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img,svg{max-width:100%}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);letter-spacing:-.025em;margin:0;font-weight:800;line-height:1.02}
+h2{font-size:clamp(2.1rem,4.4vw,3.6rem)}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--acento);margin-bottom:16px}
+.eyebrow:before{content:"";width:22px;height:3px;border-radius:2px;background:var(--amarillo)}
+:focus-visible{outline:3px solid var(--acento);outline-offset:3px;border-radius:6px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+
+/* Botones */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:14px;font-weight:700;font-size:15.5px;text-decoration:none;border:2px solid transparent;cursor:pointer;font-family:inherit;transition:transform .25s var(--suave-mov),background-color .25s ease,box-shadow .25s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-primario{background:var(--acento);color:#fff;box-shadow:0 10px 24px -12px rgba(29,78,216,.7)}
+.btn-primario:hover{background:#1A3FB0}
+.btn-amarillo{background:var(--amarillo);color:var(--acento-osc)}
+.btn-amarillo:hover{background:#FFD266}
+.btn-borde{border-color:currentColor;background:transparent}
+.btn-chico{padding:10px 16px;font-size:14px;border-radius:11px}
+.btn svg{width:19px;height:19px;flex:none}
+
+/* Navegación */
+.barra-sup{background:var(--acento-osc);color:rgba(255,255,255,.9);font-size:13px}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:38px;align-items:center;overflow:hidden;white-space:nowrap}
+.barra-sup b{color:var(--amarillo);font-weight:600}
+nav{position:sticky;top:0;z-index:40;background:color-mix(in srgb,var(--fondo) 94%,transparent);border-bottom:1px solid var(--borde);backdrop-filter:saturate(1.2)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none;min-width:0}
+.logo svg{flex:none;width:42px;height:42px}
+.logo span{font:800 1.2rem/1 var(--titulo);white-space:nowrap;overflow:hidden;text-overflow:ellipsis;letter-spacing:-.02em}
+.logo small{display:block;font:600 11px 'Public Sans',sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--suave);margin-top:4px}
+.menu{display:flex;gap:26px;font-size:15px;font-weight:500}
+.menu a{text-decoration:none;color:var(--suave);position:relative;padding:4px 0}
+.menu a:after{content:"";position:absolute;left:0;right:0;bottom:-2px;height:2px;background:var(--amarillo);transform:scaleX(0);transform-origin:left;transition:transform .3s var(--suave-mov)}
+.menu a:hover{color:var(--tinta)}
+.menu a:hover:after{transform:scaleX(1)}
+.nav-der{display:flex;align-items:center;gap:10px}
+.menu-btn{display:none;width:44px;height:44px;border-radius:11px;border:1.5px solid var(--borde);background:#fff;cursor:pointer;place-items:center;color:var(--tinta)}
+.menu-btn svg{width:22px;height:22px}
+
+/* Hero a pantalla completa con escena animada */
+.hero{position:relative;min-height:calc(100svh - 110px);display:flex;flex-direction:column;background:linear-gradient(180deg,#DCE7FB 0%,#EEF2F8 45%,#F6EBD3 100%);overflow:hidden}
+.hero-txt{position:relative;z-index:2;padding:56px 0 0}
+.hero .acciones .btn{padding:14px 20px}
+.hero-txt .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:end}
+h1{font-size:clamp(2.6rem,6vw,5.3rem);letter-spacing:-.035em}
+h1 em{font-style:normal;color:var(--acento);position:relative;white-space:nowrap}
+h1 em:after{content:"";position:absolute;left:-2%;right:-2%;bottom:.06em;height:.16em;background:var(--amarillo);z-index:-1;border-radius:4px}
+.bajada{font-size:clamp(1.05rem,1.6vw,1.22rem);color:var(--suave);max-width:30em;margin:0 0 26px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.garantias{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:22px;font-size:14px;font-weight:600;color:var(--acento-osc)}
+.garantias span{display:inline-flex;align-items:center;gap:7px}
+.garantias svg{width:17px;height:17px;color:var(--acento)}
+.escena{position:relative;flex:1;min-height:300px;margin-top:-30px}
+.escena svg{position:absolute;inset:0;width:100%;height:100%}
+.chip-hero{position:absolute;z-index:3;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 18px 36px -18px rgba(14,26,58,.45);font-size:14px;line-height:1.35;animation:flota 6s ease-in-out infinite}
+.chip-hero small{display:block;color:var(--suave);font-size:12px}
+.chip-hero b{font-family:var(--titulo);font-size:1.15rem}
+.chip-hero.a{left:5%;top:16%}
+.chip-hero.b{right:5%;top:16%;animation-delay:-3s}
+.estrellas{color:#D99500;letter-spacing:1px}
+
+@keyframes flota{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+@keyframes rueda{to{transform:rotate(360deg)}}
+@keyframes lineas{to{transform:translateX(-160px)}}
+@keyframes fila{to{transform:translateX(-1440px)}}
+@keyframes nube{from{transform:translateX(-200px)}to{transform:translateX(1640px)}}
+@keyframes rebote{0%,100%{transform:translateY(0)}50%{transform:translateY(-2.5px)}}
+@keyframes humo{0%{opacity:.55;transform:translate(0,0) scale(.6)}100%{opacity:0;transform:translate(-46px,-22px) scale(1.6)}}
+@keyframes ruta{to{stroke-dashoffset:-48}}
+@keyframes pulso{0%{transform:scale(.6);opacity:.7}100%{transform:scale(2.4);opacity:0}}
+@keyframes marquesina{to{transform:translateX(-50%)}}
+.rueda{transform-box:fill-box;transform-origin:center;animation:rueda .9s linear infinite}
+.lineas{animation:lineas .7s linear infinite}
+.arboles{animation:fila 28s linear infinite}
+.cerros{animation:fila 90s linear infinite}
+.nube{animation:nube 60s linear infinite}
+.nube.n2{animation-duration:85s;animation-delay:-40s}
+.camion{animation:rebote .45s ease-in-out infinite}
+.humo{transform-box:fill-box;transform-origin:center;animation:humo 1.6s ease-out infinite}
+.humo.h2{animation-delay:-.8s}
+
+/* Marquesina */
+.marquesina{background:var(--amarillo);color:var(--acento-osc);overflow:hidden;border-block:2px solid var(--acento-osc)}
+.marquesina .pista{display:flex;width:max-content;animation:marquesina 38s linear infinite}
+.marquesina ul{display:flex;list-style:none;margin:0;padding:14px 0;gap:0}
+.marquesina li{font:800 1.15rem var(--titulo);padding:0 26px;white-space:nowrap;display:flex;align-items:center;gap:26px}
+.marquesina li:after{content:"";width:9px;height:9px;border-radius:50%;background:var(--acento)}
+
+/* Secciones */
+.seccion{padding:110px 0}
+.cabecera{max-width:700px;margin-bottom:56px}
+.cabecera p{color:var(--suave);font-size:1.1rem;margin:18px 0 0}
+.oscura{background:var(--acento-osc);color:#fff}
+.oscura .cabecera p{color:rgba(255,255,255,.78)}
+.oscura .eyebrow{color:var(--amarillo)}
+
+/* Servicios en zigzag */
+.zig{display:grid;gap:30px}
+.servicio{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center;background:#fff;border:1px solid var(--borde);border-radius:28px;padding:24px;transition:transform .35s var(--suave-mov),box-shadow .35s ease}
+.servicio:hover{transform:translateY(-4px);box-shadow:0 30px 60px -36px rgba(14,26,58,.4)}
+.servicio:nth-child(even) .ilus{order:2}
+.ilus{border-radius:20px;overflow:hidden;aspect-ratio:16/11;background:#E4ECFB}
+.ilus svg{display:block;width:100%;height:100%}
+.servicio .txt{padding:16px 24px 16px 0}
+.servicio:nth-child(even) .txt{padding:16px 0 16px 24px}
+.num{font:800 .95rem var(--titulo);color:var(--acento);letter-spacing:.06em}
+.servicio h3{font-size:clamp(1.7rem,2.6vw,2.3rem);margin:8px 0 12px}
+.servicio p{color:var(--suave);margin:0 0 18px}
+.check{list-style:none;padding:0;margin:0 0 22px;display:grid;gap:9px}
+.check li{display:flex;gap:10px;align-items:flex-start}
+.check li:before{content:"";flex:none;width:20px;height:20px;margin-top:2px;border-radius:6px;background:var(--amarillo) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%230E1A3A' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m5 12.5 4.5 4.5L19 7.5'/%3E%3C/svg%3E") center/13px no-repeat}
+.desde{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;padding-top:18px;border-top:1px dashed var(--borde)}
+.desde small{color:var(--suave);font-size:13px}
+.desde b{font:800 1.8rem var(--titulo);letter-spacing:-.02em}
+
+/* Cifras */
+.cifras{background:var(--acento);color:#fff;padding:64px 0;position:relative;overflow:hidden}
+.cifras:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 60px,rgba(255,255,255,.05) 60px 61px)}
+.cifras .wrap{position:relative;display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.cifra strong{display:block;font:800 clamp(2.6rem,5vw,4rem)/1 var(--titulo);letter-spacing:-.03em}
+.cifra > span{display:block;margin-top:10px;font-size:15px;color:rgba(255,255,255,.86);max-width:16em}
+.cifra{border-left:3px solid var(--amarillo);padding-left:18px}
+
+/* Cotizador */
+.cotizador{display:grid;grid-template-columns:1.15fr .85fr;gap:28px;align-items:start}
+.panel{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:24px;padding:30px}
+fieldset{border:0;margin:0 0 28px;padding:0}
+legend{font:700 1.05rem var(--titulo);margin-bottom:12px;padding:0;letter-spacing:-.01em}
+legend small{font:500 13px 'Public Sans',sans-serif;color:rgba(255,255,255,.7);margin-left:6px}
+.opciones{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.opciones.cinco{grid-template-columns:repeat(5,1fr)}
+.opcion{position:relative}
+.opcion input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opcion label{display:block;height:100%;padding:14px 14px;border-radius:14px;border:1.5px solid rgba(255,255,255,.2);cursor:pointer;font-size:14px;line-height:1.35;transition:border-color .2s,background-color .2s,transform .2s var(--suave-mov)}
+.opcion label b{display:block;font-size:15px;margin-bottom:3px}
+.opcion label span{color:rgba(255,255,255,.72);font-size:12.5px}
+.opcion label:hover{border-color:rgba(255,255,255,.5);transform:translateY(-2px)}
+.opcion input:checked+label{background:var(--amarillo);border-color:var(--amarillo);color:var(--acento-osc)}
+.opcion input:checked+label span{color:rgba(14,26,58,.78)}
+.opcion input:focus-visible+label{outline:3px solid #fff;outline-offset:3px}
+.cinco .opcion label{text-align:center;padding:14px 8px}
+.cinco svg{display:block;margin:0 auto 6px;width:30px;height:30px}
+.km-fila{display:flex;align-items:center;gap:16px}
+.km-fila output{flex:none;min-width:94px;text-align:right;font:800 1.5rem var(--titulo)}
+input[type=range]{flex:1;accent-color:var(--amarillo);height:28px;cursor:pointer}
+.atajos{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.atajos button{font:600 13px 'Public Sans',sans-serif;color:#fff;background:transparent;border:1.5px solid rgba(255,255,255,.25);border-radius:999px;padding:7px 13px;cursor:pointer;transition:background-color .2s,border-color .2s}
+.atajos button:hover{border-color:#fff}
+.atajos button[aria-pressed=true]{background:#fff;color:var(--acento-osc);border-color:#fff}
+.ticket{position:sticky;top:96px;background:#fff;color:var(--tinta);border-radius:24px;padding:30px;box-shadow:0 40px 80px -40px rgba(0,0,0,.6)}
+.ticket:before,.ticket:after{content:"";position:absolute;top:132px;width:26px;height:26px;border-radius:50%;background:var(--acento-osc)}
+.ticket:before{left:-13px}.ticket:after{right:-13px}
+.ticket .tit{font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--suave)}
+.precio{font:800 clamp(2.4rem,4vw,3.3rem)/1 var(--titulo);letter-spacing:-.03em;margin:12px 0 6px;transition:opacity .25s}
+.precio.cambia{opacity:.35}
+.rango{color:var(--suave);font-size:14px;margin:0 0 22px;padding-bottom:24px;border-bottom:2px dashed var(--borde)}
+.detalle{list-style:none;padding:0;margin:0 0 24px;display:grid;gap:12px;font-size:14.5px}
+.detalle li{display:flex;justify-content:space-between;gap:12px}
+.detalle li span{color:var(--suave)}
+.detalle li b{text-align:right}
+.ticket .btn{width:100%}
+.letra{font-size:12.5px;color:var(--suave);margin:14px 0 0;line-height:1.5}
+.tarifas{margin-top:48px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.tarifa{border-top:2px solid rgba(255,255,255,.2);padding-top:16px}
+.tarifa b{display:block;font:800 1.45rem var(--titulo);color:var(--amarillo)}
+.tarifa span{font-size:14px;color:rgba(255,255,255,.8)}
+
+/* Cobertura */
+.cobertura{display:grid;grid-template-columns:1.3fr .7fr;gap:40px;align-items:center}
+.mapa-svg{background:#fff;border:1px solid var(--borde);border-radius:28px;padding:10px;box-shadow:0 30px 60px -40px rgba(14,26,58,.35)}
+.mapa-svg svg{display:block;width:100%;height:auto}
+.ruta{stroke-dasharray:8 16;animation:ruta 1.4s linear infinite}
+.ondas{transform-box:fill-box;transform-origin:center;animation:pulso 2.2s ease-out infinite}
+.zonas{display:grid;gap:14px}
+.zona{background:#fff;border:1px solid var(--borde);border-radius:18px;padding:20px 22px;display:grid;grid-template-columns:auto 1fr;gap:4px 14px;transition:transform .3s var(--suave-mov),box-shadow .3s}
+.zona:hover{transform:translateX(4px);box-shadow:0 16px 30px -22px rgba(14,26,58,.45)}
+.zona i{grid-row:span 2;width:14px;height:14px;border-radius:50%;margin-top:6px}
+.zona b{font:800 1.15rem var(--titulo)}
+.zona span{color:var(--suave);font-size:14.5px}
+
+/* Línea de tiempo: cómo reservar */
+.pasos{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative;counter-reset:paso}
+.pasos:before{content:"";position:absolute;left:4%;right:4%;top:34px;height:6px;border-radius:3px;background:repeating-linear-gradient(90deg,var(--amarillo) 0 26px,transparent 26px 44px),#2A3A63}
+.paso{position:relative;counter-increment:paso}
+.paso .bola{position:relative;width:74px;height:74px;border-radius:22px;background:var(--acento);display:grid;place-items:center;color:#fff;box-shadow:0 0 0 8px var(--acento-osc);margin-bottom:24px;transition:transform .3s var(--suave-mov)}
+.paso:hover .bola{transform:translateY(-4px) rotate(-4deg)}
+.paso .bola svg{width:32px;height:32px}
+.paso .bola:after{content:counter(paso);position:absolute;right:-8px;top:-8px;width:28px;height:28px;border-radius:50%;background:var(--amarillo);color:var(--acento-osc);font:800 14px/28px var(--titulo);text-align:center}
+.paso h3{font-size:1.4rem;margin-bottom:8px}
+.paso p{margin:0;color:rgba(255,255,255,.78);font-size:15px}
+.aviso-reserva{margin-top:52px;display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;padding:22px 26px;border-radius:18px;background:rgba(255,197,61,.12);border:1px solid rgba(255,197,61,.35)}
+.aviso-reserva p{margin:0;max-width:44em}
+
+/* Nosotros */
+.nosotros{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.cita{font:600 clamp(1.5rem,2.6vw,2.1rem)/1.25 var(--titulo);letter-spacing:-.02em;margin:0 0 22px}
+.firma{display:flex;align-items:center;gap:14px;color:var(--suave);font-size:14.5px}
+.firma i{width:48px;height:48px;border-radius:50%;background:var(--crema);display:grid;place-items:center;font:800 1rem var(--titulo);font-style:normal;color:var(--acento)}
+.firma b{display:block;color:var(--tinta)}
+.promesas{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.promesa{background:#fff;border:1px solid var(--borde);border-radius:20px;padding:24px;transition:transform .35s var(--suave-mov),box-shadow .35s}
+.promesa:hover{transform:translateY(-5px);box-shadow:0 24px 44px -28px rgba(14,26,58,.45)}
+.promesa svg{width:40px;height:40px;color:var(--acento)}
+.promesa h3{font-size:1.2rem;margin:14px 0 6px;line-height:1.15}
+.promesa p{margin:0;color:var(--suave);font-size:14.5px}
+
+/* Galería bento */
+.bento{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:16px}
+.bento figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:#E4ECFB;transition:transform .4s var(--suave-mov)}
+.bento figure:hover{transform:scale(1.015)}
+.bento figure svg{position:absolute;inset:0;width:100%;height:100%}
+.bento figcaption{position:absolute;left:14px;bottom:14px;background:rgba(14,26,58,.82);color:#fff;font-size:13px;font-weight:600;padding:6px 12px;border-radius:999px}
+.b1{grid-column:span 2;grid-row:span 2}
+.b2{grid-column:span 2}
+.b4{grid-column:span 1}
+
+/* Reseñas: carrusel */
+.resenas-cab{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+.nota-grande{display:flex;align-items:center;gap:16px}
+.nota-grande strong{font:800 4.4rem/1 var(--titulo);letter-spacing:-.04em}
+.nota-grande small{display:block;color:var(--suave);font-size:14px}
+.carrusel{overflow:hidden;margin:0 -8px;padding:8px}
+.pista-c{display:flex;gap:20px;transition:transform .6s var(--suave-mov)}
+.resena{flex:0 0 calc((100% - 40px)/3);background:#fff;border:1px solid var(--borde);border-radius:22px;padding:28px;display:flex;flex-direction:column;gap:16px;margin:0}
+.resena blockquote{margin:0;font-size:1.02rem}
+.resena figcaption{margin-top:auto;display:flex;align-items:center;gap:12px;font-size:14px;color:var(--suave)}
+.resena figcaption i{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;font:800 .95rem var(--titulo);font-style:normal;color:#fff;background:var(--acento)}
+.resena figcaption b{display:block;color:var(--tinta)}
+.controles{display:flex;align-items:center;gap:10px;margin-top:26px}
+.controles button.flecha{width:46px;height:46px;border-radius:50%;border:1.5px solid var(--borde);background:#fff;cursor:pointer;display:grid;place-items:center;transition:background-color .2s,transform .2s}
+.controles button.flecha:hover{background:var(--amarillo);transform:translateY(-2px)}
+.controles svg{width:20px;height:20px}
+.puntos{display:flex;gap:8px;margin-left:10px}
+.puntos button{width:10px;height:10px;border-radius:999px;border:0;padding:0;background:rgba(17,24,39,.22);cursor:pointer;transition:width .3s,background-color .3s}
+.puntos button[aria-current=true]{width:28px;background:var(--acento)}
+
+/* Preguntas */
+.faq-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start}
+details{border-bottom:1px solid var(--borde);padding:22px 0}
+details:first-child{border-top:1px solid var(--borde)}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:700 1.15rem/1.3 var(--titulo)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"";flex:none;width:28px;height:28px;border-radius:50%;background:var(--crema) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%231D4ED8' stroke-width='2.6' stroke-linecap='round'%3E%3Cpath d='M12 6v12M6 12h12'/%3E%3C/svg%3E") center/14px no-repeat;transition:transform .3s var(--suave-mov)}
+details[open] summary:after{transform:rotate(45deg)}
+details p{margin:12px 0 0;color:var(--suave)}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:stretch}
+.cta-grande{position:relative;overflow:hidden;background:var(--acento);color:#fff;border-radius:28px;padding:44px;display:flex;flex-direction:column;justify-content:space-between;gap:30px;min-height:420px}
+.cta-grande h2{font-size:clamp(2rem,3.6vw,3rem)}
+.cta-grande p{color:rgba(255,255,255,.85);margin:14px 0 0;max-width:28em}
+.cta-grande{padding-bottom:150px}
+.cta-grande .camioncito{position:absolute;right:-24px;bottom:-14px;width:260px;opacity:.95}
+.datos{display:grid;gap:4px;position:relative;z-index:1}
+.dato{display:flex;gap:14px;padding:8px 0;font-size:15px}
+.dato svg{flex:none;width:20px;height:20px;color:var(--amarillo);margin-top:3px}
+.dato small{display:block;font-size:12px;color:rgba(255,255,255,.7);text-transform:uppercase;letter-spacing:.08em}
+.form{background:#fff;border:1px solid var(--borde);border-radius:28px;padding:34px}
+.form h3{font-size:1.5rem;margin-bottom:6px}
+.form .nota-form{margin:0 0 10px;color:var(--suave);font-size:14px}
+.form label{display:block;font-size:13px;font-weight:700;margin:14px 0 6px}
+.form input,.form textarea,.form select{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--borde);border-radius:12px;background:var(--fondo);color:var(--tinta)}
+.form textarea{min-height:90px;resize:none}
+.form .dos{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .btn{width:100%;margin-top:20px}
+
+/* Pie */
+footer{background:var(--acento-osc);color:rgba(255,255,255,.75);padding:64px 0 110px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font:800 1.15rem var(--titulo);margin:0 0 12px}
+footer p{margin:0 0 6px}
+footer a{color:#fff}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;background:#1F8F4E;color:#fff;box-shadow:0 14px 30px -10px rgba(0,0,0,.45);border-radius:999px}
+.flotante:hover{background:#18763F}
+
+/* Aparición al hacer scroll */
+.js .reveal{opacity:0;transform:translateY(22px);transition:opacity .65s var(--suave-mov),transform .65s var(--suave-mov);transition-delay:var(--d,0ms)}
+.js .reveal.visto{opacity:1;transform:none}
+
+@media (max-width:980px){
+  .hero-txt .wrap,.cotizador,.cobertura,.nosotros,.faq-grid,.contacto{grid-template-columns:1fr}
+  .servicio{grid-template-columns:1fr;gap:10px}
+  .servicio:nth-child(even) .ilus{order:0}
+  .servicio .txt,.servicio:nth-child(even) .txt{padding:14px 8px 8px}
+  .cifras .wrap{grid-template-columns:1fr 1fr;gap:36px 20px}
+  .pasos{grid-template-columns:1fr 1fr;gap:40px 24px}
+  .pasos:before{display:none}
+  .tarifas{grid-template-columns:1fr 1fr}
+  .resena{flex-basis:calc((100% - 20px)/2)}
+  .ticket{position:relative;top:0}
+  .bento{grid-template-columns:1fr 1fr;grid-auto-rows:170px}
+  .b1{grid-column:span 2;grid-row:span 2}
+  .b2{grid-column:span 2}
+}
+@media (max-width:900px){
+  .menu-btn{display:grid}
+  .menu{position:absolute;left:0;right:0;top:100%;flex-direction:column;gap:0;background:var(--fondo);border-bottom:1px solid var(--borde);padding:8px 24px 18px;box-shadow:0 20px 30px -20px rgba(0,0,0,.3);display:none}
+  .menu.abierto{display:flex}
+  .menu a{padding:14px 0;border-bottom:1px solid var(--borde);font-size:16px}
+  .menu a:after{display:none}
+  .barra-sup .ocultar{display:none}
+  .flotante span{display:none}
+  .flotante{padding:15px}
+}
+@media (max-width:640px){
+  .wrap{padding:0 20px}
+  .seccion{padding:76px 0}
+  .hero-txt{padding-top:34px}
+  .escena{min-height:270px;margin-top:0}
+  .chip-hero.a{display:none}
+  .chip-hero.b{left:auto;right:12px;bottom:auto;top:10px;padding:9px 12px}
+  .opciones{grid-template-columns:1fr}
+  .opciones.cinco{grid-template-columns:1fr 1fr}
+  .opciones.cinco .opcion:last-child{grid-column:span 2}
+  .panel,.ticket,.form{padding:22px}
+  .pasos{grid-template-columns:1fr}
+  .promesas{grid-template-columns:1fr}
+  .resena{flex-basis:100%}
+  .cta-grande{padding:30px 24px;min-height:0}
+  .cta-grande{padding-bottom:120px}
+  .cta-grande .camioncito{width:190px}
+  .form .dos{grid-template-columns:1fr}
+  .cifra strong{font-size:2.5rem}
+  .nav-der .btn-chico{display:none}
+  footer .wrap{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*:before,*:after{animation:none!important;transition:none!important}
+  .js .reveal{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+
+<div class="barra-sup"><div class="wrap"><span>Cotizaciones <b>Lun a Sáb 8:00–20:00</b><span class="ocultar"> · Mudanzas también domingo</span></span><span class="ocultar">Hijuelas · V Región y Santiago</span></div></div>
+
+<nav aria-label="Principal">
+  <div class="wrap">
+    <a class="logo" href="#inicio" aria-label="Mudanzas Ruta Norte, inicio">
+      <svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="13" fill="#1D4ED8"/><path d="M9 31V17h18v14" fill="#FFC53D"/><path d="M27 21h7l5 6v4H27z" fill="#fff"/><circle cx="16" cy="33" r="3.6" fill="#0E1A3A" stroke="#fff" stroke-width="1.6"/><circle cx="33" cy="33" r="3.6" fill="#0E1A3A" stroke="#fff" stroke-width="1.6"/></svg>
+      <span>Ruta Norte<small>Mudanzas y fletes</small></span>
+    </a>
+    <div class="menu" id="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Cotizador</a>
+      <a href="#cobertura">Cobertura</a>
+      <a href="#reservar">Cómo reservar</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <div class="nav-der">
+      <a class="btn btn-primario btn-chico" href="#precios">Cotizar ahora</a>
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="hero-txt">
+    <div class="wrap">
+      <div class="reveal">
+        <span class="eyebrow">Mudanzas y fletes desde Hijuelas</span>
+        <h1>Tu casa llega <em>entera</em> a destino.</h1>
+      </div>
+      <div class="reveal" style="--d:150ms">
+        <p class="bajada">Embalamos, cargamos y manejamos por ti. Precio cerrado antes de salir, camión con seguro de carga y un equipo que trata tus cosas como si fueran suyas.</p>
+        <div class="acciones">
+          <a class="btn btn-primario" href="#precios">Calcular mi mudanza</a>
+          <a class="btn btn-borde" href="https://wa.me/56912345678?text=Hola%20Ruta%20Norte%2C%20quiero%20cotizar%20una%20mudanza" target="_blank" rel="noopener">Hablar por WhatsApp</a>
+        </div>
+        <div class="garantias">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8.2 8 9 4.6-.8 8-4.5 8-9V6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg>Seguro de carga</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>Llegamos a la hora</span>
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16v12H4z"/><path d="M4 11h16M9 15h2"/></svg>Precio cerrado</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="escena" aria-hidden="true">
+    <div class="chip-hero a"><span class="estrellas">★★★★★</span><small>4,9 de 5 · 214 reseñas</small></div>
+    <div class="chip-hero b"><small>Próxima salida a Santiago</small><b>Jueves 8:00</b></div>
+    <svg viewBox="0 0 1440 520" preserveAspectRatio="xMidYMax slice">
+      <defs>
+        <linearGradient id="gCerroLejos" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#A9BEDF"/><stop offset="1" stop-color="#C9D6EA"/></linearGradient>
+        <linearGradient id="gCerroMedio" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FA37A"/><stop offset="1" stop-color="#9DB98A"/></linearGradient>
+        <linearGradient id="gCaja" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2A5DE8"/><stop offset="1" stop-color="#1A44C2"/></linearGradient>
+        <linearGradient id="gSol" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFE29A"/><stop offset="1" stop-color="#FFC53D"/></linearGradient>
+        <g id="arbol"><ellipse cx="0" cy="58" rx="22" ry="5" fill="#3E5F3A" opacity=".25"/><rect x="-3" y="30" width="6" height="28" rx="2" fill="#6B4E32"/><circle cx="0" cy="22" r="20" fill="#4F7A45"/><circle cx="-9" cy="16" r="11" fill="#5E8C52"/><circle cx="8" cy="28" r="9" fill="#43693B"/></g>
+        <g id="poste"><rect x="-2" y="0" width="4" height="70" fill="#8C8F99"/><rect x="-14" y="2" width="28" height="4" rx="2" fill="#8C8F99"/></g>
+      </defs>
+      <circle cx="1010" cy="150" r="64" fill="url(#gSol)" opacity=".9"/>
+      <g class="nube"><path d="M0 90c0-16 14-28 30-26 6-14 28-18 40-6 16-4 30 8 28 22H0z" fill="#fff" opacity=".9"/></g>
+      <g class="nube n2"><path d="M0 150c0-12 10-20 22-18 5-10 21-13 30-4 12-3 22 6 20 16H0z" fill="#fff" opacity=".8"/></g>
+      <!-- Cerros lejanos (silueta tipo La Campana) -->
+      <g class="cerros">
+        <path d="M0 300 L120 250 L210 270 L330 190 L380 205 L430 170 L470 188 L560 240 L700 220 L820 262 L940 230 L1060 250 L1180 210 L1300 245 L1440 300 V520 H0Z" fill="url(#gCerroLejos)"/>
+        <path transform="translate(1440 0)" d="M0 300 L120 250 L210 270 L330 190 L380 205 L430 170 L470 188 L560 240 L700 220 L820 262 L940 230 L1060 250 L1180 210 L1300 245 L1440 300 V520 H0Z" fill="url(#gCerroLejos)"/>
+      </g>
+      <path d="M0 330 C200 290 360 320 520 300 S860 280 1040 310 1300 290 1440 300 V520 H0Z" fill="url(#gCerroMedio)"/>
+      <!-- Fila de paltos y postes -->
+      <g class="arboles">
+        <g id="filaA">
+          <use href="#arbol" x="40" y="292"/><use href="#arbol" x="150" y="300"/><use href="#arbol" x="260" y="294"/><use href="#poste" x="330" y="300"/><use href="#arbol" x="420" y="298"/><use href="#arbol" x="540" y="290"/><use href="#arbol" x="650" y="298"/><use href="#poste" x="730" y="300"/><use href="#arbol" x="830" y="294"/><use href="#arbol" x="950" y="300"/><use href="#arbol" x="1070" y="292"/><use href="#poste" x="1130" y="300"/><use href="#arbol" x="1230" y="298"/><use href="#arbol" x="1350" y="294"/>
+        </g>
+        <use href="#filaA" x="1440"/>
+      </g>
+      <!-- Camino -->
+      <rect x="0" y="368" width="1440" height="152" fill="#E7DCC6"/>
+      <rect x="0" y="380" width="1440" height="96" fill="#3A3F4B"/>
+      <rect x="0" y="380" width="1440" height="5" fill="#2C303A"/>
+      <rect x="0" y="472" width="1440" height="4" fill="#F2F2F2" opacity=".75"/>
+      <g class="lineas"><path d="M0 428 H1600" stroke="#FFC53D" stroke-width="6" stroke-dasharray="80 80"/></g>
+      <!-- Camión -->
+      <g transform="translate(560 228)">
+        <ellipse cx="160" cy="214" rx="190" ry="12" fill="#000" opacity=".22"/>
+        <g class="camion">
+          <circle class="humo" cx="-6" cy="196" r="10" fill="#C9CED8"/>
+          <circle class="humo h2" cx="-6" cy="196" r="8" fill="#D8DCE4"/>
+          <rect x="0" y="36" width="230" height="150" rx="10" fill="url(#gCaja)"/>
+          <rect x="0" y="36" width="230" height="14" rx="7" fill="#3E6EF0"/>
+          <rect x="12" y="62" width="206" height="98" rx="6" fill="none" stroke="#fff" stroke-opacity=".18" stroke-width="2"/>
+          <text x="115" y="108" text-anchor="middle" font-family="Bricolage Grotesque,Arial,sans-serif" font-weight="800" font-size="30" fill="#fff" letter-spacing="-1">RUTA NORTE</text>
+          <text x="115" y="134" text-anchor="middle" font-family="Public Sans,Arial,sans-serif" font-weight="600" font-size="13" fill="#FFC53D" letter-spacing="2.5">MUDANZAS · FLETES</text>
+          <rect x="0" y="176" width="230" height="12" fill="#13286E"/>
+          <path d="M236 82 h62 c8 0 14 3 18 9 l26 38 c3 4 4 8 4 13 v34 c0 6-4 10-10 10 H236z" fill="#F4F6FB"/>
+          <path d="M250 94 h44 c4 0 7 2 9 5 l22 32 H250z" fill="#8EB4F7"/>
+          <path d="M258 98 l10 0 -6 28 -10 0z" fill="#fff" opacity=".5"/>
+          <rect x="236" y="150" width="110" height="6" fill="#D5DAE6"/>
+          <rect x="330" y="160" width="20" height="16" rx="4" fill="#FFC53D"/>
+          <rect x="226" y="176" width="126" height="14" rx="4" fill="#2C303A"/>
+          <g transform="translate(60 190)"><circle r="26" fill="#1B1F2A"/><g class="rueda"><circle r="12" fill="#CDD3DF"/><path d="M0-12V12M-12 0H12" stroke="#7D8597" stroke-width="3"/></g></g>
+          <g transform="translate(176 190)"><circle r="26" fill="#1B1F2A"/><g class="rueda"><circle r="12" fill="#CDD3DF"/><path d="M0-12V12M-12 0H12" stroke="#7D8597" stroke-width="3"/></g></g>
+          <g transform="translate(296 190)"><circle r="26" fill="#1B1F2A"/><g class="rueda"><circle r="12" fill="#CDD3DF"/><path d="M0-12V12M-12 0H12" stroke="#7D8597" stroke-width="3"/></g></g>
+        </g>
+      </g>
+      <path d="M0 520 H1440" stroke="#D6C9AE" stroke-width="40"/>
+    </svg>
+  </div>
+</header>
+
+<div class="marquesina" aria-label="Comunas donde trabajamos">
+  <div class="pista">
+    <ul><li>Hijuelas</li><li>La Calera</li><li>Quillota</li><li>La Cruz</li><li>Nogales</li><li>Limache</li><li>Viña del Mar</li><li>Valparaíso</li><li>San Felipe</li><li>Los Andes</li><li>Santiago</li></ul>
+    <ul aria-hidden="true"><li>Hijuelas</li><li>La Calera</li><li>Quillota</li><li>La Cruz</li><li>Nogales</li><li>Limache</li><li>Viña del Mar</li><li>Valparaíso</li><li>San Felipe</li><li>Los Andes</li><li>Santiago</li></ul>
+  </div>
+</div>
+
+<section class="seccion" id="servicios">
+  <div class="wrap">
+    <div class="cabecera reveal">
+      <span class="eyebrow">Servicios</span>
+      <h2>Desde un refrigerador hasta la casa completa</h2>
+      <p>Elige cuánto quieres hacer tú. Nosotros nos encargamos del resto, con el mismo cuidado en un flete de 20 minutos que en un viaje a Santiago.</p>
+    </div>
+    <div class="zig">
+      <article class="servicio reveal">
+        <div class="ilus" aria-hidden="true">
+          <svg viewBox="0 0 400 275">
+            <rect width="400" height="275" fill="#E4ECFB"/>
+            <circle cx="330" cy="60" r="34" fill="#FFE29A"/>
+            <path d="M0 205 C90 180 170 195 250 185 S360 175 400 190 V275 H0Z" fill="#CBD9F3"/>
+            <rect y="212" width="400" height="63" fill="#3A3F4B"/>
+            <path d="M0 244 H400" stroke="#FFC53D" stroke-width="4" stroke-dasharray="30 26"/>
+            <g transform="translate(70 120)">
+              <ellipse cx="125" cy="104" rx="140" ry="8" fill="#000" opacity=".2"/>
+              <path d="M0 50 h150 v46 H0z" fill="#1D4ED8"/>
+              <rect x="14" y="10" width="44" height="40" rx="4" fill="#E6C08A"/><path d="M14 24 h44" stroke="#B88A50" stroke-width="3"/>
+              <rect x="64" y="-14" width="34" height="64" rx="5" fill="#F4F6FB" stroke="#C5CCDA" stroke-width="2"/><path d="M68 10 h26" stroke="#C5CCDA" stroke-width="2"/><rect x="88" y="-4" width="3" height="10" rx="1.5" fill="#9AA3B5"/>
+              <rect x="104" y="22" width="38" height="28" rx="4" fill="#D9A866"/><path d="M104 32 h38" stroke="#B88A50" stroke-width="3"/>
+              <path d="M150 30 h44 c5 0 9 2 12 6 l20 26 v34 H150z" fill="#F4F6FB"/>
+              <path d="M160 40 h30 l18 22 h-48z" fill="#8EB4F7"/>
+              <circle cx="40" cy="98" r="15" fill="#1B1F2A"/><circle cx="40" cy="98" r="6" fill="#CDD3DF"/>
+              <circle cx="190" cy="98" r="15" fill="#1B1F2A"/><circle cx="190" cy="98" r="6" fill="#CDD3DF"/>
+            </g>
+          </svg>
+        </div>
+        <div class="txt">
+          <span class="num">01 · Flete</span>
+          <h3>Flete con ayudante</h3>
+          <p>Para ese sillón que compraste en Quillota, la lavadora nueva o las cosas de la bodega. Camión con chofer y un ayudante para subir y bajar.</p>
+          <ul class="check"><li>Retiro en tienda, casa u oficina el mismo día</li><li>Amarras y frazadas incluidas</li><li>Ideal para hasta 10 bultos grandes</li></ul>
+          <div class="desde"><small>Dentro de Hijuelas desde</small><b>$29.990</b></div>
+        </div>
+      </article>
+      <article class="servicio reveal">
+        <div class="ilus" aria-hidden="true">
+          <svg viewBox="0 0 400 275">
+            <rect width="400" height="275" fill="#FBEFD5"/>
+            <path d="M0 210 H400 V275 H0Z" fill="#E7DCC6"/>
+            <g transform="translate(40 70)">
+              <path d="M0 60 L70 8 L140 60 V140 H0Z" fill="#fff"/>
+              <path d="M-8 64 L70 4 L148 64" fill="none" stroke="#C0472B" stroke-width="10" stroke-linejoin="round"/>
+              <rect x="54" y="84" width="34" height="56" rx="3" fill="#1D4ED8"/>
+              <rect x="18" y="76" width="26" height="24" rx="2" fill="#8EB4F7"/><rect x="100" y="76" width="26" height="24" rx="2" fill="#8EB4F7"/>
+            </g>
+            <path d="M190 180 C230 140 270 140 300 170" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-dasharray="8 9" stroke-linecap="round"/>
+            <path d="M292 158 l12 14 -18 4" fill="none" stroke="#1D4ED8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            <g transform="translate(250 176)">
+              <rect x="0" y="0" width="52" height="38" rx="4" fill="#D9A866"/><path d="M0 12 h52M26 0v12" stroke="#B88A50" stroke-width="3"/>
+              <rect x="58" y="-24" width="62" height="62" rx="4" fill="#E6C08A"/><path d="M58 -10 h62M89 -24v14" stroke="#B88A50" stroke-width="3"/>
+              <rect x="20" y="-34" width="44" height="34" rx="4" fill="#E6C08A"/><path d="M20 -24 h44" stroke="#B88A50" stroke-width="3"/>
+              <text x="89" y="20" text-anchor="middle" font-family="Public Sans,Arial" font-size="10" font-weight="700" fill="#7A5320">LIVING</text>
+            </g>
+            <ellipse cx="320" cy="216" rx="80" ry="6" fill="#000" opacity=".12"/>
+          </svg>
+        </div>
+        <div class="txt">
+          <span class="num">02 · Mudanza completa</span>
+          <h3>Mudanza puerta a puerta</h3>
+          <p>Desarmamos camas y muebles, cargamos con orden por ambiente, viajamos y volvemos a armar todo en tu nueva casa. Tú solo abres la puerta.</p>
+          <ul class="check"><li>Visita o videollamada para inventariar, sin costo</li><li>Desarme y armado de muebles incluido</li><li>Seguro de carga hasta $5.000.000</li></ul>
+          <div class="desde"><small>Depto 1 dormitorio, local, desde</small><b>$119.990</b></div>
+        </div>
+      </article>
+      <article class="servicio reveal">
+        <div class="ilus" aria-hidden="true">
+          <svg viewBox="0 0 400 275">
+            <rect width="400" height="275" fill="#E3EFE6"/>
+            <rect x="0" y="200" width="400" height="75" fill="#CFE0D3"/>
+            <g transform="translate(60 74)">
+              <ellipse cx="140" cy="132" rx="150" ry="8" fill="#000" opacity=".12"/>
+              <rect x="0" y="40" width="110" height="90" rx="6" fill="#E6C08A"/>
+              <rect x="49" y="40" width="12" height="90" fill="#C8A26A" opacity=".55"/>
+              <rect x="0" y="40" width="110" height="18" fill="#D9A866"/>
+              <rect x="16" y="82" width="60" height="26" rx="3" fill="#fff"/><text x="46" y="100" text-anchor="middle" font-family="Public Sans,Arial" font-size="12" font-weight="800" fill="#C0472B">FRÁGIL</text>
+              <rect x="124" y="0" width="120" height="130" rx="6" fill="#D9A866"/>
+              <rect x="124" y="0" width="120" height="20" fill="#C99554"/>
+              <rect x="178" y="0" width="12" height="130" fill="#B88A50" opacity=".45"/>
+              <rect x="140" y="60" width="54" height="22" rx="3" fill="#fff"/><text x="167" y="76" text-anchor="middle" font-family="Public Sans,Arial" font-size="11" font-weight="800" fill="#0E1A3A">COCINA</text>
+              <g transform="translate(262 70)"><circle r="30" fill="#8EB4F7" opacity=".55"/><circle r="30" fill="none" stroke="#1D4ED8" stroke-width="3"/><circle r="12" fill="#E4ECFB" stroke="#1D4ED8" stroke-width="3"/><path d="M-30 0 h-26" stroke="#1D4ED8" stroke-width="3"/></g>
+            </g>
+          </svg>
+        </div>
+        <div class="txt">
+          <span class="num">03 · Embalaje</span>
+          <h3>Embalaje profesional</h3>
+          <p>Llegamos el día antes con cajas reforzadas, papel y film. Envolvemos loza, cuadros y electrónica, y rotulamos cada caja por ambiente para que desembalar sea rápido.</p>
+          <ul class="check"><li>Cajas, burbuja y film incluidos en el precio</li><li>Rotulado por ambiente: cocina, dormitorio, living</li><li>Opción de desembalaje en destino</li></ul>
+          <div class="desde"><small>Por ambiente, desde</small><b>$24.990</b></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="cifras" aria-label="Ruta Norte en números">
+  <div class="wrap">
+    <div class="cifra reveal"><strong><span data-hasta="2400">2.400</span>+</strong><span>mudanzas y fletes desde 2014</span></div>
+    <div class="cifra reveal" style="--d:100ms"><strong><span data-hasta="98">98</span>%</strong><span>de los servicios llegan en el horario acordado</span></div>
+    <div class="cifra reveal" style="--d:200ms"><strong><span data-hasta="4.9" data-dec="1">4,9</span>★</strong><span>de nota promedio en 214 reseñas</span></div>
+    <div class="cifra reveal" style="--d:300ms"><strong>$<span data-hasta="0">0</span></strong><span>en cobros extra el día de la mudanza</span></div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="precios">
+  <div class="wrap">
+    <div class="cabecera reveal">
+      <span class="eyebrow">Cotizador en línea</span>
+      <h2>Calcula tu mudanza en 30 segundos</h2>
+      <p>Elige el servicio, el tamaño de tu vivienda y la distancia. Te mostramos un estimado al instante y lo envías por WhatsApp para confirmar fecha.</p>
+    </div>
+    <div class="cotizador">
+      <form class="panel reveal" id="cotizador" onsubmit="return false">
+        <fieldset>
+          <legend>1. ¿Qué necesitas?</legend>
+          <div class="opciones">
+            <div class="opcion"><input type="radio" name="serv" id="s1" value="flete"><label for="s1"><b>Flete</b><span>Chofer y un ayudante; tú embalas</span></label></div>
+            <div class="opcion"><input type="radio" name="serv" id="s2" value="completa" checked><label for="s2"><b>Mudanza completa</b><span>Cargamos, desarmamos y armamos</span></label></div>
+            <div class="opcion"><input type="radio" name="serv" id="s3" value="embalaje"><label for="s3"><b>Completa + embalaje</b><span>Llegas y está todo en su lugar</span></label></div>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>2. Tamaño de la vivienda</legend>
+          <div class="opciones cinco">
+            <div class="opcion"><input type="radio" name="tam" id="t0" value="0"><label for="t0"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h14v10H5z"/><path d="M5 13h14"/></svg>Pocas cosas</label></div>
+            <div class="opcion"><input type="radio" name="tam" id="t1" value="1"><label for="t1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18H6z"/><path d="M10 7h4M10 11h4M11 21v-4h2v4"/></svg>Depto 1D</label></div>
+            <div class="opcion"><input type="radio" name="tam" id="t2" value="2" checked><label for="t2"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V10l8-6 8 6v11z"/><path d="M10 21v-6h4v6"/></svg>2 dormitorios</label></div>
+            <div class="opcion"><input type="radio" name="tam" id="t3" value="3"><label for="t3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V11l7-5 7 5v10z"/><path d="M16 9l3-2 3 2v12h-6"/></svg>3 dormitorios</label></div>
+            <div class="opcion"><input type="radio" name="tam" id="t4" value="4"><label for="t4"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M2 21V9l10-6 10 6v12z"/><path d="M6 13h4v4H6zM14 13h4v4h-4z"/></svg>Casa 4D o más</label></div>
+          </div>
+        </fieldset>
+        <fieldset style="margin-bottom:0">
+          <legend>3. Distancia aproximada <small>entre origen y destino</small></legend>
+          <div class="km-fila">
+            <label class="sr" for="km">Kilómetros</label>
+            <input type="range" id="km" min="2" max="200" step="1" value="15">
+            <output for="km" id="kmTxt">15 km</output>
+          </div>
+          <div class="atajos" role="group" aria-label="Destinos frecuentes">
+            <button type="button" data-km="5">Dentro de Hijuelas</button>
+            <button type="button" data-km="15">Quillota o La Calera</button>
+            <button type="button" data-km="60">Viña o Valparaíso</button>
+            <button type="button" data-km="75">San Felipe o Los Andes</button>
+            <button type="button" data-km="115">Santiago</button>
+          </div>
+        </fieldset>
+      </form>
+      <aside class="ticket reveal" style="--d:150ms" aria-labelledby="ticketTit">
+        <div class="tit" id="ticketTit">Tu estimado</div>
+        <div class="precio" id="precio" aria-live="polite">$0</div>
+        <p class="rango" id="rango">Valor referencial con IVA incluido</p>
+        <ul class="detalle">
+          <li><span>Vehículo</span><b id="dVeh">—</b></li>
+          <li><span>Equipo</span><b id="dEq">—</b></li>
+          <li><span>Duración estimada</span><b id="dDur">—</b></li>
+          <li><span>Incluye</span><b id="dInc">—</b></li>
+        </ul>
+        <a class="btn btn-amarillo" id="enviar" href="https://wa.me/56912345678" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Enviar cotización por WhatsApp</a>
+        <p class="letra">Estimado referencial. El precio final queda cerrado después de la visita o videollamada de inventario y no cambia el día de la mudanza.</p>
+      </aside>
+    </div>
+    <div class="tarifas">
+      <div class="tarifa reveal"><b>$1.990</b><span>Caja reforzada de doble corrugado, c/u</span></div>
+      <div class="tarifa reveal" style="--d:80ms"><b>$9.990</b><span>Hora adicional de peoneta</span></div>
+      <div class="tarifa reveal" style="--d:160ms"><b>$14.990</b><span>Subida o bajada sin ascensor, desde 3er piso</span></div>
+      <div class="tarifa reveal" style="--d:240ms"><b>$0</b><span>Visita de inventario en Hijuelas, La Calera y Quillota</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="cobertura">
+  <div class="wrap">
+    <div class="cabecera reveal">
+      <span class="eyebrow">Cobertura</span>
+      <h2>Salimos desde Hijuelas a toda la V Región y Santiago</h2>
+      <p>Base en Hijuelas, a minutos de la Ruta 5. Eso nos permite llegar temprano a cualquier punto del valle y tener salidas fijas a la capital.</p>
+    </div>
+    <div class="cobertura">
+      <div class="mapa-svg reveal" role="img" aria-label="Mapa de cobertura: rutas desde Hijuelas hacia Quillota, La Calera, La Cruz, Nogales, Limache, Viña del Mar, Valparaíso, Casablanca, San Felipe, Los Andes y Santiago">
+        <svg viewBox="0 0 760 560" aria-hidden="true">
+          <rect width="760" height="560" rx="20" fill="#F3F1EA"/>
+          <path d="M0 0 H175 C185 40 190 70 188 110 C175 150 150 175 138 200 C128 230 112 250 92 262 C72 272 66 300 62 350 C60 420 72 480 84 560 H0Z" fill="#CFE0F5"/>
+          <path d="M175 0 C185 40 190 70 188 110 C175 150 150 175 138 200 C128 230 112 250 92 262 C72 272 66 300 62 350 C60 420 72 480 84 560" fill="none" stroke="#A9C3E6" stroke-width="3"/>
+          <text x="30" y="420" transform="rotate(-90 30 420)" font-family="Public Sans,Arial" font-size="15" font-weight="600" fill="#5A7BA8" letter-spacing="4">OCÉANO PACÍFICO</text>
+          <path d="M140 40 C260 20 420 30 560 40 C700 50 740 120 730 200 C720 280 600 300 500 330 C400 360 260 420 160 400 C110 380 100 300 120 220 C130 160 120 80 140 40Z" fill="#1D4ED8" opacity=".07" stroke="#1D4ED8" stroke-opacity=".35" stroke-dasharray="6 8" stroke-width="2"/>
+          <text x="560" y="300" font-family="Bricolage Grotesque,Arial" font-weight="800" font-size="18" fill="#1D4ED8" opacity=".55">V REGIÓN</text>
+          <ellipse cx="640" cy="490" rx="100" ry="58" fill="#FFC53D" opacity=".22" stroke="#D99500" stroke-opacity=".5" stroke-dasharray="6 8" stroke-width="2"/>
+          <text x="735" y="548" text-anchor="end" font-family="Bricolage Grotesque,Arial" font-weight="800" font-size="16" fill="#9A6A00">REGIÓN METROPOLITANA</text>
+          <path d="M260 0 C280 120 330 200 380 300 C420 380 520 440 640 500" fill="none" stroke="#C9C2B0" stroke-width="10" stroke-linecap="round"/>
+          <text x="400" y="372" transform="rotate(38 400 372)" font-family="Public Sans,Arial" font-size="12" font-weight="700" fill="#8C8470">RUTA 5</text>
+          <g fill="none" stroke-width="3.5" stroke-linecap="round">
+            <path class="ruta" d="M366 120 Q340 150 300 168" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q350 110 330 114" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q340 130 312 138" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q350 90 330 78" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q330 200 288 240" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q240 160 120 252" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q220 200 78 270" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q300 300 204 432" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q500 70 612 90" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q540 120 690 138" stroke="#1D4ED8"/>
+            <path class="ruta" d="M366 120 Q460 360 660 510" stroke="#D99500" stroke-width="5"/>
+          </g>
+          <g font-family="Public Sans,Arial" font-size="15" font-weight="700" fill="#111827" stroke="#F3F1EA" stroke-width="5" paint-order="stroke">
+            <g fill="#1D4ED8" stroke="#fff" stroke-width="3">
+              <circle cx="300" cy="168" r="7"/><circle cx="330" cy="114" r="6"/><circle cx="312" cy="138" r="6"/><circle cx="330" cy="78" r="6"/><circle cx="288" cy="240" r="7"/><circle cx="120" cy="252" r="7"/><circle cx="78" cy="270" r="7"/><circle cx="204" cy="432" r="7"/><circle cx="612" cy="90" r="7"/><circle cx="690" cy="138" r="7"/>
+            </g>
+            <circle cx="660" cy="510" r="10" fill="#D99500" stroke="#fff" stroke-width="3"/>
+            <text x="242" y="186">Quillota</text>
+            <text x="268" y="108">La Calera</text>
+            <text x="236" y="146">La Cruz</text>
+            <text x="268" y="70">Nogales</text>
+            <text x="300" y="262">Limache</text>
+            <text x="124" y="234">Viña del Mar</text>
+            <text x="86" y="296">Valparaíso</text>
+            <text x="216" y="452">Casablanca</text>
+            <text x="574" y="76">San Felipe</text>
+            <text x="618" y="166">Los Andes</text>
+            <text x="590" y="482" font-size="17">Santiago</text>
+          </g>
+          <circle class="ondas" cx="366" cy="120" r="14" fill="#1D4ED8" opacity=".5"/>
+          <circle cx="366" cy="120" r="13" fill="#1D4ED8" stroke="#fff" stroke-width="4"/>
+          <rect x="384" y="102" width="92" height="30" rx="8" fill="#0E1A3A"/>
+          <text x="430" y="122" text-anchor="middle" font-family="Public Sans,Arial" font-size="14" font-weight="700" fill="#fff">Hijuelas</text>
+        </svg>
+      </div>
+      <div class="zonas">
+        <div class="zona reveal"><i style="background:#1D4ED8"></i><b>Valle del Aconcagua</b><span>Hijuelas, La Calera, Quillota, La Cruz, Nogales y Limache. Salidas todos los días, también domingo.</span></div>
+        <div class="zona reveal" style="--d:100ms"><i style="background:#3E6EF0"></i><b>Costa y Aconcagua alto</b><span>Viña, Valparaíso, Casablanca, San Felipe y Los Andes. Agenda con 3 días de anticipación.</span></div>
+        <div class="zona reveal" style="--d:200ms"><i style="background:#D99500"></i><b>Santiago</b><span>Salidas fijas martes, jueves y sábado a las 8:00. Otros días, con recargo de $25.000.</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion oscura" id="reservar">
+  <div class="wrap">
+    <div class="cabecera reveal">
+      <span class="eyebrow">Cómo reservar</span>
+      <h2>Cuatro pasos y te olvidas de la mudanza</h2>
+    </div>
+    <ol class="pasos">
+      <li class="paso reveal"><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></div><h3>Cotiza</h3><p>Usa el cotizador o escríbenos por WhatsApp. Respondemos en menos de una hora en horario hábil.</p></li>
+      <li class="paso reveal" style="--d:120ms"><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="13" height="12" rx="2"/><path d="m16 10 5-3v10l-5-3"/></svg></div><h3>Inventario</h3><p>Visita gratis o videollamada de 15 minutos. Ahí cerramos el precio final, sin letra chica.</p></li>
+      <li class="paso reveal" style="--d:240ms"><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M9 15l2 2 4-4"/></svg></div><h3>Reserva</h3><p>Asegura tu fecha con un abono del 30% por transferencia. Te llega la confirmación por escrito.</p></li>
+      <li class="paso reveal" style="--d:360ms"><div class="bola"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></svg></div><h3>Día D</h3><p>Llegamos a la hora, cargamos y armamos todo. Pagas el saldo cuando estás conforme.</p></li>
+    </ol>
+    <div class="aviso-reserva reveal">
+      <p><b>Fin de mes se llena rápido.</b> Para los días 28 al 5, te recomendamos reservar con al menos dos semanas de anticipación.</p>
+      <a class="btn btn-amarillo" href="https://wa.me/56912345678?text=Hola%20Ruta%20Norte%2C%20quiero%20reservar%20una%20fecha" target="_blank" rel="noopener">Ver fechas disponibles</a>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="nosotros">
+  <div class="wrap nosotros">
+    <div class="reveal">
+      <span class="eyebrow">Nosotros</span>
+      <p class="cita">“Empezamos en 2014 con una camioneta y un papá que no quería que nadie le rayara el ropero de la abuela. Seguimos trabajando con esa regla.”</p>
+      <div class="firma"><i>JM</i><div><b>Jorge Molina</b>Fundador de Ruta Norte, Hijuelas</div></div>
+    </div>
+    <div class="promesas">
+      <div class="promesa reveal"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 4 7 9v10c0 8 5.6 14.6 13 17 7.4-2.4 13-9 13-17V9z"/><path d="m14 20 4.5 4.5L27 16"/></svg><h3>Seguro de carga</h3><p>Cubre tus cosas hasta $5.000.000 durante todo el trayecto.</p></div>
+      <div class="promesa reveal" style="--d:100ms"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="20" cy="20" r="15"/><path d="M20 11v9l6 4"/></svg><h3>Puntualidad con descuento</h3><p>Si llegamos más de 30 minutos tarde, te descontamos el 10%.</p></div>
+      <div class="promesa reveal" style="--d:200ms"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 14h24v18H8z"/><path d="M8 14l4-7h16l4 7M16 21h8"/></svg><h3>Frazadas y film</h3><p>Cada mueble viaja envuelto. Nada roza el piso ni la pared.</p></div>
+      <div class="promesa reveal" style="--d:300ms"><svg viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="13" r="5"/><circle cx="27" cy="13" r="5"/><path d="M5 33c0-5 4-9 9-9s9 4 9 9M22 25c1-.6 3-1 5-1 5 0 8 4 8 9"/></svg><h3>Equipo propio</h3><p>Siempre los mismos maestros, con contrato. No subcontratamos.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="galeria" style="padding-top:0">
+  <div class="wrap">
+    <div class="cabecera reveal">
+      <span class="eyebrow">Galería</span>
+      <h2>Así se ve una mudanza bien hecha</h2>
+    </div>
+    <div class="bento">
+      <figure class="b1 reveal">
+        <svg viewBox="0 0 600 440" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="440" fill="#1A2550"/>
+          <path d="M40 40 H560 V400 H40Z" fill="#22306A"/>
+          <path d="M40 40 L110 90 V350 L40 400Z" fill="#1B2758"/><path d="M560 40 L490 90 V350 L560 400Z" fill="#1B2758"/>
+          <path d="M110 90 H490 V350 H110Z" fill="#2A3A7E"/>
+          <path d="M40 400 L110 350 H490 L560 400Z" fill="#3C4A86"/>
+          <path d="M140 100 V340 M200 100 V340 M260 100 V340 M320 100 V340 M380 100 V340 M440 100 V340" stroke="#33438A" stroke-width="2"/>
+          <rect x="130" y="210" width="110" height="140" rx="10" fill="#6E7FB8"/><path d="M130 240 h110 M130 290 h110" stroke="#5A6AA3" stroke-width="3"/>
+          <path d="M140 214 q50 20 90 0" stroke="#8C9AD0" stroke-width="3" fill="none"/>
+          <rect x="250" y="250" width="90" height="100" rx="6" fill="#E6C08A"/><path d="M250 270 h90M295 250v20" stroke="#B88A50" stroke-width="3"/>
+          <rect x="262" y="180" width="70" height="70" rx="6" fill="#D9A866"/><path d="M262 196 h70" stroke="#B88A50" stroke-width="3"/>
+          <rect x="350" y="150" width="120" height="200" rx="12" fill="#8C6BB8"/><path d="M350 180 Q410 200 470 180 M350 250 Q410 270 470 250 M350 320 Q410 340 470 320" stroke="#A88AD4" stroke-width="4" fill="none"/>
+          <path d="M120 200 H480" stroke="#FFC53D" stroke-width="5" stroke-linecap="round"/>
+          <rect x="285" y="285" width="40" height="18" rx="3" fill="#fff"/>
+        </svg>
+        <figcaption>Carga ordenada por ambiente</figcaption>
+      </figure>
+      <figure class="b2 reveal" style="--d:100ms">
+        <svg viewBox="0 0 600 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="600" height="220" fill="#FBEFD5"/>
+          <rect y="170" width="600" height="50" fill="#E7DCC6"/>
+          <g transform="translate(70 40)"><rect width="150" height="132" rx="4" fill="#fff"/><path d="M-10 4 L75 -36 L160 4" fill="none" stroke="#C0472B" stroke-width="10" stroke-linejoin="round"/><rect x="56" y="62" width="38" height="70" fill="#1D4ED8"/><rect x="16" y="40" width="30" height="28" fill="#8EB4F7"/><rect x="104" y="40" width="30" height="28" fill="#8EB4F7"/></g>
+          <g transform="translate(300 86)"><ellipse cx="120" cy="90" rx="150" ry="7" fill="#000" opacity=".15"/><rect width="160" height="80" rx="6" fill="#1D4ED8"/><text x="80" y="48" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="800" font-size="20" fill="#fff">RUTA NORTE</text><path d="M164 26 h44 l26 30 v28 h-70z" fill="#F4F6FB"/><path d="M174 34 h30 l18 22 h-48z" fill="#8EB4F7"/><circle cx="40" cy="86" r="14" fill="#1B1F2A"/><circle cx="200" cy="86" r="14" fill="#1B1F2A"/></g>
+        </svg>
+        <figcaption>Llegada a destino, Limache</figcaption>
+      </figure>
+      <figure class="reveal" style="--d:200ms">
+        <svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="220" fill="#E3EFE6"/>
+          <g transform="translate(60 40)"><rect width="80" height="70" rx="4" fill="#E6C08A"/><rect x="34" width="12" height="70" fill="#C8A26A" opacity=".6"/><rect x="90" y="20" width="90" height="100" rx="4" fill="#D9A866"/><rect x="129" y="20" width="12" height="100" fill="#B88A50" opacity=".5"/><rect y="80" width="80" height="60" rx="4" fill="#D9A866"/><rect x="12" y="100" width="56" height="20" rx="3" fill="#fff"/><text x="40" y="115" text-anchor="middle" font-family="Public Sans,Arial" font-size="11" font-weight="800" fill="#C0472B">FRÁGIL</text></g>
+        </svg>
+        <figcaption>Embalaje rotulado</figcaption>
+      </figure>
+      <figure class="reveal" style="--d:300ms">
+        <svg viewBox="0 0 300 220" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+          <rect width="300" height="220" fill="#E4ECFB"/>
+          <rect y="176" width="300" height="44" fill="#CBD9F3"/>
+          <g transform="translate(70 40)"><circle cx="30" cy="20" r="16" fill="#8A5A3C"/><path d="M8 140 V70 c0-16 10-28 22-28s22 12 22 28 V140" fill="#1D4ED8"/><text x="30" y="96" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="800" font-size="11" fill="#FFC53D">RN</text></g>
+          <g transform="translate(160 40)"><circle cx="30" cy="20" r="16" fill="#C98E62"/><path d="M8 140 V70 c0-16 10-28 22-28s22 12 22 28 V140" fill="#1D4ED8"/><text x="30" y="96" text-anchor="middle" font-family="Bricolage Grotesque,Arial" font-weight="800" font-size="11" fill="#FFC53D">RN</text></g>
+          <rect x="100" y="70" width="90" height="52" rx="4" fill="#E6C08A"/><path d="M100 84 h90" stroke="#B88A50" stroke-width="3"/>
+        </svg>
+        <figcaption>Nuestro equipo</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="resenas" style="background:var(--crema)">
+  <div class="wrap">
+    <div class="resenas-cab reveal">
+      <div>
+        <span class="eyebrow">Reseñas</span>
+        <h2>Lo que dicen quienes ya se cambiaron</h2>
+      </div>
+      <div class="nota-grande"><strong>4,9</strong><div><span class="estrellas" aria-label="4,9 de 5">★★★★★</span><small>214 reseñas en Google</small></div></div>
+    </div>
+    <div class="carrusel" aria-roledescription="carrusel" aria-label="Reseñas de clientes">
+      <div class="pista-c" id="pistaC">
+        <figure class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><blockquote>“Nos cambiamos de Hijuelas a Ñuñoa con dos niños y un perro. Llegaron 7:45, a las 15:00 estábamos con las camas armadas. Ni una taza quebrada.”</blockquote><figcaption><i>CV</i><div><b>Carolina Vergara</b>Hijuelas → Santiago</div></figcaption></figure>
+        <figure class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><blockquote>“Pedí un flete para un refrigerador desde una tienda en Quillota. Me respondieron en 10 minutos y lo tenía instalado esa misma tarde.”</blockquote><figcaption><i style="background:#D99500">RP</i><div><b>Rodrigo Pizarro</b>Flete en La Calera</div></figcaption></figure>
+        <figure class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><blockquote>“El precio que me dieron en la videollamada fue exactamente lo que pagué. Eso no me había pasado nunca con una mudanza.”</blockquote><figcaption><i style="background:#1F8F4E">MS</i><div><b>Marcela Soto</b>Quillota → Viña del Mar</div></figcaption></figure>
+        <figure class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><blockquote>“Contratamos el embalaje y fue la mejor decisión. Cada caja decía dónde iba; desarmamos la casa nueva en un fin de semana.”</blockquote><figcaption><i style="background:#C0472B">FA</i><div><b>Felipe Araya</b>Limache → Los Andes</div></figcaption></figure>
+        <figure class="resena"><span class="estrellas" aria-label="5 de 5">★★★★★</span><blockquote>“Muy cuidadosos con el piano de mi mamá. Lo bajaron por una escalera angosta sin un solo rayón. Totalmente recomendables.”</blockquote><figcaption><i>JR</i><div><b>Javiera Rojas</b>Nogales</div></figcaption></figure>
+        <figure class="resena"><span class="estrellas" aria-label="4 de 5">★★★★☆</span><blockquote>“Buen servicio y muy ordenados. Se demoraron un poco más de lo dicho en el armado, pero lo avisaron y quedó todo perfecto.”</blockquote><figcaption><i style="background:#6B4E9E">LC</i><div><b>Luis Cáceres</b>La Cruz → Valparaíso</div></figcaption></figure>
+      </div>
+    </div>
+    <div class="controles">
+      <button class="flecha" type="button" id="prev" aria-label="Reseña anterior"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+      <button class="flecha" type="button" id="next" aria-label="Reseña siguiente"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+      <div class="puntos" id="puntos"></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="preguntas">
+  <div class="wrap faq-grid">
+    <div class="reveal">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Antes de que preguntes</h2>
+      <p style="color:var(--suave);margin:18px 0 26px">¿Tienes un caso especial, como un piano, una caja fuerte o una mudanza de oficina? Escríbenos y lo vemos contigo.</p>
+      <a class="btn btn-primario" href="https://wa.me/56912345678" target="_blank" rel="noopener">Preguntar por WhatsApp</a>
+    </div>
+    <div class="reveal" style="--d:120ms">
+      <details><summary>¿El precio puede cambiar el día de la mudanza?</summary><p>No. Después del inventario te enviamos un precio cerrado por escrito. Solo cambia si agregas cosas que no estaban en la lista, y siempre te avisamos antes.</p></details>
+      <details><summary>¿Qué pasa si algo se daña?</summary><p>Todas las mudanzas viajan con seguro de carga hasta $5.000.000. Revisas todo al llegar y, si hay un daño, lo reportas en el momento y gestionamos la reparación o reposición.</p></details>
+      <details><summary>¿Con cuánta anticipación debo reservar?</summary><p>Para fletes, muchas veces el mismo día. Para mudanzas, idealmente una semana antes; para fin de mes, dos semanas.</p></details>
+      <details><summary>¿Trabajan fines de semana?</summary><p>Sí. Sábado y domingo hacemos mudanzas sin recargo dentro del valle. A Santiago, los sábados tenemos salida fija.</p></details>
+      <details><summary>¿Cómo se paga?</summary><p>Abono del 30% por transferencia para reservar y el saldo al terminar, por transferencia, débito o efectivo. Emitimos boleta o factura.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="contacto" style="padding-top:20px">
+  <div class="wrap contacto">
+    <div class="cta-grande reveal">
+      <div>
+        <span class="eyebrow" style="color:var(--amarillo)">Contacto</span>
+        <h2>¿Te cambias pronto? Hablemos hoy.</h2>
+        <p>Cuéntanos de dónde a dónde y qué día. Te respondemos con un precio en menos de una hora.</p>
+      </div>
+      <div class="datos">
+        <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg><div><small>WhatsApp y teléfono</small><a href="https://wa.me/56912345678" style="color:#fff">+56 9 1234 5678</a></div></div>
+        <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><small>Correo</small>contacto@mudanzasrutanorte.cl</div></div>
+        <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Base de operaciones</small>Camino de ejemplo 450, Hijuelas</div></div>
+        <div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horario de atención</small>Lun a Sáb 8:00–20:00 · Dom 9:00–14:00</div></div>
+      </div>
+      <svg class="camioncito" viewBox="0 0 300 150" aria-hidden="true"><rect x="0" y="20" width="190" height="96" rx="8" fill="#FFC53D"/><path d="M196 52 h50 c6 0 10 2 14 7 l22 30 v27 H196z" fill="#fff"/><path d="M208 62 h34 l18 26 h-52z" fill="#8EB4F7"/><circle cx="50" cy="120" r="20" fill="#0E1A3A"/><circle cx="240" cy="120" r="20" fill="#0E1A3A"/></svg>
+    </div>
+    <div class="form reveal" style="--d:120ms">
+      <h3>Pide tu visita de inventario</h3>
+      <p class="nota-form">Formulario de demostración: usa el botón de WhatsApp.</p>
+      <div class="dos"><div><label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled></div><div><label for="t">Teléfono</label><input id="t" placeholder="+56 9" disabled></div></div>
+      <div class="dos"><div><label for="o">Comuna de origen</label><input id="o" placeholder="Ej.: Hijuelas" disabled></div><div><label for="d">Comuna de destino</label><input id="d" placeholder="Ej.: Santiago" disabled></div></div>
+      <label for="m">¿Qué te llevas?</label><textarea id="m" placeholder="Ej.: casa de 2 dormitorios, con piano y lavadora" disabled></textarea>
+      <a class="btn btn-primario" href="https://wa.me/56912345678?text=Hola%20Ruta%20Norte%2C%20quiero%20agendar%20una%20visita%20de%20inventario" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg>Agendar por WhatsApp</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>Mudanzas Ruta Norte</h4><p>Mudanzas, fletes y embalaje desde Hijuelas a la V Región y Santiago.</p></div>
+    <div><h4>Visítanos</h4><p>Camino de ejemplo 450, Hijuelas</p><p>Lun a Sáb 8:00–20:00</p></div>
+    <div><h4>Contacto</h4><p><a href="https://wa.me/56912345678">+56 9 1234 5678</a></p><p>contacto@mudanzasrutanorte.cl</p></div>
+    <div class="legal">© 2026 Mudanzas Ruta Norte · Sitio de demostración con datos ficticios · Diseño de OgasDigital.</div>
+  </div>
+</footer>
+
+<div style="position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:#14181F;color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font:500 13px Inter,system-ui,sans-serif;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)"><span><b>Proyecto de demostración</b> · negocio ficticio</span><a href="../#trabajos" style="background:#fff;color:#14181F;text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap">Volver a OgasDigital</a></div>
+<a class="btn flotante" href="https://wa.me/56912345678?text=Hola%20Ruta%20Norte%2C%20quiero%20cotizar" target="_blank" rel="noopener" aria-label="Cotizar por WhatsApp"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span>Cotizar por WhatsApp</span></a>
+
+<script>
+(function(){
+  document.documentElement.classList.add('js');
+  var reducido = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // Menú móvil
+  var btn = document.querySelector('.menu-btn'), menu = document.getElementById('menu');
+  btn.addEventListener('click', function(){
+    var abierto = menu.classList.toggle('abierto');
+    btn.setAttribute('aria-expanded', abierto);
+    btn.setAttribute('aria-label', abierto ? 'Cerrar menú' : 'Abrir menú');
+  });
+  menu.addEventListener('click', function(e){ if(e.target.tagName==='A'){ menu.classList.remove('abierto'); btn.setAttribute('aria-expanded', false); btn.setAttribute('aria-label','Abrir menú'); }});
+
+  // Formato CLP
+  function clp(n){ return '$' + String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+  function fmtNum(v, dec){ return dec ? v.toFixed(dec).replace('.', ',') : String(Math.round(v)).replace(/\B(?=(\d{3})+(?!\d))/g, '.'); }
+
+  // Contadores
+  function contar(el){
+    var hasta = parseFloat(el.dataset.hasta), dec = parseInt(el.dataset.dec || 0, 10);
+    if (reducido || hasta === 0){ el.textContent = fmtNum(hasta, dec); return; }
+    var t0 = null, dur = 1400;
+    function paso(t){ if(!t0) t0 = t; var p = Math.min((t - t0) / dur, 1), e = 1 - Math.pow(1 - p, 3);
+      el.textContent = fmtNum(hasta * e, dec); if (p < 1) requestAnimationFrame(paso); }
+    el.textContent = fmtNum(0, dec);
+    requestAnimationFrame(paso);
+  }
+
+  // Aparición al hacer scroll
+  var items = document.querySelectorAll('.reveal');
+  if ('IntersectionObserver' in window && !reducido){
+    var io = new IntersectionObserver(function(entradas){
+      entradas.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('visto');
+        en.target.querySelectorAll('[data-hasta]').forEach(contar); io.unobserve(en.target); }});
+    }, {threshold:.15, rootMargin:'0px 0px -40px 0px'});
+    items.forEach(function(el){ io.observe(el); });
+  } else {
+    items.forEach(function(el){ el.classList.add('visto'); });
+  }
+
+  // Cotizador
+  var tamanos = [
+    {n:'Pocas cosas', base:32000, km:850,  veh:'Camioneta cerrada', eq:1, dur:[1,2]},
+    {n:'Depto 1 dormitorio', base:115000, km:1400, veh:'Camión 3/4 · 12 m³', eq:2, dur:[3,4]},
+    {n:'2 dormitorios', base:165000, km:1800, veh:'Camión 5 t · 20 m³', eq:3, dur:[4,5]},
+    {n:'3 dormitorios', base:235000, km:2300, veh:'Camión 5 t · 28 m³', eq:3, dur:[5,7]},
+    {n:'Casa 4D o más', base:320000, km:2900, veh:'Camión 8 t · 40 m³', eq:4, dur:[7,9]}
+  ];
+  var servicios = {
+    flete:{f:.6, n:'Flete', inc:'Amarras y frazadas'},
+    completa:{f:1, n:'Mudanza completa', inc:'Desarme, armado y seguro'},
+    embalaje:{f:1.35, n:'Mudanza completa + embalaje', inc:'Materiales, embalaje y seguro'}
+  };
+  var form = document.getElementById('cotizador'), km = document.getElementById('km'), kmTxt = document.getElementById('kmTxt');
+  var precio = document.getElementById('precio'), atajos = document.querySelectorAll('.atajos button');
+  function redondear(x){ return Math.max(29990, Math.round(x / 1000) * 1000 - 10); }
+  function calcular(){
+    var s = servicios[form.serv.value], t = tamanos[+form.tam.value], d = +km.value;
+    var bruto = (t.base + t.km * d) * s.f;
+    var bajo = redondear(bruto), alto = redondear(bruto * 1.15);
+    kmTxt.textContent = d + ' km';
+    atajos.forEach(function(b){ b.setAttribute('aria-pressed', +b.dataset.km === d); });
+    precio.textContent = clp(bajo);
+    if (!reducido){ precio.classList.add('cambia'); setTimeout(function(){ precio.classList.remove('cambia'); }, 140); }
+    document.getElementById('rango').textContent = 'Entre ' + clp(bajo) + ' y ' + clp(alto) + ' según inventario · IVA incluido';
+    var eq = s.f < 1 ? 'Chofer + 1 ayudante' : 'Chofer + ' + t.eq + (t.eq === 1 ? ' peoneta' : ' peonetas');
+    var viaje = Math.round(d / 55 * 60);
+    var dur = t.dur[0] + ' a ' + t.dur[1] + ' h' + (viaje > 20 ? ' + ' + (viaje >= 60 ? (Math.round(viaje / 30) / 2).toString().replace('.', ',') + ' h' : viaje + ' min') + ' de viaje' : '');
+    if (s.f < 1) dur = Math.max(1, t.dur[0] - 1) + ' a ' + t.dur[0] + ' h' + (viaje > 20 ? ' + viaje' : '');
+    document.getElementById('dVeh').textContent = t.veh;
+    document.getElementById('dEq').textContent = eq;
+    document.getElementById('dDur').textContent = dur;
+    document.getElementById('dInc').textContent = s.inc;
+    var msg = 'Hola Ruta Norte, quiero cotizar: ' + s.n + ', ' + t.n + ', aprox. ' + d + ' km. El cotizador me dio ' + clp(bajo) + ' a ' + clp(alto) + '. ¿Tienen disponibilidad?';
+    document.getElementById('enviar').href = 'https://wa.me/56912345678?text=' + encodeURIComponent(msg);
+  }
+  form.addEventListener('change', calcular);
+  km.addEventListener('input', calcular);
+  atajos.forEach(function(b){ b.addEventListener('click', function(){ km.value = b.dataset.km; calcular(); }); });
+  calcular();
+
+  // Carrusel de reseñas
+  var pista = document.getElementById('pistaC'), slides = pista.children, puntos = document.getElementById('puntos'), idx = 0, timer;
+  function porVista(){ return window.innerWidth <= 640 ? 1 : window.innerWidth <= 980 ? 2 : 3; }
+  function maxIdx(){ return slides.length - porVista(); }
+  function pintarPuntos(){
+    puntos.innerHTML = '';
+    for (var i = 0; i <= maxIdx(); i++){ (function(i){ var b = document.createElement('button'); b.type = 'button';
+      b.setAttribute('aria-label', 'Ir a la reseña ' + (i + 1)); b.addEventListener('click', function(){ ir(i); reiniciar(); }); puntos.appendChild(b); })(i); }
+  }
+  function ir(i){
+    var m = maxIdx(); idx = i > m ? 0 : i < 0 ? m : i;
+    var paso = slides[0].getBoundingClientRect().width + 20;
+    pista.style.transform = 'translateX(' + (-idx * paso) + 'px)';
+    [].forEach.call(puntos.children, function(b, j){ b.setAttribute('aria-current', j === idx); });
+  }
+  function reiniciar(){ clearInterval(timer); if (!reducido) timer = setInterval(function(){ ir(idx + 1); }, 6000); }
+  document.getElementById('prev').addEventListener('click', function(){ ir(idx - 1); reiniciar(); });
+  document.getElementById('next').addEventListener('click', function(){ ir(idx + 1); reiniciar(); });
+  var car = document.querySelector('.carrusel');
+  car.addEventListener('mouseenter', function(){ clearInterval(timer); });
+  car.addEventListener('mouseleave', reiniciar);
+  car.addEventListener('focusin', function(){ clearInterval(timer); });
+  window.addEventListener('resize', function(){ pintarPuntos(); ir(Math.min(idx, maxIdx())); });
+  pintarPuntos(); ir(0); reiniciar();
+})();
+</script>
+</body>
+</html>

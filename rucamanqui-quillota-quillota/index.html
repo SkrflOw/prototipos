@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rucamanqui Quillota · Gastronomía en Quillota</title>
+<meta name="description" content="Rucamanqui Quillota: Revisa la carta, mira dónde estamos y pide o reserva por WhatsApp en segundos.">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --acento:#B4532A; --acento-osc:#6E2E14; --fondo:#FBF6F0;
+  --tinta:#1c1a18; --suave:#5d5852; --borde:rgba(20,18,16,.10); --blanco:#fff;
+  --titulo:'Fraunces',Georgia,serif; --radio:16px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+body{margin:0;font-family:Inter,system-ui,-apple-system,sans-serif;color:var(--tinta);background:var(--fondo);line-height:1.6;-webkit-font-smoothing:antialiased;-webkit-user-select:none;user-select:none}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--titulo);letter-spacing:-.02em;margin:0;font-weight:700}
+.eyebrow{display:inline-block;font-size:12.5px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--acento);margin-bottom:14px}
+
+/* Marca de agua y aviso de vista previa */
+.marca-agua{position:fixed;inset:0;z-index:60;pointer-events:none;background-image:url("data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22420%22%20height%3D%22260%22%3E%3Ctext%20x%3D%2230%22%20y%3D%22170%22%20transform%3D%22rotate%28-22%20210%20130%29%22%20font-family%3D%22Arial%22%20font-size%3D%2222%22%20font-weight%3D%22700%22%20fill%3D%22%23000%22%3EVISTA%20PREVIA%20%C2%B7%20OGASDIGITAL%3C/text%3E%3C/svg%3E");background-size:420px 260px;opacity:.07}
+.aviso{position:fixed;left:16px;bottom:16px;z-index:70;display:flex;align-items:center;gap:12px;background:var(--tinta);color:#fff;padding:10px 12px 10px 16px;border-radius:12px;font-size:13px;box-shadow:0 12px 28px -10px rgba(0,0,0,.45);max-width:calc(100% - 110px)}
+.aviso b{font-weight:600}
+.aviso a{background:#fff;color:var(--tinta);text-decoration:none;font-weight:600;padding:6px 12px;border-radius:8px;white-space:nowrap}
+
+/* Navegación */
+.barra-sup{background:var(--acento-osc);color:rgba(255,255,255,.88);font-size:13px}
+.barra-sup .wrap{display:flex;justify-content:space-between;gap:16px;height:38px;align-items:center;overflow:hidden;white-space:nowrap}
+nav{position:sticky;top:0;z-index:40;background:var(--fondo);border-bottom:1px solid var(--borde)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;min-width:0}
+.logo i{flex:none;width:40px;height:40px;border-radius:11px;background:var(--acento);color:#fff;display:grid;place-items:center;font:700 1.15rem var(--titulo);font-style:normal}
+.logo span{font:700 1.15rem var(--titulo);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.menu{display:flex;gap:26px;font-size:15px}
+.menu a{text-decoration:none;color:var(--suave)}
+.menu a:hover{color:var(--tinta)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:14px 24px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:1.5px solid transparent;cursor:pointer;transition:transform .15s ease,background-color .15s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:focus-visible{outline:3px solid var(--acento);outline-offset:3px}
+.btn-primario{background:var(--acento);color:#fff}
+.btn-primario:hover{background:var(--acento-osc)}
+.btn-borde{border-color:currentColor}
+.btn-chico{padding:10px 18px;font-size:14px}
+
+/* Portada */
+.hero{padding:64px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+h1{font-size:clamp(2.5rem,5.4vw,4.4rem);line-height:1.03}
+h1 span{color:var(--acento)}
+.bajada{font-size:1.15rem;color:var(--suave);max-width:32em;margin:22px 0 32px}
+.acciones{display:flex;flex-wrap:wrap;gap:12px}
+.confianza{display:flex;gap:28px;margin-top:40px;padding-top:28px;border-top:1px solid var(--borde);flex-wrap:wrap}
+.confianza div{font-size:13px;color:var(--suave)}
+.confianza strong{display:block;font:700 1.5rem var(--titulo);color:var(--tinta)}
+.visual{position:relative;aspect-ratio:4/5;border-radius:28px;overflow:hidden;background:
+  radial-gradient(120% 80% at 15% 10%,color-mix(in srgb,var(--acento) 55%,#fff) 0%,transparent 55%),
+  radial-gradient(90% 70% at 90% 90%,var(--acento-osc) 0%,transparent 60%),
+  linear-gradient(160deg,var(--acento),var(--acento-osc))}
+.visual:before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(135deg,rgba(255,255,255,.06) 0 2px,transparent 2px 14px)}
+.visual .mono{position:absolute;inset:0;display:grid;place-items:center;font:700 clamp(7rem,16vw,12rem) var(--titulo);color:rgba(255,255,255,.92);letter-spacing:-.04em}
+.visual .etq{position:absolute;left:20px;top:20px;background:rgba(255,255,255,.16);color:#fff;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:6px 12px;border-radius:999px}
+.chip{position:absolute;background:#fff;border-radius:14px;padding:12px 16px;box-shadow:0 14px 30px -12px rgba(0,0,0,.35);font-size:14px;line-height:1.35}
+.chip small{display:block;color:var(--suave);font-size:12px}
+.chip.a{left:-18px;bottom:64px}
+.chip.b{right:20px;bottom:20px}
+.estrellas{color:#E8A317;letter-spacing:1px}
+
+/* Secciones */
+.seccion{padding:88px 0}
+.blanca{background:var(--blanco);border-top:1px solid var(--borde);border-bottom:1px solid var(--borde)}
+.cabecera{max-width:640px;margin-bottom:44px}
+.cabecera.centro{margin-left:auto;margin-right:auto;text-align:center}
+h2{font-size:clamp(1.9rem,3.6vw,2.8rem);line-height:1.1}
+.cabecera p{color:var(--suave);font-size:1.05rem;margin:14px 0 0}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.tarjeta{background:var(--fondo);border:1px solid var(--borde);border-radius:var(--radio);padding:30px;transition:transform .2s ease,box-shadow .2s ease}
+.tarjeta:hover{transform:translateY(-3px);box-shadow:0 16px 32px -18px rgba(0,0,0,.25)}
+.seccion:not(.blanca) .tarjeta{background:var(--blanco)}
+.ico{width:46px;height:46px;border-radius:12px;background:color-mix(in srgb,var(--acento) 12%,#fff);color:var(--acento);display:grid;place-items:center;font:700 1rem var(--titulo)}
+.tarjeta h3{font-size:1.3rem;margin:18px 0 8px}
+.tarjeta p{margin:0;color:var(--suave)}
+
+/* Bloques reservados para la versión final */
+.reservado{position:relative;border-radius:var(--radio);overflow:hidden}
+.reservado .borroso{filter:blur(7px);opacity:.75;pointer-events:none}
+.reservado .velo{position:absolute;inset:0;display:grid;place-items:center;text-align:center;background:color-mix(in srgb,var(--fondo) 35%,transparent);padding:24px}
+.velo div{background:#fff;border:1px solid var(--borde);border-radius:14px;padding:18px 24px;max-width:340px;box-shadow:0 12px 30px -16px rgba(0,0,0,.3)}
+.velo strong{display:block;font:700 1.15rem var(--titulo);margin-bottom:4px}
+.velo span{color:var(--suave);font-size:14px}
+.lista-precios{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:12px 32px}
+.fila{display:flex;align-items:baseline;gap:12px;padding:18px 0;border-bottom:1px dashed var(--borde)}
+.fila:last-child{border-bottom:0}
+.fila b{font-weight:600}
+.fila i{flex:1;border-bottom:2px dotted var(--borde);transform:translateY(-4px)}
+.galeria{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:220px 220px;gap:14px}
+.galeria div{border-radius:14px;background:linear-gradient(135deg,color-mix(in srgb,var(--acento) 30%,#fff),color-mix(in srgb,var(--acento-osc) 45%,#fff))}
+.galeria div:first-child{grid-row:span 2}
+.galeria div:nth-child(4){grid-column:span 2}
+
+/* Opiniones */
+.banda{background:var(--acento-osc);color:#fff;padding:72px 0}
+.banda .wrap{display:grid;grid-template-columns:auto 1fr auto;gap:44px;align-items:center}
+.nota{font:700 5rem/1 var(--titulo)}
+.banda h2{margin:6px 0 8px}
+.banda p{margin:0;opacity:.85;max-width:34em}
+.banda .btn{background:#fff;color:var(--acento-osc)}
+
+/* Preguntas */
+.faq{max-width:780px;margin:0 auto}
+details{border-bottom:1px solid var(--borde);padding:22px 0}
+summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px;font:700 1.15rem var(--titulo)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";color:var(--acento);font-size:1.5rem;line-height:1}
+details[open] summary:after{content:"−"}
+details p{margin:12px 0 0;color:var(--suave)}
+
+/* Contacto */
+.contacto{display:grid;grid-template-columns:1fr 1fr;gap:28px}
+.mapa{width:100%;height:100%;min-height:380px;border:0;border-radius:var(--radio);background:#e7e4df}
+.form{background:#fff;border:1px solid var(--borde);border-radius:var(--radio);padding:30px}
+.form h3{font-size:1.4rem;margin-bottom:18px}
+.form label{display:block;font-size:13px;font-weight:600;margin:14px 0 6px}
+.form input,.form textarea{width:100%;font:inherit;padding:12px 14px;border:1px solid var(--borde);border-radius:10px;background:var(--fondo)}
+.form textarea{min-height:96px;resize:none}
+.form .btn{width:100%;margin-top:18px}
+.datos{margin-top:22px;padding-top:6px;border-top:1px solid var(--borde)}
+.dato{display:flex;gap:14px;padding:12px 0;font-size:15px}
+.dato svg{flex:none;width:20px;height:20px;color:var(--acento);margin-top:2px}
+.dato small{display:block;font-size:12px;color:var(--suave);text-transform:uppercase;letter-spacing:.06em}
+
+/* Pie */
+footer{background:var(--tinta);color:rgba(255,255,255,.75);padding:56px 0 110px;font-size:14px}
+footer .wrap{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font:700 1.1rem var(--titulo);margin:0 0 12px}
+footer p{margin:0 0 6px}
+footer .legal{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.12);padding-top:22px;margin-top:10px;font-size:13px}
+.flotante{position:fixed;right:18px;bottom:16px;z-index:70;box-shadow:0 10px 24px -8px rgba(0,0,0,.35)}
+
+/* Vista previa vencida */
+.vencido{position:fixed;inset:0;z-index:100;background:var(--tinta);color:#fff;display:none;place-items:center;text-align:center;padding:24px}
+.vencido h2{margin-bottom:10px}
+.vencido p{opacity:.8;margin:0 0 24px}
+
+@media (max-width:900px){
+  .hero{padding:36px 0 56px}
+  .hero .wrap,.contacto,.banda .wrap{grid-template-columns:1fr;gap:36px}
+  .visual{aspect-ratio:5/4}
+  .chip.a{left:16px;bottom:auto;top:56px}
+  .grid3{grid-template-columns:1fr}
+  .menu,.barra-sup .ocultar{display:none}
+  .seccion{padding:64px 0}
+  .galeria{grid-template-columns:1fr 1fr;grid-template-rows:160px 160px 160px}
+  .galeria div:first-child{grid-row:auto;grid-column:span 2}
+  .galeria div:nth-child(4){grid-column:auto}
+  footer .wrap{grid-template-columns:1fr}
+  .flotante span{display:none}
+}
+@media print{body{display:none}}
+</style>
+</head>
+<body oncontextmenu="return false" ondragstart="return false">
+
+<div class="marca-agua" aria-hidden="true"></div>
+
+<div class="barra-sup"><div class="wrap"><span>lunes: 8:00–18:30</span><span class="ocultar">+56 9 3865 5691</span></div></div>
+
+<nav>
+  <div class="wrap">
+    <a class="logo" href="#inicio"><i>R</i><span>Rucamanqui Quillota</span></a>
+    <div class="menu">
+      <a href="#servicios">Servicios</a>
+      <a href="#precios">Carta</a>
+      <a href="#galeria">Galería</a>
+      <a href="#preguntas">Preguntas</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+    <a class="btn btn-primario btn-chico" href="https://wa.me/56938655691?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20hacer%20un%20pedido">WhatsApp</a>
+  </div>
+</nav>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Cocina con sello propio · Quillota</span>
+      <h1>Sabores que dan ganas de <span>volver</span></h1>
+      <p class="bajada">Revisa la carta, mira dónde estamos y pide o reserva por WhatsApp en segundos.</p>
+      <div class="acciones">
+        <a class="btn btn-primario" href="https://wa.me/56938655691?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20hacer%20un%20pedido"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Pedir por WhatsApp</a>
+        <a class="btn btn-borde" href="#contacto">Cómo llegar</a>
+      </div>
+      <div class="confianza"><div><strong>5.0★</strong>31 reseñas en Google</div><div><strong>Quillota</strong>Nuestra ubicación</div><div><strong>WhatsApp</strong>Respuesta rápida</div></div>
+    </div>
+    <div class="visual" aria-hidden="true">
+      <span class="etq">Gastronomía</span>
+      <div class="mono">R</div>
+      <div class="chip a"><span class="estrellas">★★★★★</span><small>5.0 · 31 opiniones</small></div><div class="chip b"><small>Horario</small>lunes: 8:00–18:30</div>
+    </div>
+  </div>
+</header>
+
+<section class="seccion blanca" id="servicios">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Servicios</span>
+      <h2>Lo que hacemos por ti</h2>
+      <p>Atención de calidad, con el sello de Rucamanqui Quillota.</p>
+    </div>
+    <div class="grid3"><div class="tarjeta"><div class="ico">01</div><h3>Carta del día</h3><p>Platos preparados al momento con ingredientes frescos.</p></div><div class="tarjeta"><div class="ico">02</div><h3>Para llevar</h3><p>Pide por WhatsApp y retira sin esperar.</p></div><div class="tarjeta"><div class="ico">03</div><h3>Grupos y celebraciones</h3><p>Reservas para cumpleaños, oficinas y eventos.</p></div></div>
+  </div>
+</section>
+
+<section class="seccion" id="precios">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Carta</span>
+      <h2>Carta de Rucamanqui Quillota</h2>
+    </div>
+    <div class="reservado">
+      <div class="borroso lista-precios"><div class="fila"><b>Carta del día</b><i></i><span>$00.000</span></div><div class="fila"><b>Para llevar</b><i></i><span>$00.000</span></div><div class="fila"><b>Grupos y celebraciones</b><i></i><span>$00.000</span></div><div class="fila"><b>Carta del día</b><i></i><span>$00.000</span></div><div class="fila"><b>Para llevar</b><i></i><span>$00.000</span></div></div>
+      <div class="velo"><div><strong>Disponible en la versión final</strong><span>Con sus productos, servicios y precios reales.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="banda"><div class="wrap"><div class="nota">5.0</div><div><div class="estrellas" aria-label="5.0 de 5">★★★★★</div><h2>31 clientes nos recomiendan</h2><p>Gracias a cada persona que confía en Rucamanqui Quillota.</p></div><a class="btn" href="https://wa.me/56938655691?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20hacer%20un%20pedido">Pedir por WhatsApp</a></div></section>
+
+<section class="seccion" id="nosotros">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Por qué elegirnos</span>
+      <h2>Lo que nos hace diferentes</h2>
+    </div>
+    <div class="grid3"><div class="tarjeta"><div class="ico">01</div><h3>Recetas propias</h3><p>Lo que no encuentras en una cadena.</p></div><div class="tarjeta"><div class="ico">02</div><h3>Atención cercana</h3><p>Te conocemos por tu nombre.</p></div><div class="tarjeta"><div class="ico">03</div><h3>Precio justo</h3><p>Porciones generosas, sin sorpresas.</p></div></div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="galeria">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Galería</span>
+      <h2>Conoce Rucamanqui Quillota por dentro</h2>
+    </div>
+    <div class="reservado">
+      <div class="galeria borroso"><div></div><div></div><div></div><div></div></div>
+      <div class="velo"><div><strong>Sus fotos aquí</strong><span>El local, el equipo y sus trabajos, en la versión final.</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="seccion" id="preguntas">
+  <div class="wrap">
+    <div class="cabecera centro">
+      <span class="eyebrow">Preguntas frecuentes</span>
+      <h2>Todo lo que necesitas saber</h2>
+    </div>
+    <div class="faq"><details><summary>¿Dónde están ubicados?</summary><p>Estamos en O&#x27;Higgins 615, 2260993 Quillota, Valparaíso. En la sección de contacto encuentras el mapa.</p></details><details><summary>¿Cuál es el horario de atención?</summary><p>lunes: 8:00–18:30 · martes: 8:00–18:30 · miércoles: 8:00–18:30 · jueves: 8:00–18:30 · viernes: 8:00–18:30 · sábado: 10:00–14:00 · domingo: Cerrado</p></details><details><summary>¿Cómo puedo hacer un pedido?</summary><p>Escríbenos por WhatsApp con el botón de esta página y te respondemos a la brevedad.</p></details></div>
+  </div>
+</section>
+
+<section class="seccion blanca" id="contacto">
+  <div class="wrap">
+    <div class="cabecera">
+      <span class="eyebrow">Contacto</span>
+      <h2>Te esperamos en Quillota</h2>
+    </div>
+    <div class="contacto">
+      <iframe class="mapa" loading="lazy" title="Mapa de Rucamanqui Quillota" src="https://www.openstreetmap.org/export/embed.html?bbox=-71.2508414%2C-32.886863299999995%2C-71.24284139999999%2C-32.8818633&amp;layer=mapnik&amp;marker=-32.8843633%2C-71.2468414"></iframe>
+      <div class="form">
+        <h3>Escríbenos</h3>
+        <label for="n">Nombre</label><input id="n" placeholder="Tu nombre" disabled>
+        <label for="t">Teléfono</label><input id="t" placeholder="+56 9" disabled>
+        <label for="m">Mensaje</label><textarea id="m" placeholder="¿En qué te podemos ayudar?" disabled></textarea>
+        <a class="btn btn-primario" href="https://wa.me/56938655691?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20hacer%20un%20pedido"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> Pedir por WhatsApp</a>
+        <div class="datos"><div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg><div><small>Dirección</small>O&#x27;Higgins 615, 2260993 Quillota, Valparaíso</div></div><div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><small>Horario</small>lunes: 8:00–18:30 · martes: 8:00–18:30 · miércoles: 8:00–18:30 · jueves: 8:00–18:30 · viernes: 8:00–18:30 · sábado: 10:00–14:00 · domingo: Cerrado</div></div><div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg><div><small>Teléfono</small><a href="tel:+56938655691">+56 9 3865 5691</a></div></div><div class="dato"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.8 5.7 6.2.9-4.5 4.4 1 6.2L12 17.3 6.5 20.2l1-6.2L3 9.6l6.2-.9z"/></svg><div><small>Opiniones en Google</small>5.0 de 5 · 31 reseñas</div></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div><h4>Rucamanqui Quillota</h4><p>Cocina con sello propio en Quillota.</p></div>
+    <div><h4>Visítanos</h4><p>O&#x27;Higgins 615, 2260993 Quillota, Valparaíso</p><p>lunes: 8:00–18:30</p></div>
+    <div><h4>Contacto</h4><p>+56 9 3865 5691</p></div>
+    <div class="legal">© 2026 Rucamanqui Quillota · Vista previa de diseño preparada por OgasDigital, válida hasta el 18/12/2026.</div>
+  </div>
+</footer>
+
+<div class="aviso" role="note"><span><b>Vista previa</b> · OgasDigital</span><a href="https://wa.me/56972693476?text=Hola%20Mauricio%20Ogas%2C%20vi%20la%20vista%20previa%20que%20hiciste%20para%20Rucamanqui%20Quillota%20y%20me%20interesa.">Me interesa</a></div>
+<a class="btn btn-primario flotante" href="https://wa.me/56938655691?text=Hola%2C%20vi%20su%20p%C3%A1gina%20y%20quiero%20hacer%20un%20pedido" aria-label="Pedir por WhatsApp"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.4 8.4 0 0 1-12.4 7.4L3 21l2.1-5.6A8.4 8.4 0 1 1 21 11.5z"/></svg> <span>WhatsApp</span></a>
+
+<div class="vencido" id="vencido"><div><h2>Esta vista previa ya no está disponible</h2><p>Si le interesa tener la página de Rucamanqui Quillota, escríbame y la retomamos.</p><a class="btn btn-primario" href="https://wa.me/56972693476?text=Hola%20Mauricio%20Ogas%2C%20vi%20la%20vista%20previa%20que%20hiciste%20para%20Rucamanqui%20Quillota%20y%20me%20interesa.">Escribir a OgasDigital</a></div></div>
+
+<script>
+(function(){
+  if (new Date() > new Date("2026-12-18T23:59:59")) { document.getElementById("vencido").style.display = "grid"; }
+  document.addEventListener("keydown", function(e){
+    var k = (e.key || "").toLowerCase();
+    if ((e.ctrlKey || e.metaKey) && (k === "s" || k === "u" || k === "p" || k === "c")) e.preventDefault();
+  });
+})();
+</script>
+</body>
+</html>
